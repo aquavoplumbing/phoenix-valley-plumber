@@ -6,9 +6,12 @@
   "seo": {
     "primaryKeyword": "water filtration installation phoenix",
     "secondaryKeywords": [
+      "water filtration system installation",
+      "whole house water filtration installation",
       "reverse osmosis installation phoenix",
       "whole house water filter phoenix",
-      "under sink water filter installation phoenix"
+      "under sink water filter installation phoenix",
+      "commercial water filtration installation"
     ],
     "title": "Water Filtration Installation Phoenix, AZ | RO & Carbon",
     "metaDescription": "Want crisp drinking water and less chlorine taste? Call for water filtration installation phoenix homeowners trust—whole-home carbon and under-sink RO.",
@@ -16,12 +19,12 @@
   },
   "intro": {
     "answerFirst": "Looking for clean, reliable water filtration installation in Phoenix? From under-sink reverse osmosis (RO) drinking systems at the kitchen tap to whole-home activated carbon tanks that strip chlorine taste and odor before water enters your shower or softener, proper valve and drain hookups prevent cabinet leaks. Our licensed Arizona plumbers install, pressure-test, and connect residential filtration systems cleanly.",
-    "support": "Call directly to discuss under-sink RO, refrigerator ice-maker lines, or whole-home carbon filtration."
+    "support": "Call directly to discuss under-sink RO, refrigerator ice-maker lines, or whole-home carbon filtration. We handle whole house water filtration installation as well as point-of-use reverse osmosis systems."
   },
   "images": {
     "hero": {
-      "src": "/img/services/water-softener-system.jpg",
-      "alt": "Whole-home water treatment and filtration piping neatly plumbed in a Phoenix garage",
+      "src": "/img/services/reverse-osmosis-system.jpg",
+      "alt": "Whole-home water filtration and reverse osmosis drinking water system installation in Phoenix",
       "width": 1376,
       "height": 768
     }
@@ -188,13 +191,5 @@
       }
     ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/reverse-osmosis-system.jpg",
-      "alt": "Whole-home water filtration and reverse osmosis drinking water system installation in Phoenix",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

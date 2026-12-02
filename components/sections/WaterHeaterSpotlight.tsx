@@ -20,10 +20,10 @@ function findWaterHeaterImage(): string | null {
 }
 
 const CHECKLIST = [
-  "Gas, electric, and tankless water heater diagnostics",
-  "Flush & descaling service for Phoenix hard-water mineral buildup",
-  "Properly sized replacement tanks installed to current code",
-  "Expansion tanks, shut-off valves, and pressure checks included",
+  "Gas, electric, and tankless water heater repair and diagnostics",
+  "Annual tank flushing & tankless descaling for Phoenix hard-water buildup",
+  "Properly sized replacement tanks and tankless units installed to code",
+  "Expansion tanks, shut-off valves, sediment traps, and pressure checks",
 ];
 
 export function WaterHeaterSpotlight({ site }: { site: SiteConfig }) {
@@ -83,27 +83,37 @@ export function WaterHeaterSpotlight({ site }: { site: SiteConfig }) {
         </ScrollReveal>
 
         <ScrollReveal variant="right" className={styles.contentCol}>
-          <p className={styles.eyebrow}>Most Requested Repair</p>
+          <p className={styles.eyebrow}>Hot Water &amp; Hard-Water Specialists</p>
           <h2 id="water-heater-heading" className={styles.title}>
-            Water Heater Repair &amp; Replacement in Phoenix
+            Water Heater Repair &amp; Installation in Phoenix
           </h2>
 
           <p className={styles.body}>
             Phoenix is consistently ranked among the hardest-water metro areas in the country.
-            Dissolved minerals settle at the bottom of tank heaters and coat tankless heat
-            exchangers, forcing units to run hotter and fail sooner.
+            Dissolved calcium and magnesium settle at the bottom of tank water heaters and coat{" "}
+            <Link href="/tankless-water-heater-installation/">tankless water heater</Link> heat
+            exchangers, forcing units to run hotter, lose efficiency, and wear out sooner.
           </p>
 
           <p className={styles.body}>
-            Call if you notice lukewarm or no hot water, rusty water at the tap, rumbling or
-            popping sounds from the tank, moisture around the base, or unexpected utility spikes.
+            Call if you have no hot water, lukewarm recovery, rusty or discolored water at the tap,
+            rumbling and popping sounds from sediment buildup, or moisture around the tank base.
+            Routine{" "}
+            <Link href="/water-heater-maintenance/">water heater maintenance and descaling</Link>{" "}
+            helps remove mineral scale before heating elements, burners, or tank walls fail.
           </p>
 
           <p className={styles.body}>
             {/* Verify permit rule with partner and local building department */}
-            The City of Phoenix generally requires a plumbing permit for water heater replacement
-            to confirm safe venting and connections. We walk you through repair vs. replacement
-            options clearly on the call.
+            When a tank is leaking from the shell or nearing the end of its service life, we review{" "}
+            <Link href="/water-heater-replacement/">water heater replacement</Link> vs. repair
+            options clearly. The City of Phoenix generally requires a plumbing permit for water
+            heater replacements to verify venting, pressure relief, and gas or electrical
+            connections. See our{" "}
+            <Link href="/cost-guides/water-heater-replacement-cost/">
+              water heater replacement cost guide
+            </Link>{" "}
+            for local pricing factors.
           </p>
 
           <ul className={styles.checklist}>

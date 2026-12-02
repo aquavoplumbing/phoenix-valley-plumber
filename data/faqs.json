@@ -1,52 +1,62 @@
 [
   {
+    "id": "find-reliable-plumber-phoenix",
+    "question": "How do I find a reliable plumber in Phoenix, AZ?",
+    "answer": "Start by verifying an active Arizona Registrar of Contractors (ROC) license at roc.az.gov, confirming residential experience with Phoenix hard water and concrete slab foundations, and asking for clear communication on repair options before work starts. Phoenix Valley Plumber displays ROC #348219 openly and connects callers directly with licensed plumbing contractors."
+  },
+  {
+    "id": "plumbing-services-available-phoenix",
+    "question": "What plumbing services are available in Phoenix?",
+    "answer": "Available residential plumbing services include emergency pipe and leak repairs, tank and tankless water heater repair and replacement, drain cleaning, hydro jetting, sewer camera inspections, sewer line repair, acoustic leak detection, slab leak repair, whole-home repiping, toilet and fixture repair, and water softener installation."
+  },
+  {
     "id": "emergency-plumbing-phoenix",
-    "question": "Do you offer emergency plumbing in Phoenix?",
-    "answer": "Yes, call our main line for urgent plumbing issues such as burst pipes, active leaks, water heater leaks, or sewer backups. Availability outside standard hours depends on our active schedule shown at the top of the page. When you call, describe what is happening so we can advise on next steps."
+    "question": "Do you provide emergency plumbing assistance in Phoenix?",
+    "answer": "Yes. Call (602) 835-0102 for urgent plumbing issues such as burst pipes, active water leaks, leaking water heaters, overflowing toilets, or sewage backups. Dispatch availability depends on our posted service hours (Mon–Fri 7:00 AM–7:00 PM, Sat 8:00 AM–5:00 PM) and current contractor openings."
   },
   {
     "id": "arrival-time",
-    "question": "How fast can a plumber get to me?",
-    "answer": "Arrival timing depends on technician availability, your location in the Valley, and the severity of the issue. When you call, we will review current openings and give you a realistic arrival window before dispatching a plumber to your home."
+    "question": "How quickly can a plumber reach my Phoenix home?",
+    "answer": "Arrival timing depends on contractor availability, your location in Phoenix or the Valley, and the urgency of the plumbing issue. When you call, dispatch staff review active openings and give you a realistic arrival window before sending a plumber."
   },
   {
-    "id": "arizona-license-check",
-    "question": "Are you licensed in Arizona? How can I check?",
-    "answer": "Yes. Our Arizona Registrar of Contractors (ROC) license number and legal business name are displayed in the top bar and trust section of this homepage. You can verify any Arizona contractor license directly on the official Registrar of Contractors website at roc.az.gov."
+    "id": "common-phoenix-plumbing-problems",
+    "question": "What are the most common plumbing problems in Phoenix homes?",
+    "answer": "Phoenix homeowners most often face hard-water mineral scale in water heaters and valves, under-slab pinhole leaks in aging copper lines, sewer root intrusion from desert landscaping, summer heat stress on attic or garage piping, and monsoon drainage backups."
   },
   {
     "id": "water-heater-lifespan-phoenix",
-    "question": "Why does my water heater fail so fast in Phoenix?",
-    "answer": "The Phoenix metro area has very hard water with dissolved minerals that settle inside water heater tanks and coat heating elements or heat exchangers. Over time, mineral scale forces the unit to work harder, causes rumbling or popping noises, and accelerates tank corrosion unless flushed or softened regularly."
+    "question": "Why does Phoenix hard water affect water heaters and pipes?",
+    "answer": "The Phoenix metro area has very hard water with high dissolved calcium and magnesium. Those minerals settle inside tank water heaters, coat tankless heat exchangers, and build up inside shut-off valves and aerators, causing rumbling noises, reduced efficiency, and premature wear unless flushed or softened."
   },
   {
     "id": "water-heater-permit-phoenix",
     "question": "Do I need a permit to replace a water heater in Phoenix?",
-    "answer": "The City of Phoenix generally requires a plumbing permit for water heater replacements to confirm venting, pressure relief, and safety connections meet code. Requirements can vary by municipality across the Valley, so confirm current rules with your plumber and local building department before installation."
+    "answer": "The City of Phoenix generally requires a plumbing permit for water heater replacements to confirm venting, pressure relief, and gas or electrical connections meet code. Permit rules vary by Valley municipality, so confirm current requirements with your licensed plumber and local building department."
   },
   {
     "id": "slab-leak-causes",
-    "question": "What causes slab leaks in Valley homes?",
-    "answer": "Many Phoenix-area homes sit on concrete slab foundations over expansive caliche soil. Ground shifting, pipe abrasion against concrete, water chemistry, and aging copper lines can all wear through under-slab piping. Warning signs include unexplained water bill spikes, warm floor spots, or the sound of running water."
+    "question": "What causes slab leaks in Phoenix Valley homes?",
+    "answer": "Many Valley homes sit on concrete slab foundations over dense caliche soil. Ground shifting, pipe friction against concrete, water chemistry, and aging copper supply lines can cause pinhole leaks beneath the floor. Common warning signs include higher water bills, warm floor spots, or the sound of running water when fixtures are off."
   },
   {
     "id": "sewer-line-signs",
     "question": "How do I know if I have a sewer line problem?",
-    "answer": "Common warning signs include multiple slow drains at once, gurgling toilets when a tub or washer drains, recurring clogs after snaking, or sewage odors near floor drains. A sewer camera inspection lets a plumber view the pipe interior before recommending cleaning or repair."
+    "answer": "Warning signs include multiple slow drains at the same time, gurgling toilets when a tub or washer drains, recurring clogs after standard snaking, or sewer odors near floor drains. A fiber-optic sewer camera inspection lets a plumber view the line interior before recommending hydro jetting or repair."
   },
   {
     "id": "service-areas-valley",
-    "question": "What areas of the Valley do you serve?",
-    "answer": "We serve Phoenix along with surrounding Valley cities including Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, and Goodyear. If you live in a nearby neighborhood or are just outside those city limits, call us to confirm technician coverage for your ZIP code."
+    "question": "What areas of the Phoenix Valley do you serve?",
+    "answer": "Our service network covers Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, Avondale, Buckeye, and Queen Creek. Call (602) 835-0102 to confirm contractor scheduling for your neighborhood or ZIP code."
   },
   {
     "id": "plumber-cost-phoenix",
     "question": "How much does a plumber cost in Phoenix?",
-    "answer": "Plumbing repair and installation costs depend on the exact problem, parts required, pipe access, and whether permits or excavation are needed. Because every home layout is different, the fastest way to get an accurate estimate of what affects your price is to call and explain the issue."
+    "answer": "Plumbing repair and installation costs depend on the specific problem, parts and materials, labor time, pipe accessibility (such as open wall vs. concrete slab), repair versus replacement, municipal permits, and whether excavation or trenchless methods are needed. Call to explain your issue and review what factors apply."
   },
   {
     "id": "how-to-book-service",
-    "question": "How do I book plumbing service?",
-    "answer": "Call our phone number directly using any call button on this page. Calling lets us ask a few quick questions about your plumbing problem, advise you on any immediate shut-off steps, and schedule an arrival window without back-and-forth forms."
+    "question": "How do I book residential plumbing service?",
+    "answer": "Call (602) 835-0102 directly using any call button on this page. Speaking by phone lets dispatch staff ask a few quick questions, share immediate shut-off steps if needed, and connect you with a licensed plumbing contractor without back-and-forth forms."
   }
 ]

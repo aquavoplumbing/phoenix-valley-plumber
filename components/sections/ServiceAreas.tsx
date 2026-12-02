@@ -26,8 +26,8 @@ export function ServiceAreas({
         <SectionHeading
           id="service-areas-heading"
           eyebrow="Valley-Wide Coverage"
-          title="Plumber Serving Phoenix and the Entire Valley"
-          subtitle="Select a city below for local service details, or call to check immediate technician coverage near you."
+          title="Plumbing Services Across Phoenix and the Valley"
+          subtitle="Our dispatch network connects homeowners across Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, Avondale, Buckeye, and Queen Creek with licensed plumbing contractors. Availability varies by time of day and neighborhood—select a city below or call to confirm scheduling."
         />
 
         <ServiceAreaMap cities={displayCities} />

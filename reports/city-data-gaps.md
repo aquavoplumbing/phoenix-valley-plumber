@@ -1,6 +1,6 @@
 # City Data Gaps Report
 
-Generated: 2026-11-16T17:53:15.748Z
+Generated: 2026-12-02T07:29:11.641Z
 This report documents the evidence categories present and missing for all cities in `data/cities/`.
 
 | City | Tier | Status | Present Categories | Missing Categories | Reasons / Sources Needed |

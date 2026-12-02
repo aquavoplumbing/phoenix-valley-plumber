@@ -19,6 +19,8 @@ import { FinalCta } from "@/components/sections/FinalCta";
 import { Hero } from "@/components/sections/Hero";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { PhoenixProblems } from "@/components/sections/PhoenixProblems";
+import { RepairAndInstall } from "@/components/sections/RepairAndInstall";
+import { ResidentialPlumbing } from "@/components/sections/ResidentialPlumbing";
 import { Reviews } from "@/components/sections/Reviews";
 import { ServiceAreas } from "@/components/sections/ServiceAreas";
 import { ServicesGrid } from "@/components/sections/ServicesGrid";
@@ -28,9 +30,9 @@ import { WhyChooseUs as WhyChooseUsSection } from "@/components/sections/WhyChoo
 
 export function generateMetadata(): Metadata {
   const { config: site } = getSiteConfigResult();
-  const title = "Phoenix Plumber | Emergency Plumbing & Repairs | Call Now";
+  const title = "Phoenix Valley Plumber | 24/7 Emergency Plumbing Repair in AZ";
   const description =
-    "Licensed Phoenix, AZ plumber for emergency repairs, water heaters, drains and sewer lines. Serving the Valley. Call now.";
+    "Need a plumber in Phoenix, AZ? Get 24/7 emergency plumbing, same-day plumbing repair, water heater service, drain cleaning & leak detection across the Valley. Call now!";
 
   return {
     title: {
@@ -99,10 +101,12 @@ export default function HomePage() {
       <TrustStrip site={site} />
       <EmergencyBlock site={site} />
       <ServicesGrid site={site} services={featuredServices} />
+      <ResidentialPlumbing site={site} />
       <WaterHeaterSpotlight site={site} />
+      <PhoenixProblems />
+      <RepairAndInstall site={site} />
       <HowItWorks site={site} />
       <WhyChooseUsSection site={site} />
-      <PhoenixProblems />
       <ServiceAreas site={site} cities={cities} />
       <Reviews site={site} reviews={reviews} />
       <CostTeaser site={site} costGuides={costGuides} />

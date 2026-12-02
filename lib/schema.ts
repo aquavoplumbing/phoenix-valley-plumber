@@ -83,6 +83,10 @@ export function buildPlumberSchema(params: {
     "@id": `${siteUrl}/#plumber`,
     name: site.brand,
     legalName: site.licensee.legalName,
+    description:
+      site.operatingModel === "partner"
+        ? `${site.brand} connects Phoenix and Valley homeowners with independent licensed Arizona plumbing contractors (ROC #${site.licensee.rocNumber}) for residential plumbing repairs, water heaters, drain cleaning, leak detection, and sewer line services.`
+        : `${site.brand} provides residential plumbing services in Phoenix, AZ and the surrounding Valley under Arizona ROC #${site.licensee.rocNumber}.`,
     url: `${siteUrl}/`,
     telephone: site.phone.e164,
     ...(site.contactEmail ? { email: site.contactEmail } : {}),

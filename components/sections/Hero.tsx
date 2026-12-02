@@ -39,8 +39,8 @@ export function Hero({
   const hoursSummary = formatHoursSummary(site.hours);
 
   const headline = site.claims.sameDayService
-    ? "Phoenix Plumber — Call for Same-Day Service"
-    : "Phoenix Plumber You Can Call Right Now";
+    ? "Phoenix Plumber for Same-Day Residential Plumbing Services"
+    : "Phoenix Plumber for Residential Plumbing Services";
 
   const chips: string[] = [];
   if (site.licensee.bonded && site.licensee.insured) {
@@ -93,7 +93,7 @@ export function Hero({
           <div className={`${styles.eyebrow} ${styles.stagger1}`}>
             <ShieldIcon size={16} />
             <span>
-              Licensed Arizona Plumber · ROC #{site.licensee.rocNumber}
+              Licensed Arizona Plumbing Contractor · ROC #{site.licensee.rocNumber}
             </span>
             {isPlaceholderValue(site.licensee.rocNumber) && isDev ? (
               <span className="todo-badge">TODO: ROC</span>
@@ -105,8 +105,9 @@ export function Hero({
           </h1>
 
           <p className={`${styles.subhead} ${styles.stagger3}`}>
-            Burst pipes, leaking water heaters, clogged drains and sewer problems across
-            Phoenix, Scottsdale, Tempe, Mesa and the Valley.
+            Call {site.phone.display} to connect with a licensed local plumber in Phoenix, AZ for
+            residential plumbing repairs, water heater service, drain cleaning, slab leak
+            detection, and sewer line repair across Phoenix and the surrounding Valley.
             {site.claims.liveAnswer ? " Call and talk to a real person." : ""}
           </p>
 

@@ -1,0 +1,82 @@
+.section {
+  padding: var(--section-py) 0;
+  background-color: var(--sand-50);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.lead {
+  max-width: 780px;
+  margin: -1.5rem auto 2.5rem;
+  text-align: center;
+  color: var(--ink-600);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+@media (min-width: 680px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  height: 100%;
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--navy-900);
+}
+
+.cardBody {
+  margin: 0;
+  color: var(--ink-600);
+  font-size: 0.96rem;
+  line-height: 1.65;
+  flex: 1;
+}
+
+.cardLink {
+  color: var(--water-700);
+  font-weight: 600;
+  font-size: 0.92rem;
+  text-decoration: none;
+  align-self: flex-start;
+}
+
+.cardLink:hover {
+  text-decoration: underline;
+}
+
+.ctaRow {
+  margin-top: 2.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}

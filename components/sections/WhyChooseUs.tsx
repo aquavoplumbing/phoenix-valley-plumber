@@ -16,24 +16,46 @@ interface BenefitTile {
 
 export function WhyChooseUs({ site }: { site: SiteConfig }) {
   const isDev = process.env.NODE_ENV !== "production";
+  const isPartner = site.operatingModel === "partner";
+  const operatorName = site.marketingOperatorName || "Valley Plumbing Dispatch Network";
   const tiles: BenefitTile[] = [
     {
       key: "roc",
       icon: <ShieldIcon size={24} />,
       title: `Licensed Arizona Contractor (ROC #${site.licensee.rocNumber})`,
-      description: `Operated by ${site.licensee.legalName} under active Arizona Registrar of Contractors licensing.`,
+      description: `Plumbing work is performed under active Arizona Registrar of Contractors licensing (ROC #${site.licensee.rocNumber}), verifiable at roc.az.gov.`,
     },
     {
       key: "local",
       icon: <MapPinIcon size={24} />,
-      title: "Local to the Phoenix Valley",
-      description: "Focused on Valley homes, local hard-water challenges, slab foundations, and municipal requirements.",
+      title: "Phoenix Valley Service Coverage",
+      description: "Focused on Phoenix and surrounding Valley homes, local hard-water wear, concrete slab foundations, and municipal permit rules.",
     },
     {
       key: "phone-clarity",
       icon: <PhoneIcon size={24} />,
-      title: "Clear Communication by Phone",
-      description: "Call directly to describe the issue, get practical shut-off guidance, and arrange service without forms.",
+      title: "Direct Phone Support",
+      description: `Call ${site.phone.display} directly to describe your plumbing issue, get practical shut-off steps, and skip long web forms.`,
+    },
+    {
+      key: "options",
+      icon: <CheckIcon size={24} />,
+      title: "Clear Repair & Replacement Options",
+      description: "Your plumber inspects the problem, explains repair versus replacement choices clearly, and reviews what affects cost before work begins.",
+    },
+    {
+      key: "scheduling",
+      icon: <ClockIcon size={24} />,
+      title: "Straightforward Service Scheduling",
+      description: "Call during posted service hours (Mon–Fri 7:00 AM–7:00 PM, Sat 8:00 AM–5:00 PM) to review current dispatch openings and arrival windows.",
+    },
+    {
+      key: "disclosure",
+      icon: <ShieldIcon size={24} />,
+      title: isPartner ? "Independent Contractor Connection" : "Transparent Business Identity",
+      description: isPartner
+        ? `${operatorName} operates this website and connects Phoenix Valley callers with independent licensed plumbing contractors (${site.licensee.legalName}).`
+        : `${site.brand} is operated by ${site.licensee.legalName} under active Arizona contractor licensing.`,
     },
   ];
 
@@ -94,9 +116,9 @@ export function WhyChooseUs({ site }: { site: SiteConfig }) {
       <div className="container">
         <SectionHeading
           id="why-choose-heading"
-          eyebrow="Built on Trust"
-          title="Why Phoenix Homeowners Call Us First"
-          subtitle="Verified licensing, local Valley experience, and straightforward answers from the first phone call."
+          eyebrow="Verified Licensing & Clear Process"
+          title="Why Choose Phoenix Valley Plumber?"
+          subtitle="Direct phone support, verifiable Arizona contractor licensing, and transparent communication from your first call."
           tone="dark"
         />
 

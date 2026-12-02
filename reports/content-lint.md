@@ -1,6 +1,6 @@
 # Content Lint Report
 
-Generated: 2026-11-16T17:53:15.746Z
+Generated: 2026-12-02T07:29:11.637Z
 Total checks: 1003
 Service pages: 69 (69 published, 0 draft)
 City pages: 12 (12 published, 0 draft)
@@ -9,7 +9,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | Page | Check | Status | Details |
 |---|---|---|---|
 | `backflow-testing` | Service Schema & Registry | PASS | Valid service (published) |
-| `backflow-testing` | Body Word Count | PASS | 1265 words (target 900-1500) |
+| `backflow-testing` | Body Word Count | PASS | 1280 words (target 900-1500) |
 | `backflow-testing` | Field Word Counts | PASS | All field counts within range |
 | `backflow-testing` | Primary Keyword | PASS | "backflow testing phoenix" in all required slots |
 | `backflow-testing` | Title & Meta Length | PASS | title=58, meta=155 |
@@ -33,7 +33,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `bathtub-repair-replacement` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `bathtub-repair-replacement` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `burst-pipe-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `burst-pipe-repair` | Body Word Count | PASS | 1158 words (target 900-1500) |
+| `burst-pipe-repair` | Body Word Count | PASS | 1177 words (target 900-1500) |
 | `burst-pipe-repair` | Field Word Counts | PASS | All field counts within range |
 | `burst-pipe-repair` | Primary Keyword | PASS | "burst pipe repair phoenix" in all required slots |
 | `burst-pipe-repair` | Title & Meta Length | PASS | title=46, meta=136 |
@@ -65,7 +65,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `commercial-drain-cleaning` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `commercial-drain-cleaning` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `commercial-plumbing` | Service Schema & Registry | PASS | Valid service (published) |
-| `commercial-plumbing` | Body Word Count | PASS | 1180 words (target 900-1500) |
+| `commercial-plumbing` | Body Word Count | PASS | 1195 words (target 900-1500) |
 | `commercial-plumbing` | Field Word Counts | PASS | All field counts within range |
 | `commercial-plumbing` | Primary Keyword | PASS | "commercial plumbing phoenix" in all required slots |
 | `commercial-plumbing` | Title & Meta Length | PASS | title=54, meta=154 |
@@ -89,7 +89,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `drain-and-sewer` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `drain-and-sewer` | Internal Link Registry | PASS | 10 related slugs verified (10 services, 0 guides) |
 | `drain-cleaning` | Service Schema & Registry | PASS | Valid service (published) |
-| `drain-cleaning` | Body Word Count | PASS | 1202 words (target 900-1500) |
+| `drain-cleaning` | Body Word Count | PASS | 1220 words (target 900-1500) |
 | `drain-cleaning` | Field Word Counts | PASS | All field counts within range |
 | `drain-cleaning` | Primary Keyword | PASS | "drain cleaning phoenix" in all required slots |
 | `drain-cleaning` | Title & Meta Length | PASS | title=52, meta=138 |
@@ -97,7 +97,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `drain-cleaning` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `drain-cleaning` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `electric-water-heater` | Service Schema & Registry | PASS | Valid service (published) |
-| `electric-water-heater` | Body Word Count | PASS | 1257 words (target 900-1500) |
+| `electric-water-heater` | Body Word Count | PASS | 1332 words (target 900-1500) |
 | `electric-water-heater` | Field Word Counts | PASS | All field counts within range |
 | `electric-water-heater` | Primary Keyword | PASS | "electric water heater service phoenix" in all required slots |
 | `electric-water-heater` | Title & Meta Length | PASS | title=55, meta=153 |
@@ -113,7 +113,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `emergency-drain-cleaning` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `emergency-drain-cleaning` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `emergency-plumber` | Service Schema & Registry | PASS | Valid service (published) |
-| `emergency-plumber` | Body Word Count | PASS | 1147 words (target 900-1500) |
+| `emergency-plumber` | Body Word Count | PASS | 1160 words (target 900-1500) |
 | `emergency-plumber` | Field Word Counts | PASS | All field counts within range |
 | `emergency-plumber` | Primary Keyword | PASS | "emergency plumber phoenix" in all required slots |
 | `emergency-plumber` | Title & Meta Length | PASS | title=40, meta=147 |
@@ -121,7 +121,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `emergency-plumber` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `emergency-plumber` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `faucet-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `faucet-installation` | Body Word Count | PASS | 1061 words (target 900-1500) |
+| `faucet-installation` | Body Word Count | PASS | 1074 words (target 900-1500) |
 | `faucet-installation` | Field Word Counts | PASS | All field counts within range |
 | `faucet-installation` | Primary Keyword | PASS | "faucet installation phoenix" in all required slots |
 | `faucet-installation` | Title & Meta Length | PASS | title=48, meta=152 |
@@ -129,7 +129,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `faucet-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `faucet-installation` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `faucet-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `faucet-repair` | Body Word Count | PASS | 1037 words (target 900-1500) |
+| `faucet-repair` | Body Word Count | PASS | 1054 words (target 900-1500) |
 | `faucet-repair` | Field Word Counts | PASS | All field counts within range |
 | `faucet-repair` | Primary Keyword | PASS | "faucet repair phoenix" in all required slots |
 | `faucet-repair` | Title & Meta Length | PASS | title=42, meta=143 |
@@ -145,7 +145,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `faucets-fixtures` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `faucets-fixtures` | Internal Link Registry | PASS | 15 related slugs verified (15 services, 0 guides) |
 | `french-drain-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `french-drain-installation` | Body Word Count | PASS | 1239 words (target 900-1500) |
+| `french-drain-installation` | Body Word Count | PASS | 1310 words (target 900-1500) |
 | `french-drain-installation` | Field Word Counts | PASS | All field counts within range |
 | `french-drain-installation` | Primary Keyword | PASS | "french drain installation phoenix" in all required slots |
 | `french-drain-installation` | Title & Meta Length | PASS | title=58, meta=153 |
@@ -161,7 +161,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `frozen-pipe-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `frozen-pipe-repair` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `garbage-disposal-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `garbage-disposal-installation` | Body Word Count | PASS | 1054 words (target 900-1500) |
+| `garbage-disposal-installation` | Body Word Count | PASS | 1067 words (target 900-1500) |
 | `garbage-disposal-installation` | Field Word Counts | PASS | All field counts within range |
 | `garbage-disposal-installation` | Primary Keyword | PASS | "garbage disposal installation phoenix" in all required slots |
 | `garbage-disposal-installation` | Title & Meta Length | PASS | title=51, meta=150 |
@@ -185,7 +185,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `garbage-disposal` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `garbage-disposal` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `gas-line-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `gas-line-installation` | Body Word Count | PASS | 1072 words (target 900-1500) |
+| `gas-line-installation` | Body Word Count | PASS | 1088 words (target 900-1500) |
 | `gas-line-installation` | Field Word Counts | PASS | All field counts within range |
 | `gas-line-installation` | Primary Keyword | PASS | "gas line installation phoenix" in all required slots |
 | `gas-line-installation` | Title & Meta Length | PASS | title=48, meta=150 |
@@ -193,7 +193,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `gas-line-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `gas-line-installation` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `gas-line-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `gas-line-repair` | Body Word Count | PASS | 1146 words (target 900-1500) |
+| `gas-line-repair` | Body Word Count | PASS | 1150 words (target 900-1500) |
 | `gas-line-repair` | Field Word Counts | PASS | All field counts within range |
 | `gas-line-repair` | Primary Keyword | PASS | "gas line repair phoenix" in all required slots |
 | `gas-line-repair` | Title & Meta Length | PASS | title=50, meta=152 |
@@ -209,7 +209,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `gas-line` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `gas-line` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `gas-water-heater` | Service Schema & Registry | PASS | Valid service (published) |
-| `gas-water-heater` | Body Word Count | PASS | 1306 words (target 900-1500) |
+| `gas-water-heater` | Body Word Count | PASS | 1384 words (target 900-1500) |
 | `gas-water-heater` | Field Word Counts | PASS | All field counts within range |
 | `gas-water-heater` | Primary Keyword | PASS | "gas water heater service phoenix" in all required slots |
 | `gas-water-heater` | Title & Meta Length | PASS | title=55, meta=152 |
@@ -217,7 +217,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `gas-water-heater` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `gas-water-heater` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `heat-pump-water-heater` | Service Schema & Registry | PASS | Valid service (published) |
-| `heat-pump-water-heater` | Body Word Count | PASS | 1286 words (target 900-1500) |
+| `heat-pump-water-heater` | Body Word Count | PASS | 1368 words (target 900-1500) |
 | `heat-pump-water-heater` | Field Word Counts | PASS | All field counts within range |
 | `heat-pump-water-heater` | Primary Keyword | PASS | "heat pump water heater phoenix" in all required slots |
 | `heat-pump-water-heater` | Title & Meta Length | PASS | title=56, meta=146 |
@@ -241,7 +241,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `leak-detection-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `leak-detection-repair` | Internal Link Registry | PASS | 9 related slugs verified (9 services, 0 guides) |
 | `leak-detection` | Service Schema & Registry | PASS | Valid service (published) |
-| `leak-detection` | Body Word Count | PASS | 1218 words (target 900-1500) |
+| `leak-detection` | Body Word Count | PASS | 1236 words (target 900-1500) |
 | `leak-detection` | Field Word Counts | PASS | All field counts within range |
 | `leak-detection` | Primary Keyword | PASS | "leak detection phoenix" in all required slots |
 | `leak-detection` | Title & Meta Length | PASS | title=46, meta=147 |
@@ -273,7 +273,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `pipe-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `pipe-repair` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `plumbing-inspection` | Service Schema & Registry | PASS | Valid service (published) |
-| `plumbing-inspection` | Body Word Count | PASS | 1243 words (target 900-1500) |
+| `plumbing-inspection` | Body Word Count | PASS | 1326 words (target 900-1500) |
 | `plumbing-inspection` | Field Word Counts | PASS | All field counts within range |
 | `plumbing-inspection` | Primary Keyword | PASS | "plumbing inspection phoenix" in all required slots |
 | `plumbing-inspection` | Title & Meta Length | PASS | title=57, meta=150 |
@@ -281,7 +281,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `plumbing-inspection` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `plumbing-inspection` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `repiping` | Service Schema & Registry | PASS | Valid service (published) |
-| `repiping` | Body Word Count | PASS | 1013 words (target 900-1500) |
+| `repiping` | Body Word Count | PASS | 1026 words (target 900-1500) |
 | `repiping` | Field Word Counts | PASS | All field counts within range |
 | `repiping` | Primary Keyword | PASS | "repiping phoenix az" in all required slots |
 | `repiping` | Title & Meta Length | PASS | title=50, meta=153 |
@@ -297,7 +297,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `residential-plumbing` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `residential-plumbing` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `services` | Service Schema & Registry | PASS | Valid hub (published) |
-| `services` | Body Word Count | PASS | 557 words (target 500-1000) |
+| `services` | Body Word Count | PASS | 574 words (target 500-1000) |
 | `services` | Field Word Counts | PASS | All field counts within range |
 | `services` | Primary Keyword | PASS | "phoenix plumbing services" in all required slots |
 | `services` | Title & Meta Length | PASS | title=47, meta=148 |
@@ -313,7 +313,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `sewer-camera-inspection` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `sewer-camera-inspection` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `sewer-line-cleaning` | Service Schema & Registry | PASS | Valid service (published) |
-| `sewer-line-cleaning` | Body Word Count | PASS | 1283 words (target 900-1500) |
+| `sewer-line-cleaning` | Body Word Count | PASS | 1351 words (target 900-1500) |
 | `sewer-line-cleaning` | Field Word Counts | PASS | All field counts within range |
 | `sewer-line-cleaning` | Primary Keyword | PASS | "sewer line cleaning phoenix" in all required slots |
 | `sewer-line-cleaning` | Title & Meta Length | PASS | title=59, meta=152 |
@@ -337,7 +337,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `sewer-line-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `sewer-line-repair` | Internal Link Registry | PASS | 10 related slugs verified (8 services, 2 guides) |
 | `sewer-line-replacement` | Service Schema & Registry | PASS | Valid service (published) |
-| `sewer-line-replacement` | Body Word Count | PASS | 1156 words (target 900-1500) |
+| `sewer-line-replacement` | Body Word Count | PASS | 1288 words (target 900-1500) |
 | `sewer-line-replacement` | Field Word Counts | PASS | All field counts within range |
 | `sewer-line-replacement` | Primary Keyword | PASS | "sewer line replacement phoenix" in all required slots |
 | `sewer-line-replacement` | Title & Meta Length | PASS | title=49, meta=145 |
@@ -353,7 +353,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `sewer-line` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `sewer-line` | Internal Link Registry | PASS | 9 related slugs verified (9 services, 0 guides) |
 | `shower-valve-replacement` | Service Schema & Registry | PASS | Valid service (published) |
-| `shower-valve-replacement` | Body Word Count | PASS | 1119 words (target 900-1500) |
+| `shower-valve-replacement` | Body Word Count | PASS | 1139 words (target 900-1500) |
 | `shower-valve-replacement` | Field Word Counts | PASS | All field counts within range |
 | `shower-valve-replacement` | Primary Keyword | PASS | "shower valve replacement phoenix" in all required slots |
 | `shower-valve-replacement` | Title & Meta Length | PASS | title=49, meta=151 |
@@ -361,7 +361,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `shower-valve-replacement` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `shower-valve-replacement` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `slab-leak-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `slab-leak-repair` | Body Word Count | PASS | 1156 words (target 900-1500) |
+| `slab-leak-repair` | Body Word Count | PASS | 1173 words (target 900-1500) |
 | `slab-leak-repair` | Field Word Counts | PASS | All field counts within range |
 | `slab-leak-repair` | Primary Keyword | PASS | "phoenix slab leak repair" in all required slots |
 | `slab-leak-repair` | Title & Meta Length | PASS | title=49, meta=151 |
@@ -417,7 +417,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `tankless-water-heater-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `tankless-water-heater-installation` | Internal Link Registry | PASS | 8 related slugs verified (7 services, 1 guides) |
 | `tankless-water-heater-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `tankless-water-heater-repair` | Body Word Count | PASS | 1003 words (target 900-1500) |
+| `tankless-water-heater-repair` | Body Word Count | PASS | 1067 words (target 900-1500) |
 | `tankless-water-heater-repair` | Field Word Counts | PASS | All field counts within range |
 | `tankless-water-heater-repair` | Primary Keyword | PASS | "tankless water heater repair phoenix" in all required slots |
 | `tankless-water-heater-repair` | Title & Meta Length | PASS | title=50, meta=155 |
@@ -425,7 +425,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `tankless-water-heater-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `tankless-water-heater-repair` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `toilet-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `toilet-installation` | Body Word Count | PASS | 1078 words (target 900-1500) |
+| `toilet-installation` | Body Word Count | PASS | 1091 words (target 900-1500) |
 | `toilet-installation` | Field Word Counts | PASS | All field counts within range |
 | `toilet-installation` | Primary Keyword | PASS | "toilet installation phoenix" in all required slots |
 | `toilet-installation` | Title & Meta Length | PASS | title=49, meta=145 |
@@ -433,7 +433,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `toilet-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `toilet-installation` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `toilet-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `toilet-repair` | Body Word Count | PASS | 1236 words (target 900-1500) |
+| `toilet-repair` | Body Word Count | PASS | 1254 words (target 900-1500) |
 | `toilet-repair` | Field Word Counts | PASS | All field counts within range |
 | `toilet-repair` | Primary Keyword | PASS | "toilet repair phoenix" in all required slots |
 | `toilet-repair` | Title & Meta Length | PASS | title=51, meta=149 |
@@ -441,7 +441,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `toilet-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `toilet-repair` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `toilet-replacement` | Service Schema & Registry | PASS | Valid service (published) |
-| `toilet-replacement` | Body Word Count | PASS | 1053 words (target 900-1500) |
+| `toilet-replacement` | Body Word Count | PASS | 1074 words (target 900-1500) |
 | `toilet-replacement` | Field Word Counts | PASS | All field counts within range |
 | `toilet-replacement` | Primary Keyword | PASS | "toilet replacement phoenix" in all required slots |
 | `toilet-replacement` | Title & Meta Length | PASS | title=52, meta=154 |
@@ -465,7 +465,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `trenchless-pipe-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `trenchless-pipe-repair` | Internal Link Registry | PASS | 8 related slugs verified (8 services, 0 guides) |
 | `trenchless-sewer-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `trenchless-sewer-repair` | Body Word Count | PASS | 1125 words (target 900-1500) |
+| `trenchless-sewer-repair` | Body Word Count | PASS | 1141 words (target 900-1500) |
 | `trenchless-sewer-repair` | Field Word Counts | PASS | All field counts within range |
 | `trenchless-sewer-repair` | Primary Keyword | PASS | "trenchless sewer repair in phoenix az" in all required slots |
 | `trenchless-sewer-repair` | Title & Meta Length | PASS | title=46, meta=149 |
@@ -473,7 +473,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `trenchless-sewer-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `trenchless-sewer-repair` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `water-filtration-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-filtration-installation` | Body Word Count | PASS | 1066 words (target 900-1500) |
+| `water-filtration-installation` | Body Word Count | PASS | 1080 words (target 900-1500) |
 | `water-filtration-installation` | Field Word Counts | PASS | All field counts within range |
 | `water-filtration-installation` | Primary Keyword | PASS | "water filtration installation phoenix" in all required slots |
 | `water-filtration-installation` | Title & Meta Length | PASS | title=55, meta=151 |
@@ -481,7 +481,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-filtration-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-filtration-installation` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `water-heater-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-heater-installation` | Body Word Count | PASS | 1067 words (target 900-1500) |
+| `water-heater-installation` | Body Word Count | PASS | 1085 words (target 900-1500) |
 | `water-heater-installation` | Field Word Counts | PASS | All field counts within range |
 | `water-heater-installation` | Primary Keyword | PASS | "water heater installation phoenix" in all required slots |
 | `water-heater-installation` | Title & Meta Length | PASS | title=48, meta=155 |
@@ -489,7 +489,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-heater-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-heater-installation` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `water-heater-maintenance` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-heater-maintenance` | Body Word Count | PASS | 1068 words (target 900-1500) |
+| `water-heater-maintenance` | Body Word Count | PASS | 1145 words (target 900-1500) |
 | `water-heater-maintenance` | Field Word Counts | PASS | All field counts within range |
 | `water-heater-maintenance` | Primary Keyword | PASS | "water heater maintenance phoenix" in all required slots |
 | `water-heater-maintenance` | Title & Meta Length | PASS | title=52, meta=155 |
@@ -497,7 +497,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-heater-maintenance` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-heater-maintenance` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `water-heater-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-heater-repair` | Body Word Count | PASS | 1161 words (target 900-1500) |
+| `water-heater-repair` | Body Word Count | PASS | 1178 words (target 900-1500) |
 | `water-heater-repair` | Field Word Counts | PASS | All field counts within range |
 | `water-heater-repair` | Primary Keyword | PASS | "water heater repair phoenix" in all required slots |
 | `water-heater-repair` | Title & Meta Length | PASS | title=42, meta=133 |
@@ -505,7 +505,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-heater-repair` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-heater-repair` | Internal Link Registry | PASS | 10 related slugs verified (8 services, 2 guides) |
 | `water-heater-replacement` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-heater-replacement` | Body Word Count | PASS | 1152 words (target 900-1500) |
+| `water-heater-replacement` | Body Word Count | PASS | 1170 words (target 900-1500) |
 | `water-heater-replacement` | Field Word Counts | PASS | All field counts within range |
 | `water-heater-replacement` | Primary Keyword | PASS | "water heater replacement phoenix" in all required slots |
 | `water-heater-replacement` | Title & Meta Length | PASS | title=47, meta=154 |
@@ -513,7 +513,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-heater-replacement` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-heater-replacement` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `water-heater` | Service Schema & Registry | PASS | Valid hub (published) |
-| `water-heater` | Body Word Count | PASS | 580 words (target 500-1000) |
+| `water-heater` | Body Word Count | PASS | 597 words (target 500-1000) |
 | `water-heater` | Field Word Counts | PASS | All field counts within range |
 | `water-heater` | Primary Keyword | PASS | "phoenix water heater services" in all required slots |
 | `water-heater` | Title & Meta Length | PASS | title=47, meta=126 |
@@ -521,7 +521,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-heater` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-heater` | Internal Link Registry | PASS | 11 related slugs verified (11 services, 0 guides) |
 | `water-line-repair` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-line-repair` | Body Word Count | PASS | 1153 words (target 900-1500) |
+| `water-line-repair` | Body Word Count | PASS | 1169 words (target 900-1500) |
 | `water-line-repair` | Field Word Counts | PASS | All field counts within range |
 | `water-line-repair` | Primary Keyword | PASS | "water line repair phoenix" in all required slots |
 | `water-line-repair` | Title & Meta Length | PASS | title=59, meta=150 |
@@ -537,7 +537,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-line-replacement` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-line-replacement` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `water-softener-installation` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-softener-installation` | Body Word Count | PASS | 1019 words (target 900-1500) |
+| `water-softener-installation` | Body Word Count | PASS | 1037 words (target 900-1500) |
 | `water-softener-installation` | Field Word Counts | PASS | All field counts within range |
 | `water-softener-installation` | Primary Keyword | PASS | "water softener installation phoenix" in all required slots |
 | `water-softener-installation` | Title & Meta Length | PASS | title=50, meta=148 |
@@ -545,7 +545,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-softener-installation` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-softener-installation` | Internal Link Registry | PASS | 9 related slugs verified (7 services, 2 guides) |
 | `water-softener-repair-service` | Service Schema & Registry | PASS | Valid service (published) |
-| `water-softener-repair-service` | Body Word Count | PASS | 1076 words (target 900-1500) |
+| `water-softener-repair-service` | Body Word Count | PASS | 1152 words (target 900-1500) |
 | `water-softener-repair-service` | Field Word Counts | PASS | All field counts within range |
 | `water-softener-repair-service` | Primary Keyword | PASS | "water softener repair phoenix" in all required slots |
 | `water-softener-repair-service` | Title & Meta Length | PASS | title=49, meta=150 |
@@ -553,7 +553,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `water-softener-repair-service` | Phoenix Claims & Sources | PASS | All local claims hedged or sourced |
 | `water-softener-repair-service` | Internal Link Registry | PASS | 7 related slugs verified (7 services, 0 guides) |
 | `water-treatment` | Service Schema & Registry | PASS | Valid hub (published) |
-| `water-treatment` | Body Word Count | PASS | 537 words (target 500-1000) |
+| `water-treatment` | Body Word Count | PASS | 549 words (target 500-1000) |
 | `water-treatment` | Field Word Counts | PASS | All field counts within range |
 | `water-treatment` | Primary Keyword | PASS | "phoenix water treatment services" in all required slots |
 | `water-treatment` | Title & Meta Length | PASS | title=49, meta=152 |
@@ -573,7 +573,7 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `drain-cleaning` | Duplicate Content (<15%) | PASS | Max overlap 0.7% with drain-and-sewer |
 | `electric-water-heater` | Duplicate Content (<15%) | PASS | Max overlap 0.5% with gas-water-heater |
 | `emergency-drain-cleaning` | Duplicate Content (<15%) | PASS | Max overlap 0.4% with main-drain-cleaning |
-| `emergency-plumber` | Duplicate Content (<15%) | PASS | Max overlap 0.5% with services |
+| `emergency-plumber` | Duplicate Content (<15%) | PASS | Max overlap 0.5% with leak-detection-repair |
 | `faucet-installation` | Duplicate Content (<15%) | PASS | Max overlap 1.2% with water-heater |
 | `faucet-repair` | Duplicate Content (<15%) | PASS | Max overlap 0.2% with toilet |
 | `faucets-fixtures` | Duplicate Content (<15%) | PASS | Max overlap 0.2% with bathtub-repair-replacement |
@@ -612,23 +612,23 @@ Blog & Cost-Guide posts: 11 (8 published, 3 draft)
 | `sump-pump` | Duplicate Content (<15%) | PASS | Max overlap 0.6% with sump-pump-repair |
 | `tankless-water-heater-installation` | Duplicate Content (<15%) | PASS | Max overlap 0.3% with repiping |
 | `tankless-water-heater-repair` | Duplicate Content (<15%) | PASS | Max overlap 0.3% with toilet-repair |
-| `toilet-installation` | Duplicate Content (<15%) | PASS | Max overlap 1.7% with water-heater |
-| `toilet-repair` | Duplicate Content (<15%) | PASS | Max overlap 1.7% with water-heater |
+| `toilet-installation` | Duplicate Content (<15%) | PASS | Max overlap 1.6% with water-heater |
+| `toilet-repair` | Duplicate Content (<15%) | PASS | Max overlap 1.6% with water-heater |
 | `toilet-replacement` | Duplicate Content (<15%) | PASS | Max overlap 1.4% with toilet-repair |
 | `toilet` | Duplicate Content (<15%) | PASS | Max overlap 1.3% with toilet-repair |
 | `trenchless-pipe-repair` | Duplicate Content (<15%) | PASS | Max overlap 0.3% with main-drain-cleaning |
 | `trenchless-sewer-repair` | Duplicate Content (<15%) | PASS | Max overlap 0.3% with sewer-line-replacement |
 | `water-filtration-installation` | Duplicate Content (<15%) | PASS | Max overlap 0.1% with garbage-disposal-installation |
 | `water-heater-installation` | Duplicate Content (<15%) | PASS | Max overlap 2.5% with water-heater |
-| `water-heater-maintenance` | Duplicate Content (<15%) | PASS | Max overlap 0.6% with water-heater-repair |
+| `water-heater-maintenance` | Duplicate Content (<15%) | PASS | Max overlap 0.5% with water-heater-repair |
 | `water-heater-repair` | Duplicate Content (<15%) | PASS | Max overlap 1.0% with water-heater |
-| `water-heater-replacement` | Duplicate Content (<15%) | PASS | Max overlap 3.4% with water-heater |
-| `water-heater` | Duplicate Content (<15%) | PASS | Max overlap 3.4% with water-heater-replacement |
+| `water-heater-replacement` | Duplicate Content (<15%) | PASS | Max overlap 3.3% with water-heater |
+| `water-heater` | Duplicate Content (<15%) | PASS | Max overlap 3.3% with water-heater-replacement |
 | `water-line-repair` | Duplicate Content (<15%) | PASS | Max overlap 0.6% with burst-pipe-repair |
 | `water-line-replacement` | Duplicate Content (<15%) | PASS | Max overlap 0.3% with water-line-repair |
-| `water-softener-installation` | Duplicate Content (<15%) | PASS | Max overlap 2.4% with water-treatment |
+| `water-softener-installation` | Duplicate Content (<15%) | PASS | Max overlap 2.3% with water-treatment |
 | `water-softener-repair-service` | Duplicate Content (<15%) | PASS | Max overlap 0.7% with water-heater |
-| `water-treatment` | Duplicate Content (<15%) | PASS | Max overlap 2.4% with water-softener-installation |
+| `water-treatment` | Duplicate Content (<15%) | PASS | Max overlap 2.3% with water-softener-installation |
 | `backflow-testing` | Keyword Cannibalization | PASS | Unique primaryKeyword |
 | `basement-leak-repair` | Keyword Cannibalization | PASS | Unique primaryKeyword |
 | `bathtub-repair-replacement` | Keyword Cannibalization | PASS | Unique primaryKeyword |

@@ -9,8 +9,8 @@ interface StandardsListProps {
 export function StandardsList({ site }: StandardsListProps) {
   const standards: Array<{ label: string; desc: string }> = [
     {
-      label: `Licensed Arizona Plumbing Contractor (ROC #${site.licensee.rocNumber})`,
-      desc: "Contractor is vetted, bonded, and registered with the Arizona Registrar of Contractors under Class CR-37.",
+      label: "Licensed Arizona Plumbing Contractor",
+      desc: "Plumbing work is performed by licensed Arizona plumbing contractors operating in Maricopa County.",
     },
   ];
 

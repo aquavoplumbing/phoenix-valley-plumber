@@ -13,7 +13,6 @@ interface ContactVerificationCardProps {
 
 export function ContactVerificationCard({ site, initialStatus }: ContactVerificationCardProps) {
   const hoursSummary = formatHoursSummary(site.hours);
-  const rocUrl = "https://roc.az.gov/";
 
   return (
     <section className={styles.section} aria-labelledby="contact-verify-heading">
@@ -69,14 +68,7 @@ export function ContactVerificationCard({ site, initialStatus }: ContactVerifica
 
             <div className={styles.rocCheckLink}>
               <ShieldIcon size={16} />
-              <a
-                href={rocUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                data-track-roc="about-contact-verify"
-              >
-                Verify ROC #{site.licensee.rocNumber} on Arizona Registrar of Contractors ↗
-              </a>
+              <span>Licensed Arizona Plumbing Contractor</span>
             </div>
           </div>
         </div>

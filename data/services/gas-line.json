@@ -16,7 +16,7 @@
     "h1": "Phoenix Gas Line Services"
   },
   "intro": {
-    "answerFirst": "Fuel-gas piping demands strict sizing, proper materials, and careful pressure testing. Our phoenix gas line services cover new appliance branch lines, outdoor kitchen and pool-heater runs, tankless gas upsizing, and pressure-tested leak repairs. If you suspect an active gas leak, evacuate immediately and call 911 and your gas utility before calling a plumber.",
+    "answerFirst": "Fuel-gas piping demands strict sizing, proper materials, and careful pressure testing. Phoenix gas line services connect homeowners with participating licensed plumbers for new appliance branch lines, outdoor kitchen and pool-heater runs, tankless gas upsizing, and pressure-tested leak repairs. If you suspect an active gas leak, evacuate immediately and call 911 and your gas utility before calling a plumber.",
     "support": "Never attempt DIY gas pipe work—licensed testing protects your home and family."
   },
   "emergency": {
@@ -36,8 +36,8 @@
         "text": "Contact emergency services and Southwest Gas from outside to secure the meter."
       },
       {
-        "title": "Call us for licensed repair",
-        "text": "Once the meter is secured, call our plumbers for pressure testing and code-compliant line repairs."
+        "title": "Call to connect with a licensed plumber",
+        "text": "Once the meter is secured, call to schedule a participating plumber for pressure testing and code-compliant line repairs."
       }
     ]
   },
@@ -86,8 +86,8 @@
       "a": "Leave the home immediately without touching light switches, garage door openers, or phones, and call 911 and your local gas utility from outside. Call a licensed plumber only after the area is safe and the utility has secured the meter."
     },
     {
-      "q": "Can you extend a gas line to my backyard BBQ or fire pit?",
-      "a": "Yes. We calculate total BTU demand from your gas meter, size the underground piping for every appliance on the branch, install approved corrosion-protected piping materials with tracer wire, and pressure-test the entire line thoroughly before trench burial and final hookup."
+      "q": "Can a plumber extend a gas line to my backyard BBQ or fire pit?",
+      "a": "Yes. Participating plumbers calculate total BTU demand from your gas meter, size the underground piping for every appliance on the branch, install approved corrosion-protected piping materials with tracer wire, and pressure-test the entire line thoroughly before trench burial and final hookup."
     },
     {
       "q": "Do I need a permit for new gas line installation?",
@@ -102,8 +102,8 @@
       "a": "Tankless water heaters draw high BTU loads instantaneously to heat water on demand. An undersized existing half-inch gas pipe can starve the burner during peak hot-water flow, trigger ignition error codes, and require pipe upsizing back toward the main trunk."
     },
     {
-      "q": "Do you work on both natural gas and propane lines?",
-      "a": "Yes, our licensed plumbers size, install, repair, and pressure-test both natural gas lines and residential propane piping systems, carefully matching pipe diameters, pressure regulators, sediment traps, and appliance shutoff valves to your home's specific fuel source, BTU load, and equipment."
+      "q": "Do participating plumbers work on both natural gas and propane lines?",
+      "a": "Yes, participating licensed plumbers carefully size, install, repair, and pressure-test both natural gas lines and residential propane piping systems, matching pipe diameters, pressure regulators, sediment traps, and appliance shutoff valves to your home's specific fuel source, BTU load, and equipment."
     }
   ],
   "related": {
@@ -112,15 +112,23 @@
       "gas-line-installation",
       "gas-line-repair"
     ],
-    "siblings": []
+    "siblings": [
+      "tankless-water-heater-installation",
+      "gas-water-heater",
+      "emergency-plumber"
+    ],
+    "inBodyLinks": [
+      {
+        "sentence": "Adding an outdoor BBQ island, range, or pool heater line? See",
+        "anchorText": "Gas Line Installation in Phoenix, AZ",
+        "slug": "gas-line-installation"
+      },
+      {
+        "sentence": "Need pressure testing or repairs for a red-tagged gas meter? Explore",
+        "anchorText": "Gas Line Repair in Phoenix, AZ",
+        "slug": "gas-line-repair"
+      }
+    ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/gas-line-service.jpg",
-      "alt": "Exterior residential gas piping with yellow shutoff valve and pressure-test gauge on a Phoenix patio wall",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

@@ -3,22 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "tankless water heater installation phoenix",
     "secondaryKeywords": [
-      "tankless water heater phoenix az",
-      "tankless water heater repair phoenix",
-      "on demand water heater phoenix",
-      "tankless descaling phoenix"
+      "tankless water heater installation phoenix az",
+      "tankless water heater installation",
+      "tankless hot water heater installation",
+      "tankless water heater installation cost",
+      "electric tankless water heater installation",
+      "tankless gas water heater installation",
+      "cost of tankless water heater installation",
+      "on demand water heater phoenix"
     ],
-    "title": "Tankless Water Heater Installation Phoenix | Call",
-    "metaDescription": "Considering tankless water heater installation Phoenix homes need sized for hard water? Call to review gas capacity, venting, and descaling options.",
+    "title": "Tankless Water Heater Installation Phoenix, AZ | Sizing",
+    "metaDescription": "Considering tankless water heater installation Phoenix homes need sized for hard water? Call to review gas, electric, venting, and descaling options.",
     "h1": "Tankless Water Heater Installation in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Thinking about tankless water heater installation Phoenix homeowners choose for continuous hot water and saved garage floor space? Tankless systems heat water on demand without keeping a large tank hot all day, but they require proper flow sizing, adequate gas or electrical capacity, dedicated venting, and hard-water protection. Call us to see whether a tankless unit fits your home.",
-    "support": "We also service and descale existing tankless units experiencing temperature swings or error codes."
+    "answerFirst": "Thinking about tankless water heater installation Phoenix homeowners choose for continuous hot water and saved garage floor space? Tankless systems heat water on demand without keeping a large tank hot all day, but they require proper flow sizing, adequate gas or electrical capacity, dedicated venting, and hard-water protection. Call our dispatch line to connect with an independent licensed plumber and see if tankless fits your home.",
+    "support": "Connected plumbers also service and descale existing tankless units experiencing temperature swings or error codes."
   },
   "symptoms": [
     {
@@ -50,18 +54,33 @@
       "title": "Concerned about tank rupture leaks",
       "text": "Eliminating a 50-gallon overhead or interior storage tank reduces the volume of standing water inside the home.",
       "icon": "shield-check"
+    },
+    {
+      "title": "Adding a casita or outdoor kitchen",
+      "text": "Detached guest quarters or patio sinks often benefit from dedicated point-of-use on-demand water heating.",
+      "icon": "wrench"
+    },
+    {
+      "title": "Reducing standby tank heating",
+      "text": "Heating water only when fixtures open avoids keeping dozens of gallons hot overnight or while away.",
+      "icon": "gauge"
     }
   ],
   "methods": [
     {
       "title": "Gas Condensing & Non-Condensing Installs",
       "whenItFits": "Homes with natural gas or propane service looking for high flow rates",
-      "text": "Gas tankless units deliver strong simultaneous shower capacity. We verify gas pipe diameter and BTU load, install approved stainless or PVC exhaust venting, and add isolation service valves for future flushing."
+      "text": "Tankless gas water heater installation delivers strong simultaneous shower capacity. Your plumber verifies gas pipe diameter and BTU load, installs approved stainless or PVC exhaust venting, and adds isolation service valves for future flushing."
+    },
+    {
+      "title": "Electric Tankless & Point-of-Use Units",
+      "whenItFits": "All-electric casitas, remote bathrooms, or homes with upgraded 200-amp panels",
+      "text": "For electric tankless water heater installation, a licensed plumber confirms breaker capacity and wire gauge requirements first, since whole-home electric models draw heavy amperage while point-of-use units serve single sinks."
     },
     {
       "title": "Flow-Rate Sizing & Recirculation Setup",
       "whenItFits": "Larger Phoenix floor plans where fixtures sit far from the garage",
-      "text": "We calculate peak gallon-per-minute demand across showers, dishwashers, and laundry so your unit does not throttle under load. Built-in or external recirculation options help reduce hot-water wait times."
+      "text": "Your plumber calculates peak gallon-per-minute demand across showers, dishwashers, and laundry so the unit does not throttle under load. Built-in or external recirculation options help reduce hot-water wait times."
     },
     {
       "title": "Hard-Water Protection & Descaling Valves",
@@ -107,18 +126,30 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Count how many showers and appliances run simultaneously at peak times.",
+      "Check whether your home has natural gas piping or electric-only service.",
+      "Note the amperage rating on your main electrical panel before calling."
+    ],
+    "callWhen": [
+      "You want to convert from a standard tank to a gas or electric tankless model.",
+      "Your current tankless unit flashes error codes or fluctuates in temperature.",
+      "You are unsure if existing gas piping or venting supports a high-BTU unit."
+    ]
+  },
   "process": [
     {
       "title": "Call to check demand & fuel",
-      "text": "Share how many bathrooms you run at once and whether your home has natural gas or electric."
+      "text": "Share with our dispatch team how many bathrooms run at once and whether your home has natural gas or electric."
     },
     {
       "title": "On-site gas & vent audit",
-      "text": "A licensed plumber checks gas meter capacity, pipe sizing, vent paths, and water hardness."
+      "text": "An independent licensed plumber checks gas meter capacity, pipe sizing, vent paths, and water hardness."
     },
     {
       "title": "Precision install & commissioning",
-      "text": "We mount the unit with flush valves, test combustion and flow rates, and walk you through upkeep."
+      "text": "Your plumber mounts the unit with flush valves, tests combustion and flow rates, and walks you through upkeep."
     }
   ],
   "phoenixAngle": {
@@ -135,7 +166,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Tankless installation costs vary widely depending on whether your home already has the gas volume, venting, and water quality support required.",
+    "intro": "Tankless water heater installation cost depends on gas volume, venting, electrical capacity, and water treatment.",
     "factors": [
       {
         "title": "Gas line upsizing",
@@ -151,7 +182,11 @@
       },
       {
         "title": "Electrical outlet and condensate drain",
-        "text": "Wall-mounted units need a nearby power receptacle and, for condensing models, a neutralized condensate drain."
+        "text": "Wall-mounted gas units need a nearby power receptacle and, for condensing models, a neutralized condensate drain."
+      },
+      {
+        "title": "Electric panel capacity",
+        "text": "Whole-home electric tankless models may require multiple high-amperage breakers and electrical panel upgrades."
       }
     ]
   },
@@ -161,16 +196,24 @@
       "a": "Tankless units fit homeowners who want continuous hot water, have natural gas service, and plan to stay in the home long enough to maintain annual descaling. If your home only has standard electrical service or you want the simplest replacement, a tank is often more practical."
     },
     {
+      "q": "What affects tankless water heater installation cost in Phoenix?",
+      "a": "Cost of tankless water heater installation depends on unit GPM capacity, condensing versus non-condensing venting, whether gas lines need upsizing, electrical receptacle or panel work, condensate drainage, and adding scale protection. Your plumber reviews the full installation scope before starting work."
+    },
+    {
+      "q": "Is an electric tankless water heater practical for a whole Phoenix home?",
+      "a": "Whole-home electric tankless units draw very high amperage and often need multiple double-pole breakers and a 200-amp or larger service panel. Smaller point-of-use electric models work well for single casita baths or remote kitchen sinks, while gas tankless suits multi-shower homes."
+    },
+    {
       "q": "Do tankless water heaters need special maintenance in Phoenix?",
       "a": "Yes. Because Phoenix water is very hard, mineral scale builds up inside the narrow heat exchanger if left unserviced. Installing service isolation valves allows a plumber to flush the unit with descaling solution regularly, and pairing it with a water softener helps slow buildup."
     },
     {
       "q": "Can I switch from an electric tank to a gas tankless unit?",
-      "a": "In many cases yes, provided natural gas is available at your home and the meter can support the added BTU load. We inspect your gas line sizing, exhaust venting route, and electrical circuit before recommending a conversion so you know exactly what upgrades are involved."
+      "a": "In many cases yes, provided natural gas is available at your home and the meter can support the added BTU load. Your plumber inspects gas line sizing, exhaust venting route, and electrical circuits before recommending a conversion so you know what upgrades apply."
     },
     {
       "q": "Why does my existing tankless water heater turn cold mid-shower?",
-      "a": "A sudden drop to cold water—often called a cold-water sandwich—or an intermittent shutoff can result from a scaled-up flow sensor, clogged inlet screen, or minimum-flow threshold issue. Call us to inspect the error history, clean the filter, and descale the unit."
+      "a": "A sudden drop to cold water—often called a cold-water sandwich—or an intermittent shutoff can result from a scaled-up flow sensor, clogged inlet screen, or minimum-flow threshold issue. Call to connect with a plumber to inspect error history and descale the unit."
     },
     {
       "q": "Does a tankless water heater save space in a small garage?",
@@ -178,7 +221,7 @@
     },
     {
       "q": "Will a tankless water heater work during a power outage?",
-      "a": "No, standard gas tankless heaters rely on electricity to power their electronic ignition, control board, and exhaust fan. If backup hot water during outages matters to you, ask us about how tankless and standing-pilot tank options compare for your home."
+      "a": "No, standard gas tankless heaters rely on electricity to power their electronic ignition, control board, and exhaust fan. If backup hot water during outages matters to you, ask your plumber how tankless and standing-pilot tank options compare for your home."
     }
   ],
   "related": {
@@ -186,6 +229,8 @@
     "siblings": [
       "water-heater-installation",
       "water-heater-replacement",
+      "tankless-water-heater-repair",
+      "water-heater-maintenance",
       "water-softener-installation",
       "gas-line-installation"
     ],
@@ -200,14 +245,27 @@
         "sentence": "Need gas piping upgraded for a high-BTU burner? See",
         "anchorText": "Gas Line Installation in Phoenix",
         "slug": "gas-line-installation"
+      },
+      {
+        "sentence": "Already have a tankless unit flashing error codes? View",
+        "anchorText": "Tankless Water Heater Repair in Phoenix",
+        "slug": "tankless-water-heater-repair"
+      },
+      {
+        "sentence": "Comparing tankless against a standard storage swap? Check",
+        "anchorText": "Water Heater Replacement in Phoenix",
+        "slug": "water-heater-replacement"
       }
+    ],
+    "guides": [
+      "what-is-hard-water-phoenix"
     ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
       "src": "/img/services/tankless-water-heater.jpg",
-      "alt": "Wall-mounted tankless water heater with neat copper and PEX piping and brass isolation valves in a Phoenix garage",
+      "alt": "Wall-mounted tankless water heater with copper piping and brass isolation valves",
       "width": 1376,
       "height": 768
     }

@@ -77,7 +77,7 @@ export default async function OpenGraphImage({
               color: "#BAE6FD",
             }}
           >
-            ROC #{site.licensee.rocNumber}
+            Licensed AZ Plumbing Contractor
           </div>
         </div>
 

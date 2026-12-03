@@ -7,6 +7,9 @@
   "seo": {
     "primaryKeyword": "bathtub repair replacement phoenix",
     "secondaryKeywords": [
+      "bathroom plumbing phoenix",
+      "bathroom plumbing repair",
+      "bathroom plumbing services",
       "bathtub installation phoenix az",
       "tub drain repair phoenix",
       "freestanding tub plumbing phoenix",
@@ -17,7 +20,7 @@
     "h1": "Bathtub Repair & Replacement in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Whether you are dealing with a corroded tub drain leaking into the ceiling below, a faulty overflow waste shoe, or upgrading to a freestanding soaking tub in your master suite, professional bathtub repair replacement Phoenix homeowners trust ensures leak-free drainage and code-compliant plumbing. Our licensed technicians repair tub diverter valves, clear dense hair traps, and install alcove, drop-in, and freestanding tubs with precision.",
+    "answerFirst": "Whether you are dealing with a corroded tub drain leaking into the ceiling below, a faulty overflow waste shoe, or upgrading to a freestanding soaking tub in your master suite, professional bathtub repair replacement Phoenix homeowners trust ensures leak-free drainage and code-compliant plumbing. Participating licensed plumbers handle bathroom plumbing repair for tub diverter valves, hair traps, and alcove, drop-in, and freestanding tub installations.",
     "support": "Proper tub trap alignment, solid mortar bedding, and flexible slip-joint seals prevent hidden structural water damage beneath tub skirts."
   },
   "emergency": {
@@ -37,8 +40,8 @@
         "text": "Place plastic bins or towels beneath ceiling water drips on lower floors to minimize drywall and wood flooring damage."
       },
       {
-        "title": "Call our licensed bathtub plumbing team",
-        "text": "Tell us whether you need emergency leak repair or are planning a planned bathtub upgrade or replacement."
+        "title": "Call to connect with a licensed bathtub plumber",
+        "text": "Describe whether you need emergency tub leak repair or are planning a scheduled bathtub upgrade or replacement."
       }
     ]
   },
@@ -78,17 +81,17 @@
     {
       "title": "Waste & Overflow Shoe Assembly Replacement",
       "whenItFits": "The primary repair method when water leaks from beneath the tub during draining or when mechanical pop-up stoppers fail.",
-      "text": "We access the rear wall or underfloor, remove corroded brass or thin plastic waste-and-overflow piping, and install heavy Schedule 40 PVC assemblies."
+      "text": "Your plumber accesses the rear wall or underfloor, removes corroded brass or thin plastic waste-and-overflow piping, and installs heavy Schedule 40 PVC assemblies."
     },
     {
       "title": "Freestanding & Luxury Soaking Tub Installation",
       "whenItFits": "Ideal for bathroom remodels upgrading standard builder alcove tubs to elegant freestanding acrylic or cast-iron soaking tubs.",
-      "text": "We rough-in dedicated drop-in drain bodies, run rigid copper lines, align floor drain hubs cleanly, and secure freestanding tub fillers."
+      "text": "Technicians rough in dedicated drop-in drain bodies, run rigid copper lines, align floor drain hubs cleanly, and secure freestanding tub fillers."
     },
     {
       "title": "Tub Spout Diverter & Pressure-Balancing Valve Upgrades",
       "whenItFits": "Recommended when shower water continues pouring from the tub spout or temperature fluctuates dangerously when other taps open.",
-      "text": "We install new full-flow brass tub spouts and upgrade wall rough-in mixing valves with anti-scald pressure-balancing technology."
+      "text": "Plumbers install new full-flow brass tub spouts and upgrade wall rough-in mixing valves with anti-scald pressure-balancing technology."
     }
   ],
   "diy": {
@@ -115,14 +118,14 @@
     },
     {
       "title": "Repair or install & water test",
-      "text": "We install new Schedule 40 drain piping or complete tub units, fill to the overflow line, and verify zero leaks."
+      "text": "Your plumber installs new Schedule 40 drain piping or complete tub units, fills to the overflow line, and verifies zero leaks."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Phoenix Hard Water & Dry Air Impact Bathtub Plumbing",
     "paragraphs": [
       "Bathtub plumbing fixtures in the Phoenix Valley are heavily impacted by extreme municipal tap water mineral hardness. In our hot desert climate, dissolved calcium carbonate and magnesium deposit thick white mineral crusts inside tub spout diverter gates, waste-and-overflow linkages, and brass drain clicker mechanisms. Over time, these minerals seize moving diverter parts, causing shower water to dribble uselessly from tub spouts.",
-      "Furthermore, Phoenix's extremely low indoor humidity dries out builder-grade acrylic tub caulking and rubber waste gaskets, leading to unseen leaks that soak subfloor framing when tubs are filled. Our licensed plumbing technicians install heavy-duty brass valves, solid PVC waste shoes, and 100% silicone mildew-resistant seals designed to endure intense Valley conditions."
+      "Furthermore, Phoenix's extremely low indoor humidity dries out builder-grade acrylic tub caulking and rubber waste gaskets, leading to unseen leaks that soak subfloor framing when tubs are filled. Participating licensed plumbers install heavy-duty brass valves, solid PVC waste shoes, and mildew-resistant silicone seals designed to endure Valley conditions."
     ],
     "facts": [
       {
@@ -149,10 +152,18 @@
       {
         "title": "Mortar base bedding installation",
         "text": "Setting acrylic tub basins in structural wet mortar beds prevents future floor flexing, squeaking, and basin cracking."
+      },
+      {
+        "title": "Tub spout diverter & mixing valve upgrades",
+        "text": "Replacing a corroded rough-in shower mixing valve behind tile adds plumbing scope compared to swapping a threaded tub spout."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "What affects bathtub repair or replacement cost in Phoenix?",
+      "a": "Bathtub plumbing cost depends on whether you only need a waste-and-overflow shoe repair or a full alcove-to-freestanding tub replacement, wall or subfloor access, mortar base bedding, and whether the rough-in mixing valve is upgraded. Your plumber outlines the scope before work begins."
+    },
     {
       "q": "Why is water dripping through the ceiling whenever someone takes a bath?",
       "a": "Water dripping into the room below is almost always caused by a failed tub waste-and-overflow assembly or a degraded rubber drain gasket seal. When the tub is filled with heavy water weight or drained, water seeps through the unsealed connection and drips directly through ceiling drywall."
@@ -197,6 +208,11 @@
         "sentence": "If your bathroom sink or vanity faucet is dripping, explore",
         "anchorText": "Faucet Repair in Phoenix, AZ",
         "slug": "faucet-repair"
+      },
+      {
+        "sentence": "Dealing with a slow tub drain or hair-clogged P-trap? See",
+        "anchorText": "Drain Cleaning in Phoenix, AZ",
+        "slug": "drain-cleaning"
       }
     ]
   },
@@ -204,7 +220,7 @@
   "images": {
     "hero": {
       "src": "/img/services/bathtub-shower-service.jpg",
-      "alt": "Modern freestanding soaking bathtub and floor-mounted faucet installation in a Phoenix bathroom remodel",
+      "alt": "Modern residential bathtub and shower fixture installation in a tiled bathroom",
       "width": 1376,
       "height": 768
     }

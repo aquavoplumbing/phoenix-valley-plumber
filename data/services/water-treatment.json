@@ -19,8 +19,8 @@
     "h1": "Phoenix Water Treatment Services"
   },
   "intro": {
-    "answerFirst": "Phoenix tap water is famously hard, leaving chalky calcium scale on faucets, spotting dishes, and putting extra wear on tank and tankless water heaters. Our phoenix water treatment services help you choose and install practical whole-home water softeners, carbon filtration, and drinking-water systems tailored to your household size and garage plumbing loop. Call us to discuss your options.",
-    "support": "We keep outdoor hose bibs and irrigation bypassed so you only soften indoor water. We also handle ongoing water softener maintenance and whole-house water filtration installation."
+    "answerFirst": "Phoenix tap water is famously hard, leaving chalky calcium scale on faucets, spotting dishes, and putting extra wear on tank and tankless water heaters. Phoenix water treatment services connect homeowners with participating licensed plumbers to choose and install practical whole-home water softeners, carbon filtration, and drinking-water systems tailored to your household size and garage plumbing loop. Call to discuss your options.",
+    "support": "Participating plumbers keep outdoor hose bibs and irrigation bypassed so only indoor water is softened, and handle water softener maintenance and whole-house water filtration installation."
   },
   "howToChoose": [
     {
@@ -71,7 +71,7 @@
       "a": "No. Salt-free conditioners leave calcium and magnesium in the water and only aim to reduce how tightly scale sticks to pipes. Only traditional ion-exchange water softeners physically remove hardness minerals from your indoor plumbing, water heater, and household bathroom fixtures."
     },
     {
-      "q": "Can you install a softener if my garage does not have a pre-plumbed loop?",
+      "q": "Can a plumber install a softener if my garage does not have a pre-plumbed loop?",
       "a": "Yes. When no loop exists, a licensed plumber can tie into the main supply line near your shutoff valve while keeping exterior hose bibs and yard irrigation lines bypassed on unsoftened city water so salt is not wasted outdoors unnecessarily."
     },
     {
@@ -94,13 +94,32 @@
       "water-softener-repair-service",
       "water-filtration-installation"
     ],
-    "siblings": []
+    "siblings": [
+      "water-heater-maintenance",
+      "tankless-water-heater-installation"
+    ],
+    "costGuide": "water-softener-installation-cost",
+    "guides": [
+      "what-is-hard-water-phoenix"
+    ],
+    "inBodyLinks": [
+      {
+        "sentence": "Ready to stop hard-water mineral scale with an ion-exchange system? See",
+        "anchorText": "Water Softener Installation in Phoenix, AZ",
+        "slug": "water-softener-installation"
+      },
+      {
+        "sentence": "Want whole-house carbon filtration or under-sink RO drinking water? Explore",
+        "anchorText": "Water Filtration Installation in Phoenix, AZ",
+        "slug": "water-filtration-installation"
+      }
+    ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/water-softener-system.jpg",
-      "alt": "Whole-home ion-exchange water softener system with copper bypass loop in an Arizona garage",
+      "src": "/img/blog/what-is-hard-water-phoenix-hero-16x9.webp",
+      "alt": "Hard water mineral scale buildup comparison for Phoenix residential plumbing",
       "width": 1376,
       "height": 768
     }

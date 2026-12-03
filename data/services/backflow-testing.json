@@ -9,19 +9,20 @@
     "secondaryKeywords": [
       "backflow testing phoenix az",
       "backflow testing services",
-      "backflow prevention service",
-      "backflow prevention inspection",
-      "annual backflow certification phoenix",
-      "backflow preventer testing phoenix",
-      "commercial backflow testing phoenix az"
+      "backflow prevention device testing",
+      "residential backflow testing",
+      "irrigation backflow testing",
+      "water backflow testing",
+      "backflow prevention repair",
+      "backflow prevention inspection"
     ],
-    "title": "Backflow Testing Phoenix, AZ | Certified Annual Inspection",
-    "metaDescription": "Received an annual backflow notice from your water utility? Call certified backflow testing Phoenix specialists for prompt on-site testing and city filing.",
+    "title": "Backflow Testing Phoenix, AZ | Annual Certification",
+    "metaDescription": "Need backflow testing Phoenix property owners trust? Connect with certified testers for annual irrigation, residential, and commercial certification.",
     "h1": "Backflow Testing in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Backflow preventers protect municipal drinking water from contamination caused by reverse pressure or backsiphonage from irrigation lines, commercial fire sprinklers, and industrial systems. Most Valley cities mandate annual inspection of backflow prevention assemblies. Professional backflow testing Phoenix property owners trust utilizes calibrated digital differential pressure gauges to verify check valves, relief ports, and shutoffs, filing reports directly with your city water utility.",
-    "support": "Failing to submit an annual backflow certification test by your city's compliance deadline can result in municipal water service shutoffs and costly fines. Our certified backflow testing services and backflow prevention inspection keep commercial and residential assemblies compliant."
+    "answerFirst": "Backflow preventers protect municipal drinking water from contamination caused by reverse pressure or backsiphonage from irrigation lines, pool autofills, and fire sprinklers. Valley cities mandate annual inspection of backflow prevention assemblies. Professional backflow testing Phoenix property owners rely on uses calibrated differential pressure gauges to verify check valves, relief ports, and shutoffs, then files passing reports directly with your city water utility.",
+    "support": "Missing your annual water backflow testing deadline can trigger municipal violation notices or water shutoffs. Call to connect with certified backflow testing services for residential backflow testing, irrigation assemblies, and backflow prevention repair."
   },
   "emergency": {
     "heading": "Received a municipal compliance notice or seeing a leaking backflow? Call now.",
@@ -40,8 +41,8 @@
         "text": "Leave the small brass slotted test cock valves closed; opening them incorrectly can introduce dirt or cause spray."
       },
       {
-        "title": "Call our state-certified backflow testing team",
-        "text": "We schedule prompt on-site testing, handle all diagnostic testing, and submit official certification forms directly to your water provider."
+        "title": "Call to schedule a state-certified backflow tester",
+        "text": "A participating certified tester schedules on-site testing, completes diagnostic checks, and submits official certification forms to your water provider."
       }
     ]
   },
@@ -80,18 +81,23 @@
   "methods": [
     {
       "title": "Calibrated Differential Pressure Gauge Certification",
-      "whenItFits": "The mandatory annual diagnostic test required for all commercial and residential backflow prevention assemblies.",
-      "text": "We connect certified differential pressure test gauges to each test cock, measuring exact PSI differential across check valves and relief vents."
+      "whenItFits": "The mandatory annual diagnostic test required for commercial and residential backflow prevention assemblies.",
+      "text": "Certified testers connect calibrated differential pressure gauges to each test cock, measuring exact PSI differential across check valves and relief vents."
+    },
+    {
+      "title": "Irrigation & Pool Autofill Backflow Testing",
+      "whenItFits": "Ideal for residential backflow testing on landscape sprinkler PVBs, HOA common-area manifolds, and swimming pool autofill lines.",
+      "text": "The tester verifies air inlet opening points, check valve sealing, and shutoff integrity to keep irrigation water isolated from potable supply."
     },
     {
       "title": "Internal Rebuild & Rubber Seal Kit Replacement",
       "whenItFits": "Required when an assembly fails differential testing due to worn rubber discs, mineral-scored brass seats, or fatigued springs.",
-      "text": "We isolate water, remove access covers, clean calcium scale from valve seats, install factory rebuild kits, and re-test to verify passing PSI."
+      "text": "Your plumber isolates water, cleans calcium scale from valve seats, installs factory rebuild kits, and re-tests to verify passing PSI."
     },
     {
       "title": "Complete Backflow Assembly Replacement",
       "whenItFits": "Necessary when vintage brass valve bodies are cracked by winter freezes, obsolete without parts, or corroded beyond rebuild.",
-      "text": "We cut out the failing unit, install a lead-free USC-approved backflow assembly, install new shutoff valves, and perform certification testing."
+      "text": "The technician removes the failing unit, installs a lead-free USC-approved backflow assembly with new shutoff valves, and completes certification testing."
     }
   ],
   "diy": {
@@ -118,14 +124,14 @@
     },
     {
       "title": "Submit official city compliance filing",
-      "text": "We tag the assembly on-site and submit official passing test reports directly to your municipal water utility department."
+      "text": "The tester tags the assembly on-site and submits official passing test reports directly to your municipal water utility department."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Desert Water Quality & Municipal Codes Require Annual Testing",
     "paragraphs": [
-      "Across the Phoenix metropolitan area, municipal water providers—including City of Phoenix Water Services, Scottsdale Water, Mesa Energy Resources, and Epcor—strictly enforce cross-connection control programs mandated by the Arizona Department of Environmental Quality (ADEQ). Backflow prevention devices are essential because desert landscape irrigation systems utilize pressurized fertilizers, pesticides, and stagnant water that would pose severe health risks if siphoned back into public drinking mains.",
-      "Furthermore, Phoenix tap water carries heavy mineral hardness and chlorine disinfectants that degrade internal rubber seals, O-rings, and stainless check springs over time. A backflow preventer that appeared fine last season can develop a slow check valve failure that only calibrated differential pressure testing detects. Our certified technicians test, repair, and submit all paperwork seamlessly to keep your property fully compliant."
+      "Across the Phoenix metropolitan area, municipal water providers—including City of Phoenix Water Services, Scottsdale Water, Mesa Energy Resources, and Epcor—strictly enforce cross-connection control programs mandated by the Arizona Department of Environmental Quality (ADEQ). Backflow prevention devices are essential because desert landscape irrigation systems use pressurized fertilizers and stagnant water that pose health risks if siphoned back into public drinking mains.",
+      "Furthermore, Phoenix tap water carries heavy mineral hardness and chlorine disinfectants that degrade internal rubber seals, O-rings, and stainless check springs over time. A backflow preventer that passed last season can develop a slow check valve failure that only calibrated differential pressure testing detects. Participating certified testers inspect, repair, and submit compliance paperwork to keep your property compliant."
     ],
     "facts": [
       {
@@ -152,10 +158,22 @@
       {
         "title": "Municipal electronic filing fees",
         "text": "Certain Valley municipalities charge minor administrative portal fees to process and archive official annual compliance records."
+      },
+      {
+        "title": "Backflow repair vs. full replacement",
+        "text": "Replacing internal rubber seals and springs costs less than cutting out a freeze-cracked brass body and installing a new assembly."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "Who does backflow testing for residential irrigation and commercial lines?",
+      "a": "Certified Backflow Prevention Assembly Testers perform water backflow testing on residential irrigation PVBs, pool autofills, fire sprinkler lines, and commercial RPZ valves. Phoenix Valley Plumber connects property owners with participating licensed plumbers who hold active ABPA or ASSE testing certifications and submit city compliance filings."
+    },
+    {
+      "q": "What affects backflow testing cost in Phoenix?",
+      "a": "Backflow testing cost depends on the assembly type (PVB, double check, or RPZ), pipe diameter, physical accessibility, and municipal portal filing fees. If an assembly fails its differential test, internal seal kit rebuilds or full valve replacement add repair scope."
+    },
     {
       "q": "Why does the city require annual backflow testing in Phoenix?",
       "a": "Under the Arizona Department of Environmental Quality (ADEQ) and municipal city plumbing codes, annual backflow testing is required by law to protect the public potable drinking water supply from contamination. Regular testing verifies that check valves close tightly and relief ports open at proper pressures."
@@ -174,7 +192,7 @@
     },
     {
       "q": "Who submits the completed backflow test report to the city?",
-      "a": "Our state-certified backflow testing technicians handle the entire submission process for you. Following the test, we upload the official certified test report directly into your city water provider's electronic compliance portal (such as SwiftComply or BSI Online) and leave a physical tag on your device."
+      "a": "Your participating certified backflow tester handles the entire submission process for you. Following the test, the tester uploads the official certified test report directly into your city water provider's electronic compliance portal (such as SwiftComply or BSI Online) and leaves a physical tag on your device."
     },
     {
       "q": "Can I test my own backflow preventer myself?",
@@ -185,21 +203,21 @@
     "hub": "services",
     "siblings": [
       "water-line-repair",
-      "commercial-plumbing",
       "residential-plumbing",
       "plumbing-inspection",
-      "frozen-pipe-repair"
+      "frozen-pipe-repair",
+      "water-filtration-installation"
     ],
     "inBodyLinks": [
       {
-        "sentence": "If your outdoor backflow cracked during a winter freeze, see our specialized",
+        "sentence": "If your outdoor backflow cracked during a winter freeze, see our guide to",
         "anchorText": "Frozen Pipe Repair in Phoenix, AZ",
         "slug": "frozen-pipe-repair"
       },
       {
-        "sentence": "Need comprehensive commercial facility plumbing service? Explore",
-        "anchorText": "Commercial Plumbing in Phoenix, AZ",
-        "slug": "commercial-plumbing"
+        "sentence": "Need a broader evaluation of supply valves and water lines? Explore",
+        "anchorText": "Plumbing Inspection in Phoenix, AZ",
+        "slug": "plumbing-inspection"
       }
     ]
   },
@@ -207,7 +225,7 @@
   "images": {
     "hero": {
       "src": "/img/services/backflow-testing.jpg",
-      "alt": "Certified backflow prevention assembly testing with precision diagnostic gauges on a commercial riser",
+      "alt": "Certified tester checking a brass pressure vacuum breaker backflow assembly with gauges",
       "width": 1376,
       "height": 768
     }

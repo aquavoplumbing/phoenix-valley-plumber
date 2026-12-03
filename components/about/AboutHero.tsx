@@ -13,15 +13,15 @@ interface AboutHeroProps {
 export function AboutHero({ site, initialStatus }: AboutHeroProps) {
   const isPartner = site.operatingModel === "partner";
   const answerFirst = isPartner
-    ? `This website connects Phoenix homeowners with licensed plumbing contractor ${site.licensee.legalName} (ROC #${site.licensee.rocNumber}).`
-    : `${site.brand} is operated by ${site.licensee.legalName}, a licensed Arizona plumbing contractor (ROC #${site.licensee.rocNumber}).`;
+    ? `This website connects Phoenix homeowners with licensed Arizona plumbing contractors (${site.licensee.legalName}).`
+    : `${site.brand} is operated by ${site.licensee.legalName}, a licensed Arizona plumbing contractor.`;
 
   return (
     <section className={styles.hero} aria-labelledby="about-hero-heading">
       <div className="container">
         <div className={styles.eyebrow}>
           <ShieldIcon size={16} />
-          <span>Licensed Arizona Plumbing · ROC #{site.licensee.rocNumber}</span>
+          <span>Licensed Arizona Plumbing Contractor</span>
         </div>
 
         <h1 id="about-hero-heading" className={styles.title}>
@@ -39,7 +39,7 @@ export function AboutHero({ site, initialStatus }: AboutHeroProps) {
           />
           <StatusBadge hours={site.hours} initialStatus={initialStatus} variant="dark" />
           <a href="#license" className={styles.ghostLink}>
-            Verify our license ↓
+            Licensing details ↓
           </a>
         </div>
       </div>

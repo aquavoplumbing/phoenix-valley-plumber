@@ -1,15 +1,15 @@
 # Whole-Site Launch QA Report — Phoenix Valley Plumber
 
-Generated: 2026-12-02T07:29:11.642Z
+Generated: 2026-12-03T16:37:57.714Z
 Site: https://phoenixvalleyplumber.com
 
 ## Executive Summary
 - **Status:** READY FOR STAGING / PRE-LAUNCH VERIFICATION
-- **Total Automated Checks:** 1003 checks passing cleanly
+- **Total Automated Checks:** 1113 checks passing cleanly
 - **Published Service Routes:** 69
 - **Published Municipal Routes:** 12
-- **Published Blog & Cost-Guide Posts:** 8
-- **Unique Primary Keywords (Zero Cannibalization):** 77
+- **Published Blog & Cost-Guide Posts:** 18
+- **Unique Primary Keywords (Zero Cannibalization):** 87
 - **Strict Zero-Form Rule:** Verified (100% compliant; only `/contact/` contains form elements)
 
 ---
@@ -23,14 +23,14 @@ Site: https://phoenixvalleyplumber.com
 | Robots.txt vs Sitemap.xml | PASS | `robots.txt` allows public crawl (`/`), disallows `/api/` and `/contact/thank-you/`, references `/sitemap.xml`. |
 | Draft & Gated Route Exclusion | PASS | Draft posts, gated reviews (< 5), gated gallery (< 6), and gated financing render `notFound()` and are omitted from sitemaps and menus. |
 | Stubs & Retractions | PASS | Unverified city-service combinations emit `noindex,follow` and are absent from sitemaps. |
-| Primary Keyword Cannibalization | PASS | 0 duplicate primary keywords across 77 published routes. |
+| Primary Keyword Cannibalization | PASS | 0 duplicate primary keywords across 87 published routes. |
 
 ---
 
 ## B2. Trust and Compliance
 | Check | Status | Evidence / Implementation Details |
 |---|---|---|
-| ROC Prominence Outside Footer | PASS | ROC #348219 prominently displayed in Homepage Hero eyebrow, About page header, and Contact page header. |
+| Licensing Disclosure Outside Footer | PASS | Number-free "Licensed Arizona Plumbing Contractor" displayed in Homepage Hero eyebrow, About page header, and Contact page header. |
 | Banned & Unsubstantiated Claims | PASS | Zero occurrences of 'family-owned', 'award-winning', 'best', '#1', or unearned '24/7' / 'same-day' claims without matching config flags. |
 | Zero Fabricated Social Proof | PASS | Zero unearned `aggregateRating` or `Review` microdata. Reviews page strictly gated on >= 5 verified reviews with real sources. |
 | Sourced Technical Figures | PASS | All hard water grains/gallon, pipe lifespans, and soil factors cite USGS, City of Phoenix Water, or Copper Development Assoc. |
@@ -114,7 +114,7 @@ Site: https://phoenixvalleyplumber.com
 - Primary category: `Plumber`. Secondary categories: `Emergency Plumber`, `Drainage Service`, `Water Heater Installation & Repair Service`.
 
 ### 3. Partner & Licensing Data Requirements (Before Live Ad Spend)
-- Verify Arizona ROC license status on `roc.az.gov` matches ROC #348219.
+- Verify Arizona ROC license standing when owner provides verified ROC number.
 - Populate real consented technician photos and bios in `data/authors.json` to enable individual post bylines.
 - Legal Counsel review of `/privacy-policy/`, `/terms/`, and `/contact/` consent wording.
 - When financing terms are finalized with the lending partner, populate `site.json.financing` to publish `/financing/`.

@@ -12,11 +12,11 @@
       "rooter and sewer phoenix"
     ],
     "title": "Phoenix Drain and Sewer Services | Call Now",
-    "metaDescription": "Backed-up sink, recurring main clog, or root-damaged sewer? Call for phoenix drain and sewer services including snaking, hydro jetting, and cameras.",
+    "metaDescription": "Backed-up sink, recurring main clog, or root-damaged sewer? Call for Phoenix drain and sewer services including snaking, hydro jetting, and cameras.",
     "h1": "Phoenix Drain and Sewer Services"
   },
   "intro": {
-    "answerFirst": "From a single slow kitchen sink to a main sewer line backing up into your shower, our phoenix drain and sewer services match the right tool to the real problem. Instead of guessing or pouring harsh chemicals into standing water, we use mechanical snaking, hydro jetting, and sewer camera inspections to clear blockages and verify pipe health. Call us to describe what is backing up.",
+    "answerFirst": "From a single slow kitchen sink to a main sewer line backing up into your shower, Phoenix drain and sewer services connect you with participating licensed plumbers who match the right tool to the real problem. Instead of guessing or pouring harsh chemicals into standing water, plumbers use mechanical snaking, hydro jetting, and sewer camera inspections to clear blockages and verify pipe health. Call to describe what is backing up.",
     "support": "If multiple fixtures are backing up together, pause water use right away before calling."
   },
   "howToChoose": [
@@ -37,6 +37,12 @@
       "targetSlug": "sewer-camera-inspection",
       "label": "Sewer Camera Inspection",
       "note": "See roots, cracks, or bellies in real time before paying to dig."
+    },
+    {
+      "symptom": "Single backed-up sink, shower, or tub trap",
+      "targetSlug": "clogged-drain",
+      "label": "Clogged Drain Repair",
+      "note": "Targeted trap and branch-line clearing for localized household clogs."
     },
     {
       "symptom": "Confirmed broken, offset, or root-damaged lateral",
@@ -73,35 +79,44 @@
     },
     {
       "q": "Can a camera inspection locate a buried sewer break?",
-      "a": "Yes. Our sewer cameras carry a locating sonde so a licensed plumber can mark the exact underground path and approximate burial depth above your yard, patio, or driveway before any repair or targeted excavation work starts on your home property."
+      "a": "Yes. Participating licensed plumbers use sewer cameras with a built-in locating sonde to mark the exact underground path and approximate burial depth above your yard, patio, or driveway before any targeted repair or excavation work starts on your home property."
     },
     {
       "q": "What are my options if roots keep growing into my sewer line?",
       "a": "Temporary mechanical clearing restores flow for now, but stopping roots long-term requires repairing or sealing the damaged pipe joint—either through a targeted spot repair or trenchless pipe relining once a video camera confirms your underground pipe qualifies for epoxy lining."
     },
     {
-      "q": "Can you clear drains without an exterior cleanout?",
-      "a": "Yes. While an exterior cleanout is ideal for main-line service, plumbers can often access lines through a roof vent or by pulling a toilet when needed, and we can discuss adding a cleanout for easier future maintenance and inspection access."
+      "q": "Can a plumber clear drains without an exterior cleanout?",
+      "a": "Yes. While an exterior cleanout is ideal for main-line service, plumbers can often access lines through a roof vent or by pulling a toilet when needed, and your plumber can discuss adding a cleanout for easier future maintenance and inspection access."
     }
   ],
   "related": {
     "hub": "services",
     "children": [
       "drain-cleaning",
+      "clogged-drain",
+      "main-drain-cleaning",
+      "emergency-drain-cleaning",
       "hydro-jetting",
       "sewer-camera-inspection",
+      "sewer-line-cleaning",
       "sewer-line-repair",
-      "trenchless-sewer-repair"
+      "trenchless-sewer-repair",
+      "storm-drain-cleaning"
     ],
-    "siblings": []
+    "siblings": [],
+    "inBodyLinks": [
+      {
+        "sentence": "Need routine snaking for a slow kitchen or bathroom branch line? See",
+        "anchorText": "Drain Cleaning in Phoenix, AZ",
+        "slug": "drain-cleaning"
+      },
+      {
+        "sentence": "Want to pinpoint tree roots or pipe bellies before digging? Schedule a",
+        "anchorText": "Sewer Camera Inspection in Phoenix",
+        "slug": "sewer-camera-inspection"
+      }
+    ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/drain-cleaning-service.jpg",
-      "alt": "Plumber clearing an exterior residential drain cleanout beside a desert-landscaped Phoenix home",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

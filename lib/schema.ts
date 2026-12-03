@@ -85,8 +85,8 @@ export function buildPlumberSchema(params: {
     legalName: site.licensee.legalName,
     description:
       site.operatingModel === "partner"
-        ? `${site.brand} connects Phoenix and Valley homeowners with independent licensed Arizona plumbing contractors (ROC #${site.licensee.rocNumber}) for residential plumbing repairs, water heaters, drain cleaning, leak detection, and sewer line services.`
-        : `${site.brand} provides residential plumbing services in Phoenix, AZ and the surrounding Valley under Arizona ROC #${site.licensee.rocNumber}.`,
+        ? `${site.brand} connects Phoenix and Valley homeowners with independent licensed Arizona plumbing contractors for residential plumbing repairs, water heaters, drain cleaning, leak detection, and sewer line services.`
+        : `${site.brand} provides residential plumbing services in Phoenix, AZ and the surrounding Valley.`,
     url: `${siteUrl}/`,
     telephone: site.phone.e164,
     ...(site.contactEmail ? { email: site.contactEmail } : {}),
@@ -563,7 +563,7 @@ export function buildAboutPageSchema(params: {
     "@id": `${siteUrl}/about/#webpage`,
     url: `${siteUrl}/about/`,
     name: `About ${site.brand} | Licensed Plumbing`,
-    description: `Learn how ${site.brand} connects Phoenix Valley homeowners with licensed Arizona plumbing contractor ROC #${site.licensee.rocNumber}.`,
+    description: `Learn how ${site.brand} connects Phoenix Valley homeowners with licensed Arizona plumbing contractors.`,
     mainEntity: {
       "@id": `${siteUrl}/#plumber`,
     },
@@ -574,7 +574,6 @@ export function buildAboutPageSchema(params: {
     aboutPageSchema.provider = {
       "@type": "Organization",
       name: site.licensee.legalName,
-      identifier: `ROC #${site.licensee.rocNumber}`,
     };
     aboutPageSchema.publisher = {
       "@type": "Organization",

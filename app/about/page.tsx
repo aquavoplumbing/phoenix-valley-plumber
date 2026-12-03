@@ -22,7 +22,7 @@ export function generateMetadata(): Metadata {
   const { config: site } = getSiteConfigResult();
   const siteUrl = getSiteUrl(site);
   const title = `About ${site.brand} | Licensed Plumbing`;
-  const description = `Learn how ${site.brand} connects Valley homeowners with licensed Arizona plumbing contractor ROC #${site.licensee.rocNumber}. Honest operating disclosures.`;
+  const description = `Learn how ${site.brand} connects Valley homeowners with licensed Arizona plumbing contractors. Honest operating disclosures.`;
 
   return {
     title: {

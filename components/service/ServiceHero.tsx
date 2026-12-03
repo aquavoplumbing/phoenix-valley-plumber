@@ -68,10 +68,7 @@ export function ServiceHero({
         <div className={styles.content}>
           <div className={`${styles.eyebrow} ${styles.stagger1}`}>
             <ShieldIcon size={16} />
-            <span>Licensed Arizona Plumber · ROC #{site.licensee.rocNumber}</span>
-            {isPlaceholderValue(site.licensee.rocNumber) && isDev ? (
-              <span className="todo-badge">TODO: ROC</span>
-            ) : null}
+            <span>Licensed Arizona Plumbing Contractor</span>
           </div>
 
           <h1 id="service-hero-heading" className={`${styles.title} ${styles.stagger2}`}>
@@ -152,6 +149,7 @@ export function ServiceHero({
                 hours={site.hours}
                 initialStatus={initialStatus}
                 variant="dark"
+                isEmergency={content.slug.includes("emergency") || content.urgency === "high"}
               />
               <span>Serving Phoenix and the Valley</span>
             </div>

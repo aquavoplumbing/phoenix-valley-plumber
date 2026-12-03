@@ -41,23 +41,12 @@ export function GoodToKnow({ city, site }: GoodToKnowProps) {
           </div>
         ) : null}
 
-        {/* ROC license verification */}
+        {/* Licensing info */}
         <div className={styles.card}>
-          <h3 className={styles.cardTitle}>Arizona ROC License</h3>
+          <h3 className={styles.cardTitle}>Licensed Arizona Plumbing Contractor</h3>
           <p className={styles.cardText}>
-            Always verify contractor credentials with the Arizona Registrar of Contractors. Our active Arizona plumbing license is ROC #{site.licensee.rocNumber}.
+            Always verify contractor credentials and written scope directly with your dispatched plumber before authorizing work.
           </p>
-          <a
-            href="https://roc.az.gov/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className={styles.cardLink}
-          >
-            <ShieldIcon size={14} />
-            <span>Verify ROC #{site.licensee.rocNumber} on roc.az.gov</span>
-            <ExternalLinkIcon size={12} />
-            <span className="sr-only"> (opens in new tab)</span>
-          </a>
         </div>
 
         {/* Water utility */}

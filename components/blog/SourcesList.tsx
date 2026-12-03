@@ -15,6 +15,7 @@ export function SourcesList({ sources }: SourcesListProps) {
     standards: "Technical Standards Body",
     research: "Academic / Research",
     trade: "Trade Association",
+    reference: "Home Improvement & Cost Reference",
   };
 
   return (

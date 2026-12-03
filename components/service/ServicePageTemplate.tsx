@@ -63,7 +63,9 @@ export function ServicePageTemplate({
 
   const showEmergency =
     Boolean(content.emergency) &&
-    (content.urgency === "high" || content.urgency === "medium");
+    (content.urgency === "high" ||
+      content.urgency === "medium" ||
+      Boolean(content.emergency?.gasWarning));
 
   return (
     <div data-service-slug={content.slug}>
@@ -126,7 +128,6 @@ export function ServicePageTemplate({
               <PhoenixAngle
                 slug={content.slug}
                 phoenixAngle={content.phoenixAngle}
-                image={content.images?.hero}
               />
             </div>
           </div>
@@ -185,7 +186,6 @@ export function ServicePageTemplate({
               <PhoenixAngle
                 slug={content.slug}
                 phoenixAngle={content.phoenixAngle}
-                image={content.images?.hero}
               />
             </div>
           </div>
@@ -240,7 +240,11 @@ export function ServicePageTemplate({
         site={site}
         faqs={faqItems}
         title={`${serviceMeta.shortName} FAQ`}
-        subtitle={`Common questions Phoenix homeowners ask about ${serviceMeta.shortName.toLowerCase()}.`}
+        subtitle={
+          content.slug.startsWith("commercial")
+            ? `Common questions Phoenix commercial property managers and businesses ask about ${serviceMeta.shortName.toLowerCase()}.`
+            : `Common questions Phoenix homeowners ask about ${serviceMeta.shortName.toLowerCase()}.`
+        }
         callLocation="svc-faq"
       />
 

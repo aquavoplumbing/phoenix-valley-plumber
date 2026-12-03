@@ -11,8 +11,10 @@
       "hybrid heat pump water heater",
       "electric heat pump water heater",
       "heat pump hot water heater",
-      "hybrid water heater phoenix az",
-      "energy efficient water heater phoenix"
+      "heat pump water heater vs tankless",
+      "heat pump water heater cost",
+      "heat pump water heater maintenance",
+      "heat pump water heater rebate"
     ],
     "title": "Heat Pump Water Heater Phoenix, AZ | Hybrid Installation",
     "metaDescription": "Cut hot water electric costs by up to 70%! Call for expert heat pump water heater phoenix installation & hybrid replacement rebates in the Valley.",
@@ -20,7 +22,7 @@
   },
   "intro": {
     "answerFirst": "Upgrading to an advanced hybrid heat pump water heater is the most energy-efficient plumbing improvement a Phoenix homeowner can make. Instead of generating heat with power-hungry electric resistance elements, a heat pump water heater phoenix installation absorbs heat from warm garage or utility air and transfers it directly into your water tank, using up to 70% less electricity. As an added benefit, it exhausts cool, dehumidified air into hot Arizona garages.",
-    "support": "Hybrid units qualify for substantial federal clean energy tax credits and local utility rebates from APS and SRP. We provide complete electric and hybrid heat pump water heater installation sized for Phoenix garage and utility spaces."
+    "support": "Hybrid units qualify for substantial federal clean energy tax credits and local utility rebates from APS and SRP. Participating licensed plumbers provide electric and hybrid heat pump water heater installation sized for Phoenix garage and utility spaces."
   },
   "emergency": {
     "heading": "Considering a high-efficiency hybrid water heater upgrade? Call us today.",
@@ -39,8 +41,8 @@
         "text": "Because heat pumps dehumidify air, a small condensate drain line or mini-condensate pump routes moisture safely outside or into a floor drain."
       },
       {
-        "title": "Call our licensed hybrid specialist team",
-        "text": "We review your home layout, calculate rebate eligibility, and provide honest upfront sizing recommendations."
+        "title": "Call to connect with a licensed hybrid plumber",
+        "text": "A participating plumber reviews your home layout, utility rebate eligibility, and proper tank sizing."
       }
     ]
   },
@@ -80,17 +82,17 @@
     {
       "title": "Space & Airflow Sizing Assessment",
       "whenItFits": "The required first step to confirm adequate cubic footage, air clearance, and ceiling height for garage or louvered closet placement.",
-      "text": "We calculate room cubic air volume, inspect electrical service capacity, and plan the gravity condensate drain route to the outdoors."
+      "text": "Your plumber calculates room cubic air volume, inspects electrical service capacity, and plans the gravity condensate drain route to the outdoors."
     },
     {
       "title": "Turnkey Hybrid Water Heater Installation",
       "whenItFits": "Ideal for replacing older electric resistance water heaters in garages with high-efficiency 50, 65, or 80-gallon hybrid units.",
-      "text": "We remove the old tank, mount the hybrid unit with anti-vibration pads, connect stainless flex lines, install a code expansion tank, and wire power."
+      "text": "Participating plumbers remove the old tank, mount the hybrid unit with anti-vibration pads, connect stainless flex lines, install a code expansion tank, and wire power."
     },
     {
       "title": "Hybrid Compressor & Filter Maintenance",
       "whenItFits": "Recommended annually to keep the top-mounted air filter clean, verify refrigerant pressures, and flush the condensate trap.",
-      "text": "We wash the washable mesh air filter, inspect the evaporator coil, test mode switching (Heat Pump vs. Hybrid), and flush tank mineral sediment."
+      "text": "Technicians wash the washable mesh air filter, inspect the evaporator coil, test mode switching (Heat Pump vs. Hybrid), and flush tank mineral sediment."
     }
   ],
   "diy": {
@@ -117,7 +119,7 @@
     },
     {
       "title": "Install, configure & rebate paperwork",
-      "text": "We install the hybrid unit, program optimal efficiency settings, and assist with rebate documentation."
+      "text": "Your plumber installs the hybrid unit, programs optimal efficiency settings, and assists with rebate documentation."
     }
   ],
   "phoenixAngle": {
@@ -151,10 +153,18 @@
       {
         "title": "Utility rebates & tax credits",
         "text": "Federal clean energy tax credits and local utility rebates from APS and SRP substantially offset initial equipment costs."
+      },
+      {
+        "title": "Gas-to-hybrid conversion vs. electric swap",
+        "text": "Converting from a gas water heater adds 240-volt electrical circuit work compared to swapping an existing electric tank."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "What affects heat pump water heater cost in Phoenix?",
+      "a": "Heat pump water heater cost depends on tank capacity (50, 65, or 80 gallons), whether an existing 240-volt circuit is already in place, gravity versus pumped condensate drain routing, and eligible SRP, APS, or federal rebates. Your plumber outlines the scope beforehand."
+    },
     {
       "q": "How does a hybrid heat pump water heater save so much electricity?",
       "a": "Traditional electric water heaters use electricity to generate heat through resistance elements, which takes a lot of energy. A heat pump moves existing heat from the surrounding garage air into the water tank using a refrigerant compressor cycle, consuming up to 70% less electrical energy."
@@ -193,6 +203,7 @@
       "electric-water-heater",
       "tankless-water-heater-installation"
     ],
+    "costGuide": "water-heater-replacement-cost",
     "inBodyLinks": [
       {
         "sentence": "Comparing hybrid efficiency with on-demand gas systems? Read our guide on",
@@ -209,8 +220,8 @@
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "High-efficiency hybrid heat pump water heater installation in a Phoenix home",
+      "src": "/img/blog/what-is-a-heat-pump-water-heater-hero-16x9.webp",
+      "alt": "Hybrid heat pump water heater installed in a Phoenix garage",
       "width": 1376,
       "height": 768
     }

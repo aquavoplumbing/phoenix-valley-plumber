@@ -44,17 +44,8 @@ export function CityCallCard({
       <div className={styles.rocRow}>
         <span style={{ display: "inline-flex", alignItems: "center", gap: "6px" }}>
           <ShieldIcon size={16} />
-          ROC #{site.licensee.rocNumber}
+          Licensed Arizona Plumbing Contractor
         </span>
-        <a
-          href="https://roc.az.gov/"
-          target="_blank"
-          rel="noopener noreferrer"
-          className={styles.rocVerify}
-        >
-          <span>Verify license</span>
-          <ExternalLinkIcon size={12} />
-        </a>
       </div>
 
       <ul className={styles.bulletList}>

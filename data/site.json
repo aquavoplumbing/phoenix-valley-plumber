@@ -4,7 +4,7 @@
   "ownerName": "Michael Carter",
   "licensee": {
     "legalName": "Phoenix Valley Plumber",
-    "rocNumber": "348219",
+    "rocNumber": "",
     "bonded": false,
     "insured": false
   },
@@ -43,7 +43,7 @@
     "callTracking": false,
     "liveAnswer": false,
     "expectationNotice": false,
-    "licenseCheckedOn": "2025-01-15",
+    "licenseCheckedOn": "",
     "proof": {}
   },
   "address": {

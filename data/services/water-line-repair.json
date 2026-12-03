@@ -3,28 +3,31 @@
   "type": "service",
   "status": "published",
   "urgency": "high",
+  "updatedAt": "2026-12-02",
   "seo": {
-    "title": "Main Water Line Repair in Phoenix, AZ | Meter-to-Home Leaks",
-    "metaDescription": "Soggy yard strip, spinning street water meter, or sudden pressure drop? Licensed Arizona plumbers for main water line repair in Phoenix, AZ. Call now.",
+    "title": "Water Line Repair Phoenix, AZ | Main & Underground Leaks",
+    "metaDescription": "Soggy yard strip, spinning street water meter, or sudden pressure drop? Call for water line repair Phoenix homeowners trust for underground main leaks.",
     "h1": "Water Line Repair in Phoenix, AZ",
     "primaryKeyword": "water line repair phoenix",
     "secondaryKeywords": [
+      "phoenix water line repair",
       "water line repair phoenix az",
       "main water line repair",
       "emergency water line repair",
       "underground water line repair",
       "water service line repair",
-      "water line leak repair"
+      "water line leak repair",
+      "trenchless water line repair"
     ]
   },
   "intro": {
-    "answerFirst": "Need fast water line repair in Phoenix? A wet patch in desert gravel, sudden loss of house water pressure, or a street water meter spinning even when your main house shutoff is closed points to a leaking yard supply line. Our licensed Arizona plumbers trace the underground pipe, repair broken PVC, copper, or PEX mains, and restore clean, full-pressure flow to your home.",
-    "support": "Call directly if water is pooling near your meter box or foundation—we can guide temporary shutoff steps right away. We handle main water line repair, underground water line repair, and emergency water service line leaks."
+    "answerFirst": "Need fast water line repair Phoenix homeowners can rely on? A wet patch in desert gravel, sudden loss of house water pressure, or a street water meter spinning even when your main house shutoff is closed points to a leaking yard supply line. Call our dispatch line to connect with an independent licensed plumber who traces the underground pipe, repairs broken PVC, copper, or PEX mains, and restores flow.",
+    "support": "Call directly if water is pooling near your meter box or foundation—we can guide temporary shutoff steps right away. Connected plumbers handle main water line repair, underground water line repair, and emergency water service line leaks."
   },
   "images": {
     "hero": {
-      "src": "/img/services/leak-detection-service.jpg",
-      "alt": "Plumbing specialist tracing a residential water line leak in Phoenix, AZ",
+      "src": "/img/blog/how-to-shut-off-main-water-valve-hero-16x9.webp",
+      "alt": "Exterior residential main water shutoff valve and copper riser pipe",
       "width": 1376,
       "height": 768
     }
@@ -33,20 +36,20 @@
     "heading": "Active Yard Main Leak? Do This First",
     "steps": [
       {
-        "title": "Close your house shutoff first",
-        "text": "Shut the main valve at the front wall or garage to check whether the meter stops spinning."
+        "title": "Close your home's main shut-off valve",
+        "text": "Shut the home's own main water shut-off valve at the front wall or garage to stop flow into the house."
       },
       {
-        "title": "Shut the curb valve if needed",
-        "text": "If water continues gushing in the yard, carefully turn off the curb stop inside the street meter box."
+        "title": "Do not operate the city meter or curb valve",
+        "text": "If the home shut-off fails or the leak is at or before the main valve, do not operate the utility valve inside the street meter box—call the City of Phoenix water emergency line and your plumber."
       },
       {
         "title": "Keep clear of soft soil",
         "text": "Avoid driving over saturated gravel or pavers near the wet spot until the line is exposed."
       },
       {
-        "title": "Call our licensed plumbers",
-        "text": "Tell us where the wet area sits between the meter and house so we can plan repair."
+        "title": "Call our dispatch line",
+        "text": "Tell us where the wet area sits between the meter and house so we can connect you with a plumber."
       }
     ]
   },
@@ -80,23 +83,33 @@
       "icon": "wrench",
       "title": "Drip at Pressure-Reducing Valve",
       "text": "The main riser, hose bib tee, or pressure-reducing valve at your exterior wall weeps steadily."
+    },
+    {
+      "icon": "siren",
+      "title": "Pooling Near the Street Meter Box",
+      "text": "Water overflowing the concrete meter vault or lifting nearby pavers points to a broken customer-side fitting."
+    },
+    {
+      "icon": "filter",
+      "title": "Gritty Sediment in Cold Water",
+      "text": "Sand or dirt particles appearing at cold taps after pressure drops can mean soil is entering a cracked underground line."
     }
   ],
   "methods": [
     {
       "title": "Targeted Spot Main Repair",
       "whenItFits": "Isolated fitting crack or root-damaged joint",
-      "text": "We expose the damaged section, cut back to sound pipe, install rated couplings, and pressure-test before carefully backfilling the trench."
+      "text": "Your plumber exposes the damaged section, cuts back to sound pipe, installs rated couplings, and pressure-tests before carefully backfilling the trench."
     },
     {
-      "title": "Full Meter-to-House Replacement",
+      "title": "Full Meter-to-House & Trenchless Pulls",
       "whenItFits": "Brittle aging PVC, galvanized, or polybutylene mains",
-      "text": "When older yard piping has failed more than once, running a continuous new copper or Type-A PEX main eliminates buried joints and repeat digs."
+      "text": "When older yard piping has failed more than once, running a continuous new copper or Type-A PEX main—using trenchless water line repair boring under walkways where feasible—eliminates buried joints."
     },
     {
       "title": "Main Shutoff & PRV Upgrade",
       "whenItFits": "High street pressure or seized gate valves",
-      "text": "We replace corroded gate valves with quarter-turn ball valves and install or calibrate a pressure-reducing valve to protect indoor fixtures."
+      "text": "A licensed plumber replaces corroded gate valves with quarter-turn ball valves and installs or calibrates a pressure-reducing valve to protect indoor fixtures."
     },
     {
       "title": "Acoustic Yard Line Tracing",
@@ -120,15 +133,15 @@
   "process": [
     {
       "title": "Call & confirm meter test",
-      "text": "Tell us what happened when you closed your house main valve and where moisture appears outdoors."
+      "text": "Tell our dispatch team what happened when you closed your house main valve and where moisture appears outdoors."
     },
     {
       "title": "Trace & expose the main",
-      "text": "A licensed plumber locates the pipe depth, exposes the break cleanly, and inspects pipe condition."
+      "text": "An independent licensed plumber locates the pipe depth, exposes the break cleanly, and inspects pipe condition."
     },
     {
       "title": "Repair or replace & test",
-      "text": "We restore the line, verify steady pressure with zero meter movement, and backfill neatly."
+      "text": "Your plumber restores the line, verifies steady pressure with zero meter movement, and backfills neatly."
     }
   ],
   "phoenixAngle": {
@@ -145,7 +158,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Water line repair cost depends on pipe depth, whether a spot fix or full meter-to-house replacement is wiser, and surface obstacles.",
+    "intro": "Water line repair cost depends on pipe depth, spot fix versus full replacement, and surface obstacles.",
     "factors": [
       {
         "title": "Spot repair vs. full main replacement",
@@ -162,6 +175,10 @@
       {
         "title": "Shutoff and PRV upgrades",
         "text": "Adding a new quarter-turn main ball valve and pressure-reducing valve at the house riser adds hardware scope."
+      },
+      {
+        "title": "Open trench vs. directional boring",
+        "text": "Pulling a new line beneath concrete without cutting slabs uses specialized boring gear that differs from open digging."
       }
     ]
   },
@@ -179,12 +196,20 @@
       "a": "If the break was caused by an isolated tree root or shovel strike on newer piping, a spot repair works well. If your home has aging gray polybutylene, corroded galvanized steel, or multiple past patches, full replacement prevents repeat trenching."
     },
     {
+      "q": "Is trenchless water line repair possible for a yard main?",
+      "a": "Yes, in many layouts. Rather than trenching across concrete walkways or mature landscaping, plumbers can often use directional boring or small access pits to pull a new continuous Type-A PEX or copper service line from the street meter to your home's main riser."
+    },
+    {
       "q": "Can a leaking main water line damage my home's foundation?",
       "a": "Yes, if the break sits close to the exterior stem wall or runs unchecked for weeks. Saturating desert clay or caliche soil directly beside a concrete slab can cause uneven soil swelling or washout, so isolating and repairing yard leaks quickly is smart."
     },
     {
       "q": "What if my yard water line runs under a concrete driveway or pavers?",
-      "a": "We locate the leak first so we do not dig blindly. Depending on the layout, we can either lift and relay pavers cleanly, bore beneath a narrow walkway, or reroute the new supply line around paved areas through exposed landscape soil."
+      "a": "Your plumber locates the leak first so they do not dig blindly. Depending on the layout, they can lift and relay pavers cleanly, bore beneath a narrow walkway, or reroute the new supply line around paved areas through exposed landscape soil."
+    },
+    {
+      "q": "What affects main water line leak repair cost in Phoenix?",
+      "a": "Main water line leak repair cost depends on pipe depth, hard caliche digging conditions, whether a spot patch or full meter-to-house replacement is needed, paved surface crossings, and PRV or ball-valve upgrades. Your plumber reviews the exact scope before starting work."
     },
     {
       "q": "Why should I check my pressure-reducing valve during a water line repair?",
@@ -194,16 +219,28 @@
   "related": {
     "hub": "leak-detection-repair",
     "siblings": [
+      "water-line-replacement",
       "leak-detection",
       "slab-leak-repair",
       "burst-pipe-repair",
-      "repiping"
+      "repiping",
+      "emergency-plumber"
     ],
     "inBodyLinks": [
       {
         "sentence": "Not sure where the hidden leak sits yet? Start with",
         "anchorText": "Leak Detection in Phoenix, AZ",
         "slug": "leak-detection"
+      },
+      {
+        "sentence": "Need a full meter-to-house main upgrade? Explore",
+        "anchorText": "Water Line Replacement in Phoenix",
+        "slug": "water-line-replacement"
+      },
+      {
+        "sentence": "If the meter stops when you shut the house valve, check",
+        "anchorText": "Phoenix Slab Leak Repair",
+        "slug": "slab-leak-repair"
       },
       {
         "sentence": "Experiencing repeated leaks across aging supply lines? Explore",

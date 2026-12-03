@@ -16,7 +16,7 @@
     "h1": "Phoenix Toilet Services"
   },
   "intro": {
-    "answerFirst": "From a toilet that runs every hour and drives up your water bill to a wobbling bowl leaking onto bathroom tile, our phoenix toilet services handle repairs, flange resets, stubborn clogs, and full replacements cleanly. Explore the options below or call us directly to talk through what your bathroom fixture is doing.",
+    "answerFirst": "From a toilet that runs every hour and drives up your water bill to a wobbling bowl leaking onto bathroom tile, phoenix toilet services connect homeowners with participating licensed plumbers to handle repairs, flange resets, stubborn clogs, and full replacements cleanly. Explore the options below or call to discuss what your bathroom fixture is doing.",
     "support": "If water is rising toward the rim, turn the wall shutoff valve clockwise behind the toilet first."
   },
   "howToChoose": [
@@ -39,6 +39,12 @@
       "note": "Swap out old fixtures for reliable WaterSense-rated models."
     },
     {
+      "symptom": "Stubborn toilet blockage that plunging cannot clear",
+      "targetSlug": "clogged-toilet-repair",
+      "label": "Clogged Toilet Repair",
+      "note": "Porcelain-safe closet augering and trap obstruction removal."
+    },
+    {
       "symptom": "Multiple bathroom drains backing up together",
       "targetSlug": "drain-cleaning",
       "label": "Drain Cleaning",
@@ -49,7 +55,7 @@
     "heading": "Hard Water & Tile Renovations in Phoenix Bathrooms",
     "paragraphs": [
       "Phoenix's mineral-rich water wears out rubber flappers, fill valves, and rim jets faster than soft water, leading to quiet leaks and weak flushes. Tile remodels that raise floor height can also leave closet flanges too low for a standard wax ring.",
-      "Our plumbers check both the internal tank hardware and the floor flange seal so repairs stay dry and dependable."
+      "Participating plumbers check both the internal tank hardware and the floor flange seal so repairs stay dry and dependable."
     ],
     "facts": [
       {
@@ -65,7 +71,7 @@
     },
     {
       "q": "Why does water seep out from around the base of my toilet?",
-      "a": "Base leaks usually mean the wax ring seal has failed, often because the toilet rocks slightly or the floor flange sits below finished tile after a bathroom remodel. Pulling the bowl lets us inspect the flange and reseal it properly."
+      "a": "Base leaks usually mean the wax ring seal has failed, often because the toilet rocks slightly or the floor flange sits below finished tile after a bathroom remodel. Pulling the bowl lets your plumber inspect the flange and reseal it properly."
     },
     {
       "q": "Can a wobbling toilet crack if I just tighten the bolts?",
@@ -76,12 +82,12 @@
       "a": "Gurgling points to a partial blockage downstream in your branch drain or main sewer line rather than inside the toilet itself. Stop running heavy water and call a licensed plumber to clear the drain line before wastewater backs up indoors."
     },
     {
-      "q": "Do you haul away the old toilet during a replacement?",
-      "a": "Yes, when replacing an existing toilet we remove the old porcelain cleanly so you do not have to dispose of a heavy fixture yourself, and we test the new unit through multiple flushes for dry seals and steady tank refill."
+      "q": "Do participating plumbers haul away the old toilet during a replacement?",
+      "a": "Yes, when replacing an existing toilet your plumber removes the old porcelain cleanly so you do not have to dispose of a heavy fixture yourself, and tests the new unit through multiple flushes for dry seals and steady tank refill."
     },
     {
       "q": "Can I switch to a comfort-height elongated toilet?",
-      "a": "In most Phoenix bathrooms yes, provided door swing clearance, vanity spacing, and the rough-in distance from the finished wall fit properly. Call us to check your bathroom measurements and supply valve setup before choosing a new toilet model for installation."
+      "a": "In most Phoenix bathrooms yes, provided door swing clearance, vanity spacing, and the rough-in distance from the finished wall fit properly. Call to have a participating plumber check your bathroom measurements and supply valve setup before choosing a new toilet model for installation."
     }
   ],
   "related": {
@@ -92,15 +98,26 @@
       "toilet-replacement",
       "clogged-toilet-repair"
     ],
-    "siblings": []
+    "siblings": [
+      "drain-cleaning",
+      "faucet-repair"
+    ],
+    "costGuide": "toilet-installation-cost",
+    "guides": [
+      "why-does-my-toilet-keep-running"
+    ],
+    "inBodyLinks": [
+      {
+        "sentence": "Dealing with a running tank, worn flapper, or leaking wax ring? See",
+        "anchorText": "Toilet Repair in Phoenix, AZ",
+        "slug": "toilet-repair"
+      },
+      {
+        "sentence": "Ready to swap a cracked bowl for a WaterSense-rated model? Explore",
+        "anchorText": "Toilet Replacement in Phoenix, AZ",
+        "slug": "toilet-replacement"
+      }
+    ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Plumber tightening a brass toilet supply valve on ceramic tile in a clean Phoenix bathroom",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

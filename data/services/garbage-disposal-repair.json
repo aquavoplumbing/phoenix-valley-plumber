@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "garbage disposal repair phoenix",
     "secondaryKeywords": [
       "garbage disposal repair phoenix az",
+      "phoenix garbage disposal repair",
+      "garbage disposal repair",
       "garbage disposal repair services",
+      "garbage disposal repair service",
+      "repair garbage disposal",
       "jammed garbage disposal phoenix",
-      "leaking garbage disposal phoenix",
-      "kitchen disposal repair phoenix",
-      "garbage disposal repair near me"
+      "leaking garbage disposal phoenix"
     ],
-    "title": "Garbage Disposal Repair Phoenix, AZ | Call Now",
-    "metaDescription": "Jammed, humming, or leaking under the sink? Call for garbage disposal repair phoenix homeowners trust for clean, leak-free service. No forms.",
+    "title": "Garbage Disposal Repair Phoenix, AZ | Jams, Leaks & Swap",
+    "metaDescription": "Jammed, humming, or leaking under the sink? Call for garbage disposal repair Phoenix homeowners trust—safe jam clearing, seal fixes, and replacements.",
     "h1": "Garbage Disposal Repair in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "When your kitchen disposal hums without spinning, leaks onto the cabinet floor, or trips its reset button every time you flip the switch, call for garbage disposal repair phoenix homeowners trust for clean, leak-free under-sink work. Sometimes a jammed flywheel can be freed safely; other times a cracked housing or burned-out motor means replacement makes more sense. Call us to review your kitchen sink setup.",
-    "support": "Never reach your hand inside a garbage disposal—always cut power at the switch or breaker first."
+    "answerFirst": "When your kitchen disposal hums without spinning, leaks onto the cabinet floor, or trips its reset button every time you flip the switch, call for garbage disposal repair phoenix homeowners trust for clean, leak-free under-sink work. Call our dispatch line to connect with an independent licensed plumber who checks whether a jammed flywheel can be freed safely or a cracked housing calls for replacement.",
+    "support": "Never reach your hand inside a garbage disposal—always cut power at the switch or breaker first. Connected garbage disposal repair services handle jams, flange seals, and new unit swaps."
   },
   "symptoms": [
     {
@@ -52,13 +54,23 @@
       "title": "Loud grinding or rattling noises",
       "text": "Worn bearings or metal debris trapped inside the grind chamber create harsh vibration under the sink.",
       "icon": "wrench"
+    },
+    {
+      "title": "Reset button or breaker trips repeatedly",
+      "text": "An overload switch that pops right after resetting points to a seized rotor or failing motor windings.",
+      "icon": "shield"
+    },
+    {
+      "title": "Persistent sour odors from the sink",
+      "text": "Trapped food residue along the rubber splash guard and upper grind ring creates odors that rinsing cannot clear.",
+      "icon": "filter"
     }
   ],
   "methods": [
     {
       "title": "Safe Jam Clearing & Trap Cleaning",
       "whenItFits": "Locked flywheels, tripped overload switches, or clogged P-traps",
-      "text": "With power disconnected, we free stuck impellers using proper hex-wrench and tong tools, clear packed food waste from the trap arm, and test motor draw and drainage."
+      "text": "With power disconnected, your plumber frees stuck impellers using proper hex-wrench and tong tools, clears packed food waste from the trap arm, and tests motor draw and drainage."
     },
     {
       "title": "Sink Flange & Discharge Seal Repair",
@@ -68,7 +80,7 @@
     {
       "title": "Quiet High-Torque Disposal Installation",
       "whenItFits": "Leaking bottom housings, burned-out motors, or upgrading noisy builder-grade units",
-      "text": "We remove the failed unit, align the mounting collar cleanly, connect the dishwasher knockout and P-trap with proper slope, and verify leak-free operation."
+      "text": "A licensed plumber removes the failed unit, aligns the mounting collar cleanly, connects the dishwasher knockout and P-trap with proper slope, and verifies leak-free operation."
     }
   ],
   "comparison": {
@@ -118,15 +130,15 @@
   "process": [
     {
       "title": "Call with your sink details",
-      "text": "Tell us if the unit is jammed, silent, or leaking, and whether it is plugged in or hardwired."
+      "text": "Tell our dispatch team if the unit is jammed, silent, or leaking, and whether it is plugged in or hardwired."
     },
     {
       "title": "Inspect motor & drain alignment",
-      "text": "A licensed plumber checks power, tests for housing leaks, and inspects the P-trap and dishwasher line."
+      "text": "An independent licensed plumber checks power, tests for housing leaks, and inspects the P-trap and dishwasher line."
     },
     {
       "title": "Clear, seal, or install",
-      "text": "We free the jam or install a properly aligned replacement and run water to verify dry cabinet connections."
+      "text": "Your plumber frees the jam or installs a properly aligned replacement and runs water to verify dry cabinet connections."
     }
   ],
   "phoenixAngle": {
@@ -143,11 +155,11 @@
     ]
   },
   "costFactors": {
-    "intro": "Garbage disposal service cost depends on whether the unit only needs jam clearing and resealing or full replacement with a new horsepower tier.",
+    "intro": "Garbage disposal service cost depends on whether the unit needs jam clearing or full replacement.",
     "factors": [
       {
         "title": "Repair vs. new unit installation",
-        "text": "Clearing a jam or tightening a discharge elbow costs less than supplying and mounting a brand-new disposal."
+        "text": "Clearing a jam or tightening a discharge elbow takes less scope than supplying and mounting a new disposal."
       },
       {
         "title": "Horsepower and grind chamber material",
@@ -160,10 +172,18 @@
       {
         "title": "Hardwired vs. cord-and-plug setup",
         "text": "Units wired directly into a junction box require different connection steps than standard plug-in outlets."
+      },
+      {
+        "title": "Dishwasher hose & air-gap check",
+        "text": "Replacing cracked dishwasher discharge hoses or clearing air-gap clogs alongside disposal work adds minor parts."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "Who should I call for garbage disposal repair—a plumber or an electrician?",
+      "a": "Call a licensed plumber first. Plumbers handle jammed flywheels, leaking sink flanges, clogged P-traps, dishwasher drain tie-ins, and full disposal replacements. If diagnostics show the wall switch or household circuit breaker has no power, they will tell you when an electrician is needed."
+    },
     {
       "q": "Why does my garbage disposal just hum when I flip the switch?",
       "a": "A humming sound means power is reaching the motor, but something is physically jamming the flywheel blades—often a small bone, fruit pit, or bottle cap. Turn the switch off immediately so the motor does not overheat, and call a plumber if the reset button keeps popping."
@@ -177,6 +197,10 @@
       "a": "No—never reach your hand inside a garbage disposal, even if the wall switch is off. Always turn off power at the breaker or unplug the unit underneath the sink, and use long tongs or pliers—or let a plumber retrieve it safely."
     },
     {
+      "q": "What affects garbage disposal repair cost in Phoenix?",
+      "a": "Cost depends on whether a jam clearing, P-trap cleanout, or sink flange reseal solves the issue, or if a cracked housing requires a new 1/2-HP to 1-HP disposal swap with trap modifications. Your plumber reviews the exact scope before starting work."
+    },
+    {
       "q": "What size garbage disposal should I install in a family kitchen?",
       "a": "While 1/3-HP or 1/2-HP units handle light scraps, most busy Phoenix households prefer a 3/4-HP or 1-HP disposal with stainless steel grind components, which resists hard-water corrosion, jams less often, and runs noticeably quieter under daily kitchen sink and dishwasher use."
     },
@@ -186,18 +210,25 @@
     },
     {
       "q": "Will a new garbage disposal connect to my dishwasher?",
-      "a": "Yes. New disposals include a side inlet port for the dishwasher drain hose. During installation, we knock out the factory plug, secure the hose with a proper clamp, and verify a high-loop routing to prevent sink water from backing into your dishwasher."
+      "a": "Yes. New disposals include a side inlet port for the dishwasher drain hose. During installation, your plumber knocks out the factory plug, secures the hose with a proper clamp, and verifies a high-loop routing to prevent sink water from backing into your dishwasher."
     }
   ],
   "related": {
     "hub": "garbage-disposal",
     "siblings": [
+      "garbage-disposal-installation",
+      "clogged-drain",
       "drain-cleaning",
       "faucet-repair",
       "hydro-jetting",
       "toilet-repair"
     ],
     "inBodyLinks": [
+      {
+        "sentence": "Motor burned out or housing leaking from the bottom? See",
+        "anchorText": "Garbage Disposal Installation in Phoenix",
+        "slug": "garbage-disposal-installation"
+      },
       {
         "sentence": "If your kitchen sink stays backed up after clearing the disposal, see",
         "anchorText": "Drain Cleaning in Phoenix, AZ",
@@ -207,14 +238,19 @@
         "sentence": "Dealing with thick kitchen grease buildup? Learn about",
         "anchorText": "Hydro Jetting in Phoenix",
         "slug": "hydro-jetting"
+      },
+      {
+        "sentence": "Kitchen tap dripping or pull-down sprayer leaking too? Check",
+        "anchorText": "Faucet Repair in Phoenix",
+        "slug": "faucet-repair"
       }
     ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Plumber checking residential fixture supply and drain hardware in a Phoenix home",
+      "src": "/img/services/garbage-disposal-repair.jpg",
+      "alt": "Plumber kneeling by an open kitchen cabinet using a flashlight and hex wrench to inspect an under-sink garbage disposal",
       "width": 1376,
       "height": 768
     }

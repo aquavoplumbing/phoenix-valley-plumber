@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Comparison diagram of gas water heater versus electric water heater components">
+  <rect width="800" height="500" fill="#f8fafc" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f2942">Gas vs. Electric Water Heater: Key Component Differences</text>
+  <rect x="45" y="70" width="330" height="390" rx="14" fill="#fff7ed" stroke="#ea580c" stroke-width="2.5"/>
+  <text x="210" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#9a3412">Natural Gas Water Heater</text>
+  <text x="70" y="145" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Roof B-vent flue &amp; draft hood</text>
+  <text x="70" y="180" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Black iron gas pipe &amp; sediment trap</text>
+  <text x="70" y="215" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Bottom gas burner &amp; thermocouple</text>
+  <text x="70" y="250" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Fast first-hour recovery rate</text>
+  <text x="70" y="285" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Standing pilot works without power</text>
+  <text x="70" y="320" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Needs 18-inch garage elevation stand</text>
+  <text x="70" y="355" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Sediment insulates bottom burner</text>
+  <text x="70" y="390" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Best where gas line already exists</text>
+  <rect x="425" y="70" width="330" height="390" rx="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="590" y="105" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#0c4a6e">Electric Water Heater</text>
+  <text x="450" y="145" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• No exhaust flue or combustion air needed</text>
+  <text x="450" y="180" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Dedicated 240V / 30A double-pole breaker</text>
+  <text x="450" y="215" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Upper &amp; lower submerged elements</text>
+  <text x="450" y="250" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Slower recovery than gas burners</text>
+  <text x="450" y="285" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Easy upgrade path to hybrid heat pump</text>
+  <text x="450" y="320" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Pairs cleanly with rooftop solar</text>
+  <text x="450" y="355" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Scale bakes directly onto elements</text>
+  <text x="450" y="390" font-family="system-ui, sans-serif" font-size="13.5" fill="#1e293b">• Best for all-electric homes &amp; closets</text>
+</svg>

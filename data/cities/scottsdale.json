@@ -10,16 +10,21 @@
     "secondaryKeywords": [
       "plumber scottsdale az",
       "scottsdale plumber",
+      "drain cleaning scottsdale",
+      "gas line installation in scottsdale",
+      "sewer line replacement in scottsdale az",
+      "water softener installation in scottsdale az",
       "emergency plumber scottsdale",
-      "plumber north scottsdale",
-      "licensed plumber in scottsdale az"
+      "water heater repair scottsdale",
+      "leak detection scottsdale",
+      "toilet repair scottsdale"
     ],
-    "title": "Plumber Scottsdale AZ | Licensed Valley Plumber | Call Now",
-    "metaDescription": "Need a plumber in Scottsdale, AZ? Licensed service for water heaters, leak detection, drain cleaning, and water softeners across Scottsdale. Call today.",
+    "title": "Plumber Scottsdale AZ | Multi-Service Plumbing & Repairs",
+    "metaDescription": "Need a licensed plumber in Scottsdale, AZ? Connect for drain cleaning, water heater repair, sewer replacement, gas lines, and water softeners. Call now.",
     "h1": "Plumber in Scottsdale, AZ"
   },
   "intro": {
-    "answerFirst": "When you need a licensed plumber in Scottsdale, getting an experienced technician on-site promptly protects your property and daily comfort. Phoenix Valley Plumber provides precision plumbing across South and North Scottsdale communities. From repairing scaled tankless water heaters and clearing stubborn sewer blockages to pinpointing hidden slab leaks, we deliver careful diagnostic troubleshooting. Serving Scottsdale and nearby Valley communities."
+    "answerFirst": "When you need a licensed plumber in Scottsdale, connecting with an experienced technician promptly protects your property and daily comfort. Phoenix Valley Plumber connects South and North Scottsdale homeowners with participating licensed plumbers for drain cleaning, water heater repair, sewer line replacement, gas line installation, toilet repair, and water softener systems. From Old Town to DC Ranch and Pinnacle Peak, call to speak directly with a participating plumber."
   },
   "coverage": {
     "zips": [
@@ -109,35 +114,43 @@
   "localServices": [
     {
       "serviceSlug": "emergency-plumber",
-      "cityAngle": "Whether an unexpected supply line burst threatens travertine flooring in North Scottsdale or an older drain overflows in South Scottsdale, our on-call technicians isolate the failure quickly and prevent costly water damage."
-    },
-    {
-      "serviceSlug": "water-heater-repair",
-      "cityAngle": "With Scottsdale's heavy mineral tap water, calcium scale rapidly coats heating elements and settles on tank bottoms. We diagnose burner faults, flush heavy sediment, and replace worn anode rods to protect your water heater."
-    },
-    {
-      "serviceSlug": "tankless-water-heater-installation",
-      "cityAngle": "High-capacity Scottsdale residences often require multi-unit tankless arrays or recirculating systems. We install premium condensing gas units with integrated descaling ports designed for extreme Sonoran Desert water conditions."
-    },
-    {
-      "serviceSlug": "leak-detection",
-      "cityAngle": "Hidden pinhole leaks beneath Scottsdale post-tension concrete slabs can undermine foundations and warp custom hardwood floors. We deploy acoustic sensors and thermal imaging to pinpoint moisture without exploratory floor demolition."
+      "cityAngle": "Whether an unexpected supply line burst threatens travertine flooring in North Scottsdale or an older drain overflows in South Scottsdale, participating licensed plumbers isolate the failure quickly to help limit water damage."
     },
     {
       "serviceSlug": "drain-cleaning",
-      "cityAngle": "Older ficus, mesquite, and olive trees in mature McCormick Ranch and Gainey Ranch neighborhoods routinely invade clay and cast-iron sewer pipes. We use motorized drain augers to clear blockages and restore full discharge velocity."
+      "cityAngle": "Older ficus, mesquite, and olive trees in McCormick Ranch and Gainey Ranch routinely invade clay and cast-iron sewer pipes. Plumbers provide drain cleaning in Scottsdale using motorized augers and hydro jetting to restore full flow."
+    },
+    {
+      "serviceSlug": "water-heater-repair",
+      "cityAngle": "With Scottsdale's mineral-rich tap water, calcium scale rapidly coats heating elements and settles on tank bottoms. Participating plumbers diagnose burner faults, flush heavy sediment, and replace worn anode rods."
+    },
+    {
+      "serviceSlug": "sewer-line-replacement",
+      "cityAngle": "When aging clay or cast-iron laterals crack under mature desert landscaping, participating plumbers handle sewer line replacement in Scottsdale, AZ using open-trench PVC or trenchless methods that protect driveways and pavers."
+    },
+    {
+      "serviceSlug": "gas-line-installation",
+      "cityAngle": "Adding a backyard BBQ island, fire pit, pool heater, or tankless water heater? Participating contractors handle BTU sizing and code-compliant gas line installation in Scottsdale with full pressure testing."
     },
     {
       "serviceSlug": "water-softener-installation",
-      "cityAngle": "High mineral concentration across South and Central Scottsdale causes severe calcification on designer fixtures and glass shower enclosures. We configure metered ion-exchange softeners calibrated to Scottsdale's distinct zonal water profile."
+      "cityAngle": "High mineral concentration across South and Central Scottsdale causes severe calcification on designer fixtures and glass shower enclosures. Plumbers configure metered ion-exchange water softeners calibrated to Scottsdale's zonal water profile."
+    },
+    {
+      "serviceSlug": "leak-detection",
+      "cityAngle": "Hidden pinhole leaks beneath Scottsdale post-tension concrete slabs can undermine foundations and warp hardwood floors. Technicians deploy acoustic sensors and thermal imaging to pinpoint moisture without exploratory demolition."
+    },
+    {
+      "serviceSlug": "toilet-repair",
+      "cityAngle": "Hard-water scale wears out fill valves and flappers while tile remodels can leave closet flanges too low. Participating plumbers handle toilet repair across Scottsdale, from internal rebuilds to wax-ring resets."
+    },
+    {
+      "serviceSlug": "tankless-water-heater-installation",
+      "cityAngle": "High-capacity Scottsdale residences often require multi-unit tankless arrays or recirculating systems. Participating plumbers install condensing gas units with integrated descaling ports for desert water conditions."
     },
     {
       "serviceSlug": "repiping",
-      "cityAngle": "When 1960s South Scottsdale ranches or 1980s McCormick Ranch patio homes suffer persistent pinholes in aging copper or polybutylene, whole-home PEX repiping restores reliable pressure and ensures clean domestic water delivery."
-    },
-    {
-      "serviceSlug": "sewer-camera-inspection",
-      "cityAngle": "Before undertaking landscaping or resolving repeating bathroom stoppages, our digital camera inspections provide high-resolution internal video footage of Scottsdale sewer lines, revealing root intrusion, pipe bellies, or joint offsets."
+      "cityAngle": "When 1960s South Scottsdale ranches or 1980s McCormick Ranch patio homes suffer persistent pinholes in aging copper or polybutylene, whole-home PEX repiping restores reliable household water pressure."
     }
   ],
   "permits": {
@@ -168,20 +181,20 @@
   },
   "faqs": [
     {
-      "q": "Do you provide plumbing services throughout both South and North Scottsdale?",
-      "a": "Yes, our coverage extends from South Scottsdale ranches near Old Town all the way north through McCormick Ranch, DC Ranch, Grayhawk, and Pinnacle Peak. Our technicians are familiar with the contrasting plumbing systems found in older mid-century neighborhoods and modern luxury desert estates."
+      "q": "Which Scottsdale neighborhoods and services are covered?",
+      "a": "Participating licensed plumbers serve South Scottsdale, Old Town, McCormick Ranch, Gainey Ranch, DC Ranch, Grayhawk, Kierland, Troon North, and Pinnacle Peak for drain cleaning, water heater repair, sewer line replacement, gas line installation, toilet repair, leak detection, and water softeners."
     },
     {
       "q": "Why is tap water so hard in Scottsdale, and what does it do to appliances?",
-      "a": "Scottsdale water comes from a combination of the Central Arizona Project, Salt River Project, and deep aquifer wells, resulting in naturally hard to very hard tap water as detailed in our zonal water block above. This heavy calcium load accumulates rapidly inside tank water heaters and boiler coils, creating insulating scale that spikes energy bills."
+      "a": "Scottsdale water comes from a combination of the Central Arizona Project, Salt River Project, and deep aquifer wells, resulting in naturally hard to very hard tap water as detailed in the zonal water block above. This calcium load accumulates inside water heaters and fixtures, creating insulating scale."
     },
     {
       "q": "What plumbing complications commonly affect McCormick Ranch and Gainey Ranch homes?",
       "a": "Homes built in Central Scottsdale during the 1970s and 1980s frequently experience pinhole leaks in underslab copper supply lines caused by chemistry interactions with local soils. Mature landscape tree roots also infiltrate original sewer lines, leading to recurring main drain backups that require root cutting or relining."
     },
     {
-      "q": "Do I need a city permit for water heater installation in Scottsdale?",
-      "a": "Rules differ by city and by the specific scope of work involved. Standard equipment replacements and complex gas reroutes or commercial conversions follow specific local safety codes administered by Scottsdale Planning & Development. Your technician will outline current local permit guidelines before initiating work."
+      "q": "Do I need a city permit for water heater or gas line installation in Scottsdale?",
+      "a": "Rules differ by city and by the specific scope of work involved. Water heater swaps, gas line extensions for outdoor kitchens, and sewer replacements follow local safety codes administered by Scottsdale Planning & Development. Your plumber will outline permit guidelines before initiating work."
     },
     {
       "q": "What safety precautions should I take if I smell gas in my Scottsdale home?",
@@ -189,7 +202,7 @@
     },
     {
       "q": "How can I schedule an emergency plumbing visit in Scottsdale?",
-      "a": "For urgent plumbing disruptions including ruptured water mains, active ceiling leaks, or complete sewer stoppages, call our primary phone line directly. Our dispatch team will review technician locations across Scottsdale and confirm prompt routing based on Valley service schedules."
+      "a": "For urgent plumbing disruptions including ruptured water mains, active ceiling leaks, or complete sewer stoppages, call our primary phone line directly to connect with a participating licensed plumber during posted dispatch hours."
     }
   ],
   "nearby": [

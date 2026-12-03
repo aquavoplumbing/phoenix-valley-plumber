@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "medium",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "toilet repair phoenix",
     "secondaryKeywords": [
       "toilet repair phoenix az",
       "phoenix toilet repair",
+      "toilet repair",
       "toilet flange repair",
-      "running toilet repair phoenix",
-      "leaking toilet base phoenix",
-      "toilet repair near me"
+      "toilet leak repair",
+      "toilet repair services",
+      "toilet bowl repair",
+      "toilet plumbing repair"
     ],
-    "title": "Toilet Repair Phoenix, AZ | Leaks, Clogs & Installs",
-    "metaDescription": "Running, wobbling, or leaking at the base? Call for toilet repair Phoenix homeowners rely on for fast flapper, wax ring, clog, and replacement fixes.",
+    "title": "Toilet Repair Phoenix, AZ | Leaks, Flanges & Clogs",
+    "metaDescription": "Running, wobbling, or leaking at the base? Call for toilet repair Phoenix homeowners rely on for flapper, fill valve, wax ring, and toilet flange repair.",
     "h1": "Toilet Repair in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "A constantly running toilet wastes water silently every hour, while a rocking bowl or water seeping around the base can rot subflooring and loosen tile. Whether you need straightforward toilet repair Phoenix homeowners call for—like replacing a worn fill valve, flapper, or wax ring—or a clean new toilet installation, our licensed plumbers handle it without mess. Call us to describe what your toilet is doing.",
-    "support": "If water is overflowing over the rim, turn the small shutoff valve behind the toilet clockwise right away. We fix running tanks, leaking wax rings, fill valves, and damaged toilet flange repair issues on the spot."
+    "answerFirst": "A constantly running toilet wastes water silently every hour, while a rocking bowl or water seeping around the base can rot subflooring and loosen tile. Whether you need straightforward toilet repair Phoenix homeowners call for—like replacing a worn fill valve, flapper, or wax ring—or a new fixture swap, call our dispatch line to connect with an independent licensed plumber.",
+    "support": "If water is overflowing over the rim, turn the small shutoff valve behind the toilet clockwise right away. Connected toilet repair services handle running tanks, toilet leak repair, fill valves, and toilet flange repair."
   },
   "emergency": {
     "heading": "Toilet overflowing or leaking at the base? Stop the supply.",
@@ -39,7 +41,7 @@
         "text": "Flushing a clogged bowl adds a full tank of water that will spill onto bathroom flooring."
       },
       {
-        "title": "Call our Phoenix team",
+        "title": "Call our dispatch line",
         "text": "Tell us whether the issue is a clog, a running tank, or water seeping around the base."
       }
     ]
@@ -74,23 +76,33 @@
       "title": "Cracked tank or bowl porcelain",
       "text": "Any structural crack in porcelain can split unexpectedly under water weight and requires full toilet replacement.",
       "icon": "siren"
+    },
+    {
+      "title": "Sewer odors around the bathroom floor",
+      "text": "A dried-out or broken wax ring allows sewer gas to escape around the base even before water pools.",
+      "icon": "filter"
+    },
+    {
+      "title": "Hissing or slow tank refilling",
+      "text": "Sediment in the fill valve diaphragm or a partially closed wall angle stop slows recovery between flushes.",
+      "icon": "gauge"
     }
   ],
   "methods": [
     {
       "title": "Internal Tank Rebuild & Valve Repair",
       "whenItFits": "Running toilets, hissing fill valves, weak flushes, or dripping tank bolts",
-      "text": "We replace worn fill valves, flappers, flush valves, and braided supply lines with quality parts built to resist mineral buildup—restoring quiet, reliable flushing."
+      "text": "Your plumber replaces worn fill valves, flappers, flush valves, and braided supply lines with quality parts built to resist mineral buildup—restoring quiet, reliable flushing."
     },
     {
       "title": "Wax Ring Reset & Flange Repair",
       "whenItFits": "Wobbling bowls, sewer odors, or water leaking around the base",
-      "text": "We pull the toilet, inspect the closet flange for cracks or low height relative to tile, install a proper flange repair ring if needed, and reset the bowl on a fresh seal."
+      "text": "A licensed plumber pulls the toilet, inspects the closet flange for cracks or low height relative to tile, installs a flange repair ring if needed, and resets the bowl on a fresh seal."
     },
     {
       "title": "Closet Augering & New Toilet Replacement",
       "whenItFits": "Stubborn trapway obstructions or cracked, outdated high-water-use toilets",
-      "text": "For lodged items a plunger cannot clear, a closet auger retrieves or clears the blockage without scratching porcelain. When porcelain is cracked or dated, we install a new WaterSense-rated unit cleanly."
+      "text": "For lodged items a plunger cannot clear, a closet auger retrieves or clears the blockage without scratching porcelain. When porcelain is cracked or dated, your plumber can install a new WaterSense-rated unit cleanly."
     }
   ],
   "comparison": {
@@ -140,15 +152,15 @@
   "process": [
     {
       "title": "Call with toilet symptoms",
-      "text": "Tell us if it is running, clogged, wobbling, or leaking at the base and how many bathrooms you have."
+      "text": "Tell our dispatch team if it is running, clogged, wobbling, or leaking at the base and how many bathrooms you have."
     },
     {
       "title": "Inspect tank, flange & drain",
-      "text": "A licensed plumber checks the internal parts, wall shutoff valve, and floor seal."
+      "text": "An independent licensed plumber checks the internal parts, wall shutoff valve, and floor seal."
     },
     {
       "title": "Repair or replace cleanly",
-      "text": "We complete the fix, test multiple flushes for leaks, and leave the bathroom clean."
+      "text": "Your plumber completes the fix, tests multiple flushes for leaks, and leaves the bathroom clean."
     }
   ],
   "phoenixAngle": {
@@ -165,7 +177,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Toilet repair pricing depends on whether the fix is an internal tank rebuild, a base pull-and-reset, a flange repair, or a full replacement.",
+    "intro": "Toilet repair pricing depends on whether the fix is an internal tank rebuild, flange repair, or full replacement.",
     "factors": [
       {
         "title": "Tank parts vs. pulling the bowl",
@@ -180,8 +192,12 @@
         "text": "Seized multi-turn angle stops often need upgrading to reliable quarter-turn valves during service."
       },
       {
+        "title": "Closet auger vs. bowl removal",
+        "text": "Retrieving a wedged plastic item from below the trapway takes more labor than clearing soft paper."
+      },
+      {
         "title": "New fixture selection",
-        "text": "For replacements, standard two-piece units, comfort-height bowls, and skirted designs vary in fixture cost and installation steps."
+        "text": "For replacements, standard two-piece units, comfort-height bowls, and skirted designs vary in fixture scope."
       }
     ]
   },
@@ -200,7 +216,15 @@
     },
     {
       "q": "Why does my toilet gurgle when I run the bathroom sink or shower?",
-      "a": "Gurgling when another fixture drains usually points to a partial blockage downstream in the branch drain or main sewer line, rather than a problem inside the toilet tank. Call a plumber to check the drain line before a full backup occurs."
+      "a": "Gurgling when another fixture drains usually points to a partial blockage downstream in the branch drain or main sewer line, rather than a problem inside the toilet tank. Call to connect with a plumber to check the drain line before a backup occurs."
+    },
+    {
+      "q": "Can a plumber fix a leaking toilet supply line or wall shutoff valve?",
+      "a": "Yes. Older multi-turn angle stops behind toilets often drip around the packing nut or seize completely when turned. A licensed plumber can replace the wall valve with a quarter-turn ball stop and install a fresh braided stainless steel supply connector safely."
+    },
+    {
+      "q": "What affects toilet repair cost in Phoenix?",
+      "a": "Toilet plumbing repair cost depends on whether you need internal tank parts like a fill valve and flapper, a wax-ring pull and reset, a broken closet flange repair, or a shutoff valve upgrade. Your plumber explains the exact scope before starting work."
     },
     {
       "q": "Should I repair an older toilet or replace it with a newer model?",
@@ -214,12 +238,24 @@
   "related": {
     "hub": "toilet",
     "siblings": [
+      "toilet-replacement",
+      "clogged-toilet-repair",
       "drain-cleaning",
       "sewer-line-repair",
       "leak-detection",
       "water-softener-installation"
     ],
     "inBodyLinks": [
+      {
+        "sentence": "Dealing with a stubborn blockage inside the bowl or trapway? See",
+        "anchorText": "Clogged Toilet Repair in Phoenix",
+        "slug": "clogged-toilet-repair"
+      },
+      {
+        "sentence": "Porcelain cracked or ready for a modern WaterSense upgrade? View",
+        "anchorText": "Toilet Replacement in Phoenix",
+        "slug": "toilet-replacement"
+      },
       {
         "sentence": "If plunging does not clear a deeper blockage, see",
         "anchorText": "Drain Cleaning in Phoenix, AZ",
@@ -240,7 +276,7 @@
   "images": {
     "hero": {
       "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Licensed plumber adjusting a brass supply stop behind a porcelain toilet in a Phoenix bathroom",
+      "alt": "Gloved plumber hand adjusting the brass supply stop valve behind a white porcelain toilet",
       "width": 1376,
       "height": 768
     }

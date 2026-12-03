@@ -7,9 +7,12 @@
   "seo": {
     "primaryKeyword": "basement leak repair phoenix",
     "secondaryKeywords": [
+      "basement water leak repair",
+      "basement wall leak repair",
+      "basement floor leak repair",
+      "basement foundation leak repair",
+      "basement leak repair service",
       "stem wall leak repair phoenix",
-      "basement waterproofing plumbing phoenix az",
-      "underground foundation leak phoenix",
       "crawl space leak repair phoenix"
     ],
     "title": "Basement Leak Repair Phoenix, AZ | Foundation Leaks",
@@ -18,7 +21,7 @@
   },
   "intro": {
     "answerFirst": "While full basements are rare across the Phoenix Valley, thousands of custom homes in Arcadia, Paradise Valley, Central Phoenix, and hillside desert communities feature finished walk-out basements, sunken living rooms, or deep below-grade foundation stem walls. When underground supply lines split or pressurized ground moisture penetrates porous concrete, professional basement leak repair Phoenix homeowners rely on locates concealed pipe breaches and stops subterranean water intrusion permanently.",
-    "support": "Below-grade moisture trapped against concrete walls fosters toxic mold quickly in warm Valley climates. Prompt leak isolation is critical."
+    "support": "Below-grade moisture trapped against concrete walls fosters mold quickly in warm Valley climates. Prompt basement water leak repair and pipe isolation protect interior finishes."
   },
   "emergency": {
     "heading": "Water pooling on basement floors or weeping through walls? Act now.",
@@ -37,8 +40,8 @@
         "text": "Check whether your below-grade sump pump float switch is engaged and verifying discharge through outdoor ejection lines."
       },
       {
-        "title": "Call our below-grade plumbing leak specialists",
-        "text": "Tell us where moisture is appearing so we deploy acoustic listening gear and thermal imaging cameras immediately."
+        "title": "Call for below-grade plumbing leak detection",
+        "text": "Describe where moisture is appearing so a participating plumber can deploy acoustic listening gear and thermal imaging cameras promptly."
       }
     ]
   },
@@ -78,17 +81,17 @@
     {
       "title": "Acoustic Ground Microphone & Thermal Pinpointing",
       "whenItFits": "The essential non-invasive diagnostic method to find exact subterranean pipe rupture coordinates without exploratory demolition.",
-      "text": "We deploy electro-acoustic listening discs and high-resolution thermal imaging to map buried hot and cold pressurized pipes beneath concrete."
+      "text": "Participating plumbers deploy electro-acoustic listening discs and high-resolution thermal imaging to map buried hot and cold pressurized pipes beneath concrete."
     },
     {
       "title": "Overhead PEX-A Reroute Around Foundation Slabs",
       "whenItFits": "The most durable, cost-effective solution for pressurized pipe leaks running underneath basement floors or foundation stem walls.",
-      "text": "We abandon the failing underground line permanently and route continuous, flexible PEX-A lines through upper ceiling joists down to fixtures."
+      "text": "Your plumber abandons the failing underground line permanently and routes continuous, flexible PEX-A lines through upper ceiling joists down to fixtures."
     },
     {
       "title": "Surgical Concrete Penetration & Pipe Splicing",
       "whenItFits": "Recommended when a below-grade drain stack or single inaccessible manifold junction requires targeted direct access.",
-      "text": "We core a neat opening through concrete, excavate surrounding soil, replace damaged pipe sections with Type-L copper, and patch concrete cleanly."
+      "text": "Technicians core a neat opening through concrete, excavate surrounding soil, replace damaged pipe sections with Type-L copper, and patch concrete cleanly."
     }
   ],
   "diy": {
@@ -115,14 +118,14 @@
     },
     {
       "title": "Reroute or repair & verify zero leak",
-      "text": "We install a modern PEX-A bypass or targeted repair, restore water pressure, and verify zero meter flow movement."
+      "text": "Your plumber installs a modern PEX-A bypass or targeted repair, restores water pressure, and verifies zero meter flow movement."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Caliche Soil & Desert Water Chemistry Challenge Below-Grade Structures",
     "paragraphs": [
       "Below-grade basement rooms and sunken living areas in the Phoenix Valley are surrounded by dense, unyielding caliche subsoil. When underground plumbing lines leak underneath or adjacent to below-grade stem walls, the impermeable caliche prevents water from draining downward into deep ground. Instead, pressurized water builds hydraulic pressure against subterranean concrete walls, forcing moisture through hairline cold joints and porous masonry.",
-      "Compounding this, Phoenix tap water carries heavy mineral hardness and chlorine disinfectants that corrode vintage copper pipes embedded directly in concrete slabs without protective sleeves. Our licensed plumbing specialists understand the unique hydrostatic challenges of Valley hillside and subterranean architecture, implementing non-invasive overhead PEX reroutes that solve foundation leaks permanently."
+      "Compounding this, Phoenix tap water carries heavy mineral hardness and chlorine disinfectants that corrode vintage copper pipes embedded directly in concrete slabs without protective sleeves. Participating licensed plumbers understand the hydrostatic challenges of Valley hillside and subterranean architecture, implementing non-invasive overhead PEX reroutes that solve foundation leaks permanently."
     ],
     "facts": [
       {
@@ -149,10 +152,22 @@
       {
         "title": "Sump pump basin integration",
         "text": "Upgrading an aging basement sump pump or check valve during drainage repairs provides ongoing flood protection."
+      },
+      {
+        "title": "Wall seepage vs. floor slab leaks",
+        "text": "Sealing a localized basement wall leak differs in scope from bypassing a pressurized hot-water line under a basement floor."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "Who should I call for a basement water leak repair in Phoenix?",
+      "a": "Call a licensed plumber equipped with electronic acoustic listening and thermal imaging gear if your water meter spins with fixtures off. Phoenix Valley Plumber connects homeowners with participating licensed plumbers for basement water leak repair, stem wall leaks, and below-grade pipe reroutes."
+    },
+    {
+      "q": "What affects basement leak repair cost in Phoenix?",
+      "a": "Basement leak repair cost depends on whether the leak is a pressurized supply line or non-pressurized drainage, how deep the pipe sits, and whether an overhead PEX reroute avoids concrete floor demolition. Your plumber explains the diagnostic findings and scope before starting work."
+    },
     {
       "q": "Why does a home in Phoenix have a basement or stem wall leak?",
       "a": "While standard Phoenix subdivisions are built on grade-level slabs, many homes in Arcadia, Paradise Valley, and mountain hillside lots feature finished basements or deep stem walls. Buried water supply pipes beneath these slabs can corrode from mineral water or crack when desert clay soils shift."
@@ -197,16 +212,13 @@
         "sentence": "To locate hidden water leaks behind walls without damaging drywall, explore",
         "anchorText": "Leak Detection in Phoenix, AZ",
         "slug": "leak-detection"
+      },
+      {
+        "sentence": "Seeing a sump basin run nonstop during dry weather? Explore",
+        "anchorText": "Sump Pump Repair in Phoenix, AZ",
+        "slug": "sump-pump-repair"
       }
     ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/leak-detection-service.jpg",
-      "alt": "Electronic acoustic leak detection locating hidden pressurized pipe leaks behind finished walls",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

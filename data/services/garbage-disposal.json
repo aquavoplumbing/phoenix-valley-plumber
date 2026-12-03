@@ -16,7 +16,7 @@
     "h1": "Phoenix Garbage Disposal Services"
   },
   "intro": {
-    "answerFirst": "Whether your kitchen disposal is humming without spinning, leaking onto the cabinet floor, or ready for a quieter high-torque upgrade, our phoenix garbage disposal services keep your kitchen sink clean and dry. Never reach inside a disposal—cut power first, review the options below, and call us to talk through your sink setup.",
+    "answerFirst": "Whether your kitchen disposal is humming without spinning, leaking onto the cabinet floor, or ready for a quieter high-torque upgrade, phoenix garbage disposal services connect homeowners with participating licensed plumbers to keep kitchen sinks clean and dry. Never reach inside a disposal—cut power first, review the options below, and call to discuss your sink setup.",
     "support": "If your kitchen sink stays backed up after clearing the disposal, the clog may sit further down the branch drain."
   },
   "howToChoose": [
@@ -90,15 +90,23 @@
       "garbage-disposal-repair",
       "garbage-disposal-installation"
     ],
-    "siblings": []
+    "siblings": [
+      "drain-cleaning",
+      "hydro-jetting",
+      "faucet-repair"
+    ],
+    "inBodyLinks": [
+      {
+        "sentence": "Dealing with a jammed flywheel or leaking housing? See",
+        "anchorText": "Garbage Disposal Repair in Phoenix, AZ",
+        "slug": "garbage-disposal-repair"
+      },
+      {
+        "sentence": "Ready to upgrade to a quieter stainless-steel unit? Explore",
+        "anchorText": "Garbage Disposal Installation in Phoenix, AZ",
+        "slug": "garbage-disposal-installation"
+      }
+    ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Licensed plumber servicing residential kitchen and bathroom fixture plumbing connections in Phoenix",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

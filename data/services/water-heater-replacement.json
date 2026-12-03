@@ -3,25 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "medium",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "water heater replacement phoenix",
     "secondaryKeywords": [
       "water heater replacement in phoenix az",
+      "phoenix water heater replacement",
       "hot water heater replacement",
       "water heater replacement cost",
+      "hot water heater replacement cost",
       "tankless water heater replacement",
       "gas water heater replacement",
-      "phoenix water heater replacement",
-      "replace leaking water heater phoenix"
+      "cost of water heater replacement"
     ],
-    "title": "Water Heater Replacement Phoenix, AZ | Call Now",
+    "title": "Water Heater Replacement Phoenix, AZ | Gas & Electric",
     "metaDescription": "Time to swap an aging or leaking tank? Call for water heater replacement Phoenix homeowners count on for properly sized gas, electric, and tankless units.",
     "h1": "Water Heater Replacement in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "When an old tank starts leaking from the shell or needs repeated repairs, water heater replacement Phoenix homeowners can schedule cleanly prevents water damage and restores reliable hot water. We help you choose the right gallon capacity or tankless flow rate, safely disconnect and haul away the failed unit, and connect the new heater to current safety standards. Call us to discuss your setup.",
-    "support": "Rules differ by city and by the work being done. Your plumber will tell you whether a permit applies. We also review water heater replacement cost options upfront for standard gas, electric, and tankless water heater replacement."
+    "answerFirst": "When an old tank starts leaking from the shell or needs repeated repairs, water heater replacement Phoenix homeowners can schedule cleanly prevents water damage and restores reliable hot water. Call our dispatch line to connect with an independent licensed plumber who helps you choose the right gallon capacity or tankless flow rate, safely disconnects and hauls away the failed unit, and connects the new heater.",
+    "support": "Rules differ by city and by the work being done. Your plumber will tell you whether a permit applies and review water heater replacement cost factors for gas, electric, and tankless water heater replacement."
   },
   "emergency": {
     "heading": "Old tank actively leaking? Shut it down safely.",
@@ -75,13 +76,28 @@
       "title": "Rusty hot water from multiple taps",
       "text": "Discolored water only on the hot side points to a failing tank lining rather than your home's cold supply pipes.",
       "icon": "droplet"
+    },
+    {
+      "title": "Loud rumbling that flushing cannot stop",
+      "text": "Hardened calcium layers fused to the tank bottom cause constant popping and force the burner to overheat.",
+      "icon": "volume"
+    },
+    {
+      "title": "Aging unit past typical service life",
+      "text": "Older tanks in Phoenix garages face heavy mineral strain and higher risk of sudden seam failure.",
+      "icon": "clock"
     }
   ],
   "methods": [
     {
-      "title": "Like-for-Like Tank Replacement",
-      "whenItFits": "Swapping an existing gas or electric tank in the same location",
-      "text": "We drain and remove the failed unit, inspect the existing shutoff valve, drip pan, and venting, and install a properly matched replacement tank. New supply connectors and safety checks ensure reliable operation."
+      "title": "Like-for-Like Gas Tank Replacement",
+      "whenItFits": "Swapping an existing natural gas or propane tank in the same location",
+      "text": "Your plumber drains and removes the failed unit, inspects the shutoff valve, drip pan, sediment trap, and flue venting, and installs a properly matched replacement tank."
+    },
+    {
+      "title": "Electric & Hybrid Heat-Pump Swaps",
+      "whenItFits": "Replacing standard electric tanks or upgrading to a high-efficiency unit",
+      "text": "A licensed plumber verifies 240-volt breaker sizing, installs a new electric or heat-pump tank, checks the T&P relief line, and tests upper and lower elements."
     },
     {
       "title": "High-Recovery Capacity Upgrade",
@@ -91,7 +107,7 @@
     {
       "title": "Tank-to-Tankless Conversion",
       "whenItFits": "Homeowners wanting endless hot water or freeing up garage floor space",
-      "text": "Switching to a tankless unit requires evaluating gas line sizing, venting paths, and Phoenix hard-water protection. We walk through whether a conversion fits your home's infrastructure before you commit."
+      "text": "Switching to a tankless unit requires evaluating gas line sizing, venting paths, and Phoenix hard-water protection. Your plumber reviews whether a conversion fits your home before you commit."
     }
   ],
   "comparison": {
@@ -132,24 +148,36 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Check the rating plate on your tank to note gallon size and fuel type.",
+      "Clear boxes or storage around the garage platform for safe removal.",
+      "Close the cold inlet valve above the tank if water is actively pooling."
+    ],
+    "callWhen": [
+      "Water is seeping from the bottom jacket seam or outer tank shell.",
+      "You smell natural gas near the burner or see scorched wiring.",
+      "Your household wants to resize capacity or switch from tank to tankless."
+    ]
+  },
   "process": [
     {
       "title": "Call with tank details",
-      "text": "Tell us your current tank capacity, gas or electric fuel type, and where the unit sits."
+      "text": "Tell our dispatch team your current tank capacity, gas or electric fuel type, and where the unit sits."
     },
     {
       "title": "On-site sizing & inspection",
-      "text": "Your plumber checks venting, drain pan routing, shutoff valves, and code items before swapping."
+      "text": "An independent licensed plumber checks venting, drain pan routing, shutoff valves, and code items before swapping."
     },
     {
       "title": "Clean swap & testing",
-      "text": "We install the new unit, test for leaks and proper burner or element operation, and haul away the old tank."
+      "text": "Your plumber installs the new unit, tests for leaks and proper operation, and hauls away the old tank."
     }
   ],
   "phoenixAngle": {
     "heading": "Sizing & Permit Considerations in Phoenix",
     "paragraphs": [
-      "Phoenix's hard water wears down tank linings and anode rods faster than soft-water regions, making timely replacement important before a basement or garage pan overflows. Garage temperatures in summer also mean cold-water inlet temperatures vary seasonally, affecting how quickly a tank recovers after back-to-back morning showers.",
+      "Phoenix's hard water wears down tank linings and anode rods faster than soft-water regions, making timely replacement important before a utility closet or garage pan overflows. Garage temperatures in summer also mean cold-water inlet temperatures vary seasonally, affecting how quickly a tank recovers after back-to-back morning showers.",
       "Homeowners often ask about local permits when swapping a water heater. Rules differ by city and by the specific work being done. Your plumber will tell you whether a permit applies, and City of Phoenix residential guidelines distinguish contractor replacements from DIY electric swaps."
     ],
     "facts": [
@@ -160,7 +188,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Replacement cost depends on the type and capacity of the new unit, installation location, and any supporting valve or venting updates.",
+    "intro": "Water heater replacement cost depends on unit capacity, fuel type, location, and supporting valve or venting updates.",
     "factors": [
       {
         "title": "Tank capacity and efficiency rating",
@@ -168,15 +196,19 @@
       },
       {
         "title": "Venting, gas line, and pan updates",
-        "text": "Bringing older flue piping, sediment traps, drain pans, or thermal expansion tanks up to current standards adds material scope."
+        "text": "Bringing older flue piping, sediment traps, drain pans, or expansion tanks up to current standards adds material scope."
       },
       {
         "title": "Access and haul-away logistics",
-        "text": "Replacing a garage floor unit is more straightforward than maneuvering a heavy water heater out of an attic or tight closet."
+        "text": "Replacing a garage floor unit is more straightforward than maneuvering a heavy water heater out of an attic or closet."
       },
       {
         "title": "Fuel type conversion",
         "text": "Switching from electric to gas or tank to tankless involves additional piping, venting, or electrical work."
+      },
+      {
+        "title": "Drain pan & shutoff valve upgrades",
+        "text": "Replacing a seized gate valve with a quarter-turn ball valve or adding a new drain pan affects total scope."
       }
     ]
   },
@@ -187,15 +219,23 @@
     },
     {
       "q": "What size water heater does a typical Phoenix home need?",
-      "a": "Most two-to-three bathroom homes use a 40-gallon or 50-gallon tank, while larger households with soaking tubs or simultaneous showers may prefer a 50-gallon high-recovery or 75-gallon model. We review your bathroom count and peak hot water habits on the phone."
+      "a": "Most two-to-three bathroom homes use a 40-gallon or 50-gallon tank, while larger households with soaking tubs or simultaneous showers may prefer a 50-gallon high-recovery or 75-gallon model. Your plumber reviews your bathroom count and peak hot water habits before installation."
+    },
+    {
+      "q": "What affects water heater replacement cost for a 40- or 50-gallon tank?",
+      "a": "Cost of water heater replacement depends on tank capacity, energy-efficiency tier, gas versus electric hookups, attic versus garage access, and whether shutoff valves, drain pans, or thermal expansion tanks need updating. Your plumber explains the full scope clearly before work begins."
+    },
+    {
+      "q": "Is a gas water heater replacement more complex than an electric swap?",
+      "a": "Gas water heater replacement involves checking flue venting clearances, gas shutoff valves, sediment traps, and combustion air, whereas electric swaps focus on 240-volt breaker sizing and wiring connections. Both installations require leak-free water supply piping and full T&P relief-line testing."
     },
     {
       "q": "Should I switch to tankless during my replacement?",
       "a": "A tankless unit saves space and delivers continuous hot water, but it often requires larger gas piping, updated stainless venting, and dedicated hard-water descaling. If you want a simple swap with lower upfront complexity, a standard tank is usually more straightforward."
     },
     {
-      "q": "Do you haul away the old leaking water heater?",
-      "a": "Yes. Once we drain and disconnect your failed water heater, we remove the old tank from your property as part of the replacement service so you are not left dealing with a heavy, rusted appliance sitting in your garage or side yard."
+      "q": "Do plumbers haul away the old leaking water heater?",
+      "a": "Yes. Once your plumber drains and disconnects the failed water heater, they remove the old tank from your property as part of the replacement service so you are not left dealing with a heavy, rusted appliance sitting in your garage."
     },
     {
       "q": "Can my old water heater just be repaired instead?",
@@ -203,7 +243,7 @@
     },
     {
       "q": "How can I make my new water heater last longer in Phoenix?",
-      "a": "Periodic tank flushing to clear mineral sediment, checking the sacrificial anode rod, and installing a whole-home water softener can reduce hard-water wear. Ask our plumber about practical maintenance options suited to your home's water quality, tank size, and daily usage."
+      "a": "Periodic tank flushing to clear mineral sediment, checking the sacrificial anode rod, and installing a whole-home water softener can reduce hard-water wear. Ask your plumber about practical maintenance options suited to your home's water quality, tank size, and daily usage."
     }
   ],
   "related": {
@@ -212,6 +252,8 @@
       "water-heater-repair",
       "water-heater-installation",
       "tankless-water-heater-installation",
+      "gas-water-heater",
+      "electric-water-heater",
       "water-softener-installation"
     ],
     "costGuide": "water-heater-replacement-cost",
@@ -225,6 +267,16 @@
         "sentence": "Looking to move a unit or install one in a remodel? See",
         "anchorText": "Water Heater Installation in Phoenix",
         "slug": "water-heater-installation"
+      },
+      {
+        "sentence": "Considering an endless on-demand upgrade? Explore",
+        "anchorText": "Tankless Water Heater Installation in Phoenix",
+        "slug": "tankless-water-heater-installation"
+      },
+      {
+        "sentence": "Want to protect your new tank from hard-water scale? View",
+        "anchorText": "Water Softener Installation in Phoenix",
+        "slug": "water-softener-installation"
       }
     ],
     "guides": [
@@ -234,8 +286,8 @@
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "Plumber inspecting a new residential tank water heater installation and brass shutoff valve in Phoenix",
+      "src": "/img/blog/water-heater-replacement-cost-hero-16x9.webp",
+      "alt": "Newly installed residential tank water heater with drain pan and expansion tank",
       "width": 1376,
       "height": 768
     }

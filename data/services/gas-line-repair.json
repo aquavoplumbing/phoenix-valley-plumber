@@ -3,27 +3,31 @@
   "type": "service",
   "status": "published",
   "urgency": "high",
+  "updatedAt": "2026-12-02",
   "seo": {
-    "title": "Gas Line Repair Phoenix, AZ | Testing & Leak Fixes",
-    "metaDescription": "Suspected gas leak or red-tagged meter? Licensed Arizona plumbers for safe gas line repair phoenix testing and pipe fixes. Leave first if you smell gas.",
+    "title": "Gas Line Repair Phoenix, AZ | Leak Testing & Lockouts",
+    "metaDescription": "Suspected gas leak or red-tagged meter? Call for gas line repair Phoenix homeowners trust—pressure testing and pipe fixes. Evacuate first if you smell gas.",
     "h1": "Gas Line Repair in Phoenix, AZ",
     "primaryKeyword": "gas line repair phoenix",
     "secondaryKeywords": [
+      "phoenix gas line repair",
+      "phoenix az gas line repair",
       "gas line repair phoenix az",
-      "natural gas line repair phoenix",
-      "gas leak repair phoenix",
-      "gas line pressure test phoenix",
-      "gas line repair near me"
+      "gas line repair",
+      "gas line repair service",
+      "plumber gas line repair",
+      "gas line leak repair",
+      "natural gas line repair"
     ]
   },
   "intro": {
-    "answerFirst": "Need safe, code-compliant gas line repair in Phoenix? If you smell rotten eggs or hear hissing near a gas pipe, leave the house immediately and call 911 and your gas utility from outside before calling a plumber. Once the area is safe or your meter is locked, our licensed Arizona plumbers isolate leaks, repair corroded fittings or buried lines, and complete pressure testing so service can be restored.",
-    "support": "Call directly for natural gas line repair, manometer pressure testing, Southwest Gas red-tag clearance, and appliance valve repairs."
+    "answerFirst": "Need safe, code-compliant gas line repair Phoenix homeowners can trust? If you smell rotten eggs or hear hissing near a gas pipe, leave the house immediately and call 911 and your gas utility from outside before calling a plumber. Once the area is safe or your meter is locked, call our dispatch line to connect with an independent licensed Arizona plumber for pressure testing and pipe fixes.",
+    "support": "Call directly for natural gas line repair, gas line leak repair, manometer pressure testing, Southwest Gas red-tag clearance, and appliance valve repairs."
   },
   "images": {
     "hero": {
       "src": "/img/services/gas-line-service.jpg",
-      "alt": "Exterior residential gas piping with yellow shutoff valve and pressure-test gauge in Phoenix, AZ",
+      "alt": "Plumber pressure-testing residential black iron natural gas piping with a manometer",
       "width": 1376,
       "height": 768
     }
@@ -45,8 +49,8 @@
         "text": "From outside at a safe distance, call 911 and Southwest Gas (or your provider) to secure the meter."
       },
       {
-        "title": "Call our licensed plumbers",
-        "text": "Once the scene is safe or locked out, call us for pressure testing and permanent pipe repair."
+        "title": "Call our dispatch line",
+        "text": "Once the scene is safe or locked out, call us to connect with a plumber for testing and repair."
       }
     ]
   },
@@ -80,28 +84,38 @@
       "icon": "siren",
       "title": "Rotten-Egg Sulfur Odor",
       "text": "Mercaptan odor lingers near a meter, patio BBQ island, or attic furnace—evacuate before calling."
+    },
+    {
+      "icon": "volume",
+      "title": "Hissing Near Meter or Manifold",
+      "text": "An audible hiss near threaded unions or exterior regulators indicates pressurized gas escaping."
+    },
+    {
+      "icon": "leak",
+      "title": "Dead Vegetation Over Yard Line",
+      "text": "Patches of browned turf or shrubs directly above a buried pool-heater or grill line can signal soil gas."
     }
   ],
   "methods": [
     {
       "title": "Manometer & Static Pressure Testing",
       "whenItFits": "Locked meters or unexplained odor history",
-      "text": "We isolate the meter and test system pressure with calibrated gauges to confirm whether a leak exists and pinpoint which branch is losing pressure."
+      "text": "Your plumber isolates the meter and tests system pressure with calibrated gauges to confirm whether a leak exists and pinpoint which branch is losing pressure."
     },
     {
       "title": "Valve, Union & Connector Replacement",
       "whenItFits": "Leaking appliance stops or flex lines",
-      "text": "We replace outdated brass valves, kinked corrugated appliance connectors, and weeping threaded joints with rated shutoffs and sediment traps."
+      "text": "A licensed plumber replaces outdated brass valves, kinked corrugated appliance connectors, and weeping threaded joints with rated shutoffs and sediment traps."
     },
     {
       "title": "Buried Yard Gas Line Repair",
       "whenItFits": "Corroded pool-heater or outdoor BBQ runs",
-      "text": "We trench and replace compromised underground piping using approved coated steel or polyethylene gas tubing with tracer wire and risers."
+      "text": "Your plumber trenches and replaces compromised underground piping using approved coated steel or polyethylene gas tubing with tracer wire and risers."
     },
     {
       "title": "Utility Re-Test Coordination",
       "whenItFits": "Restoring gas after a utility shutoff",
-      "text": "After repairs hold steady under test, we document pressure integrity and coordinate required municipal inspection steps so the utility can unlock your meter."
+      "text": "After repairs hold steady under test, your plumber documents pressure integrity and coordinates required municipal inspection steps so the utility can unlock your meter."
     }
   ],
   "diy": {
@@ -120,15 +134,15 @@
   "process": [
     {
       "title": "Confirm safety & meter status",
-      "text": "Tell us if your meter is currently locked out and whether the suspected issue is indoors or outside."
+      "text": "Tell our dispatch team if your meter is currently locked out and whether the suspected issue is indoors or outside."
     },
     {
       "title": "Isolate & pressure-test",
-      "text": "A licensed plumber segments the system, locates leaking fittings or buried sections, and checks sizing."
+      "text": "An independent licensed plumber segments the system, locates leaking fittings or buried sections, and checks sizing."
     },
     {
       "title": "Repair, test & clear",
-      "text": "We complete code-compliant repairs, verify zero pressure drop, and review the test results with you."
+      "text": "Your plumber completes code-compliant repairs, verifies zero pressure drop, and reviews the test results with you."
     }
   ],
   "phoenixAngle": {
@@ -145,7 +159,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Gas line repair pricing depends on whether the leak is at an accessible indoor valve or buried underground, plus municipal inspection requirements.",
+    "intro": "Gas line repair pricing depends on whether the leak is at an indoor valve or buried underground, plus inspection needs.",
     "factors": [
       {
         "title": "Isolation and diagnostic testing",
@@ -153,7 +167,7 @@
       },
       {
         "title": "Accessible fitting vs. yard trenching",
-        "text": "Replacing an exposed appliance valve costs far less than excavating a corroded pool-heater line through caliche soil."
+        "text": "Replacing an exposed appliance valve takes far less scope than excavating a corroded pool-heater line in caliche."
       },
       {
         "title": "Pipe material and run length",
@@ -162,6 +176,10 @@
       {
         "title": "Permits and utility clearance",
         "text": "Municipal permit and inspector sign-offs vary by city and scope before Southwest Gas restores service."
+      },
+      {
+        "title": "Urgent lockout vs. planned repair",
+        "text": "Clearing an active utility lockout with multi-appliance re-lighting differs from a planned single-valve swap."
       }
     ]
   },
@@ -169,6 +187,10 @@
     {
       "q": "What should I do first if I suspect a gas leak in my house?",
       "a": "Leave the building immediately without turning lights on or off, using garage door openers, or dialing inside. Once outside at a safe distance, call 911 and your gas utility so they can shut off the meter and make the area safe first."
+    },
+    {
+      "q": "Who should I call for gas line repair—Southwest Gas or a plumber?",
+      "a": "If you smell gas or suspect an active leak, evacuate and call 911 and Southwest Gas first so the utility can secure the meter. Once the scene is safe or locked out, call a licensed plumber to repair your home's piping and complete pressure testing."
     },
     {
       "q": "Can a plumber unlock my gas meter after Southwest Gas shuts it off?",
@@ -179,25 +201,31 @@
       "a": "Older uncoated brass connectors and shutoff valves can crack or seep when an appliance is pulled out for cleaning. Replacing them with modern coated stainless flex lines and quarter-turn rated valves keeps the connection safe, durable, and fully code-compliant indoors."
     },
     {
-      "q": "How do you find a hidden leak in an underground backyard gas line?",
-      "a": "We isolate the outdoor branch from the house system, apply a controlled test pressure, and use calibrated electronic gas detectors and soap-bubble checks at risers—or trace the buried line route if excavation is needed to expose a corroded underground section."
+      "q": "How do plumbers find a hidden leak in an underground backyard gas line?",
+      "a": "Your plumber isolates the outdoor branch from the house system, applies a controlled test pressure, and uses calibrated electronic gas detectors and soap-bubble checks at risers—or traces the buried line route if excavation is needed to expose a corroded section."
+    },
+    {
+      "q": "What affects gas line repair cost in Phoenix?",
+      "a": "Gas line repair cost depends on whether the leak sits at an accessible appliance stop or requires trenching a yard line, pipe material and footage, pressure-testing scope, and municipal permit or inspection steps. Your plumber explains the exact scope before starting."
     },
     {
       "q": "Does gas line repair require a city permit in Phoenix?",
       "a": "Rules differ by city and by the specific work being done. Minor valve or appliance connector swaps differ from buried pipe replacements or meter-lockout clearances that require municipal inspection before utility reconnection. Your licensed plumber will explain clearly what applies."
     },
     {
-      "q": "Do you repair propane lines as well as natural gas piping?",
-      "a": "Yes. Our licensed plumbers pressure-test and repair both municipal natural gas piping and residential propane systems, matching pressure regulators, rated shutoff valves, sediment traps, and pressure-test standards to your home's specific fuel type and outdoor patio appliances safely today without shortcuts."
+      "q": "Do your connected plumbers repair propane lines as well as natural gas piping?",
+      "a": "Yes. Independent licensed plumbers pressure-test and repair both municipal natural gas piping and residential propane systems, matching pressure regulators, rated shutoff valves, sediment traps, and pressure-test standards to your home's specific fuel type, indoor appliances, and outdoor patio lines safely and cleanly."
     }
   ],
   "related": {
     "hub": "gas-line",
     "siblings": [
       "gas-line-installation",
+      "gas-water-heater",
       "tankless-water-heater-installation",
-      "emergency-plumber",
-      "water-heater-repair"
+      "leak-detection",
+      "water-heater-repair",
+      "emergency-plumber"
     ],
     "inBodyLinks": [
       {
@@ -206,7 +234,17 @@
         "slug": "gas-line-installation"
       },
       {
-        "sentence": "Dealing with an urgent plumbing or shutoff issue? Call our",
+        "sentence": "Having trouble with a gas water heater pilot or control valve? View",
+        "anchorText": "Gas Water Heater Service in Phoenix",
+        "slug": "gas-water-heater"
+      },
+      {
+        "sentence": "Need non-invasive locating for hidden utility or water leaks? Explore",
+        "anchorText": "Leak Detection in Phoenix",
+        "slug": "leak-detection"
+      },
+      {
+        "sentence": "Dealing with an urgent plumbing or shutoff issue? Call for an",
         "anchorText": "Emergency Plumber in Phoenix",
         "slug": "emergency-plumber"
       }

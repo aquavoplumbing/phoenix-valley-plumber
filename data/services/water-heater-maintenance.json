@@ -19,13 +19,13 @@
     "h1": "Water Heater Maintenance in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Looking for thorough water heater maintenance in Phoenix? Because Valley water is rich in calcium and magnesium, mineral sediment settles onto tank bottoms and coats tankless heat exchangers quickly—driving up energy use, causing loud popping sounds, and wearing out anode rods early. Our licensed Arizona plumbers flush sediment safely, inspect sacrificial anode rods, test pressure relief valves, and descale tankless units cleanly.",
-    "support": "Call with your tank age, gas or electric type, and whether it has been flushed before. Our water heater maintenance service covers gas, electric, and tankless water heater maintenance, flushing, and descaling."
+    "answerFirst": "Looking for thorough water heater maintenance in Phoenix? Because Valley water is rich in calcium and magnesium, mineral sediment settles onto tank bottoms and coats tankless heat exchangers quickly—driving up energy use, causing loud popping sounds, and wearing out anode rods early. Participating licensed Arizona plumbers flush sediment safely, inspect sacrificial anode rods, test pressure relief valves, and descale tankless units cleanly.",
+    "support": "Call with your tank age, gas or electric type, and whether it has been flushed before. Water heater maintenance services cover gas, electric, heat pump, and tankless water heater maintenance, flushing, and descaling."
   },
   "images": {
     "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "Licensed plumber inspecting a residential water heater, copper lines, and shutoff valve in Phoenix",
+      "src": "/img/blog/water-heater-repair-cost-hero-16x9.webp",
+      "alt": "Technician checking water heater thermostat controls and drain valve during maintenance",
       "width": 1376,
       "height": 768
     }
@@ -66,22 +66,22 @@
     {
       "title": "Controlled Tank Sediment Flush",
       "whenItFits": "Gas and electric storage tank water heaters",
-      "text": "We shut off fuel and supply, drain sediment safely to an approved exterior drain, cycle fresh cold water to stir loose grit, and upgrade plastic drain valves if needed."
+      "text": "Your plumber shuts off fuel and supply, drains sediment safely to an approved exterior drain, cycles fresh cold water to stir loose grit, and upgrades plastic drain valves if needed."
     },
     {
       "title": "Sacrificial Anode Rod Inspection",
       "whenItFits": "Extending tank steel life in hard water",
-      "text": "We pull and inspect the magnesium or aluminum-zinc anode rod and replace it before tank steel begins corroding from the inside out."
+      "text": "Technicians pull and inspect the magnesium or aluminum-zinc anode rod and replace it before tank steel begins corroding from the inside out."
     },
     {
       "title": "Tankless Descaling & Filter Clean",
       "whenItFits": "Wall-mounted gas or electric tankless systems",
-      "text": "We circulate descaling solution through isolation service valves, clean inlet debris screens, and check burner combustion and condensate drains."
+      "text": "Participating plumbers circulate descaling solution through isolation service valves, clean inlet debris screens, and check burner combustion and condensate drains."
     },
     {
       "title": "T&P Valve, Pressure & Pan Check",
       "whenItFits": "Every annual safety inspection",
-      "text": "We verify static water pressure, check thermal expansion tanks, inspect flue venting for backdrafts, and confirm the drain pan line is clear."
+      "text": "The technician verifies static water pressure, checks thermal expansion tanks, inspects flue venting for backdrafts, and confirms the drain pan line is clear."
     }
   ],
   "diy": {
@@ -108,14 +108,14 @@
     },
     {
       "title": "Flush, test & review findings",
-      "text": "We flush sediment or descale, verify clean burner/element operation, and share what we saw."
+      "text": "Your plumber flushes sediment or descales, verifies clean burner or element operation, and reviews findings with you."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Phoenix Hard Water Makes Annual Flushing So Important",
     "paragraphs": [
       "Phoenix consistently ranks among US metro areas with very hard water, meaning dissolved calcium and magnesium precipitate every time water is heated inside your garage tank or tankless heat exchanger. Without routine flushing, sediment blankets the tank bottom, forces burners to overheat metal, and depletes sacrificial anode rods faster than in soft-water cities across the country.",
-      "One practical caveat: if a tank is already very old and has never been flushed, disturbing thick fused scale can sometimes expose a pinhole—so our plumbers always inspect tank condition first before draining water."
+      "One practical caveat: if a tank is already very old and has never been flushed, disturbing thick fused scale can sometimes expose a pinhole—so participating plumbers always inspect tank condition first before draining water."
     ],
     "facts": [
       {
@@ -142,13 +142,21 @@
       {
         "title": "Thermal expansion tank check",
         "text": "Recharging or replacing a waterlogged expansion tank adds minor scope if pressure spikes are present."
+      },
+      {
+        "title": "Heat pump air filter & condensate service",
+        "text": "Cleaning hybrid evaporator coils and clearing condensate drain lines adds minor preventive service time."
       }
     ]
   },
   "faqs": [
     {
+      "q": "What affects water heater maintenance cost in Phoenix?",
+      "a": "Water heater maintenance cost depends on whether you have a standard tank flush or a tankless descaling circulation, whether the sacrificial anode rod or plastic drain valve needs replacement, and expansion tank condition. Your participating plumber explains the full scope before starting."
+    },
+    {
       "q": "Should I flush a very old water heater that has never been serviced?",
-      "a": "Proceed carefully. If a tank is over ten years old and heavily scaled, thick mineral deposits may actually be plugging minor corrosion pits along the bottom seam. We inspect the tank's exterior, drain pan, and valve condition before advising whether to flush or leave it alone."
+      "a": "Proceed carefully. If a tank is over ten years old and heavily scaled, thick mineral deposits may actually be plugging minor corrosion pits along the bottom seam. Your plumber inspects the tank's exterior, drain pan, and valve condition before advising whether to flush or leave it alone."
     },
     {
       "q": "What does the anode rod inside my water heater do?",
@@ -181,7 +189,12 @@
       "water-heater-repair",
       "tankless-water-heater-repair",
       "water-heater-replacement",
-      "water-softener-installation"
+      "water-softener-installation",
+      "gas-water-heater"
+    ],
+    "costGuide": "water-heater-replacement-cost",
+    "guides": [
+      "how-to-flush-a-water-heater"
     ],
     "inBodyLinks": [
       {
@@ -193,6 +206,11 @@
         "sentence": "Cut down future mineral sediment across your home with",
         "anchorText": "Water Softener Installation in Phoenix",
         "slug": "water-softener-installation"
+      },
+      {
+        "sentence": "Noticing a yellow burner flame or pilot light issues on a gas tank? See",
+        "anchorText": "Gas Water Heater Service in Phoenix, AZ",
+        "slug": "gas-water-heater"
       }
     ]
   },

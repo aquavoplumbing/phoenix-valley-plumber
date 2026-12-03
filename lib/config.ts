@@ -13,9 +13,9 @@ export const siteConfigSchema = z.object({
   ownerName: z.string().optional().default(""),
   licensee: z.object({
     legalName: z.string(),
-    rocNumber: z.string(),
-    classification: z.string().optional().default("ROC Class CR-37 (Commercial & Residential Plumbing)"),
-    status: z.string().optional().default("Active"),
+    rocNumber: z.string().optional().default(""),
+    classification: z.string().optional().default(""),
+    status: z.string().optional().default(""),
     bonded: z.boolean(),
     insured: z.boolean(),
   }),
@@ -86,7 +86,7 @@ export const siteConfigSchema = z.object({
   marketingOperatorName: z.string().optional().default("Valley Plumbing Dispatch Network"),
   useThankYouPage: z.boolean().optional().default(false),
   tty: z.string().optional().default(""),
-  licenseClassification: z.string().optional().default("ROC Class CR-37 (Commercial & Residential Plumbing)"),
+  licenseClassification: z.string().optional().default(""),
   legalEntity: z.string().optional().default("Valley Plumbing Dispatch Network"),
   lastUpdated: z.string().optional().default("2025-01-15"),
   reviews: z
@@ -185,7 +185,6 @@ export function findMissingRequiredFields(config: SiteConfig): MissingField[] {
   checkRequiredString("brand", config.brand);
   checkRequiredString("domain", config.domain);
   checkRequiredString("licensee.legalName", config.licensee.legalName);
-  checkRequiredString("licensee.rocNumber", config.licensee.rocNumber);
   checkRequiredString("phone.display", config.phone.display);
   checkRequiredString("phone.e164", config.phone.e164);
 

@@ -7,9 +7,13 @@
   "seo": {
     "primaryKeyword": "frozen pipe repair phoenix",
     "secondaryKeywords": [
-      "burst frozen pipe phoenix az",
+      "frozen pipe repair near me",
+      "frozen pipe repair service",
+      "frozen pipe repair services",
+      "frozen pipe burst repair",
+      "frozen pipe burst repair cost",
+      "repair frozen pipe",
       "thaw frozen pipes phoenix",
-      "emergency freeze pipe repair phoenix",
       "winter freeze plumbing repair phoenix"
     ],
     "title": "Frozen Pipe Repair Phoenix, AZ | Fast Burst Pipe Fixes",
@@ -37,8 +41,8 @@
         "text": "Avoid using blowtorches or high-heat guns against frozen pipes, as rapid boiling water can burst pipes violently or ignite attic framing."
       },
       {
-        "title": "Call our emergency freeze plumbing dispatch",
-        "text": "Tell us which fixtures are frozen or if outdoor pipes have split so we prioritize your emergency response immediately."
+        "title": "Call to connect with an emergency freeze plumber",
+        "text": "Share which fixtures are frozen or if outdoor pipes have split so a participating plumber can respond promptly."
       }
     ]
   },
@@ -64,13 +68,13 @@
       "icon": "thermometer"
     },
     {
-      "title": "Hissing or running water sounds in attic or crawlspace",
+      "title": "Hissing or running water sounds in attic or garage wall",
       "text": "Hearing rushing water after daytime temperatures rise above freezing signals a split pipe thawing and leaking water into framing.",
       "icon": "volume"
     },
     {
       "title": "Damp ceiling drywall or dripping light fixtures",
-      "text": "Water pooling on ceiling drywall directly beneath uninsulated attic fire sprinkler or domestic water lines after a freeze event.",
+      "text": "Water pooling on ceiling drywall directly beneath uninsulated attic or exterior domestic water lines after a freeze event.",
       "icon": "house"
     }
   ],
@@ -78,17 +82,17 @@
     {
       "title": "Controlled Non-Flame Thermal Pipe Thawing",
       "whenItFits": "The safe, professional method to thaw frozen indoor or outdoor plumbing pipes without fire or steam explosion risks.",
-      "text": "We deploy safe commercial electrical heat blankets and controlled warm-air blowers along the pipe length, gradually melting ice plugs."
+      "text": "Participating plumbers deploy safe commercial electrical heat blankets and controlled warm-air blowers along the pipe length, gradually melting ice plugs."
     },
     {
       "title": "Surgical Copper & PEX Sectional Replacement",
       "whenItFits": "Required when freeze pressure has fractured, cracked, or split copper water pipes, irrigation risers, or brass valves.",
-      "text": "We cut out the ruptured pipe section, ream clean pipe ends, and press or solder new heavy Type-L copper or flexible PEX-A fittings."
+      "text": "Your plumber cuts out the ruptured pipe section, reams clean pipe ends, and presses or solders new heavy Type-L copper or flexible PEX-A fittings."
     },
     {
       "title": "Freeze-Proof Closed-Cell Insulation & Protection",
       "whenItFits": "Crucial preventive upgrade installed following pipe repairs on all exposed outdoor plumbing and exterior water heater lines.",
-      "text": "We install heavy closed-cell elastomeric foam insulation, UV-protective wraps, and insulated fiberglass backflow protection enclosures."
+      "text": "Technicians install heavy closed-cell elastomeric foam insulation, UV-protective wraps, and insulated fiberglass backflow protection enclosures."
     }
   ],
   "diy": {
@@ -115,14 +119,14 @@
     },
     {
       "title": "Replace split pipes & insulate",
-      "text": "We install new burst-resistant pipe sections, pressure-test the system, and install heavy-duty freeze insulation."
+      "text": "Your plumber installs new burst-resistant pipe sections, pressure-tests the system, and installs heavy-duty freeze insulation."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Desert Homes Are Exceptionally Vulnerable to Winter Freezes",
     "paragraphs": [
       "Homeowners across the Phoenix Valley often assume freezing plumbing problems only happen in northern states. However, Phoenix homes are actually far more vulnerable to sudden freeze damage because desert plumbing design prioritizes heat dissipation rather than cold protection. In the Valley, water supply lines, irrigation backflow assemblies, and water heater manifolds are frequently installed exposed along exterior stucco walls or uninsulated attics.",
-      "When cold Arctic air masses descend into the Sonoran Desert in December and January, overnight temperatures can plunge to 25 to 28 degrees Fahrenheit for several consecutive hours. Uninsulated copper pipes freeze solid in as little as three hours. Our licensed plumbers provide rapid winter emergency repairs and install durable, UV-resistant insulation to protect your home against future freezes."
+      "When cold Arctic air masses descend into the Sonoran Desert in December and January, overnight temperatures can plunge to 25 to 28 degrees Fahrenheit for several consecutive hours. Uninsulated copper pipes freeze solid in as little as three hours. Participating licensed plumbers provide rapid winter emergency repairs and install durable, UV-resistant insulation to protect your home against future freezes."
     ],
     "facts": [
       {
@@ -149,10 +153,18 @@
       {
         "title": "Preventive insulation installation",
         "text": "Adding high-density elastomeric closed-cell insulation and protective aluminum cladding guards against repeat winter failures."
+      },
+      {
+        "title": "Pipe material & drywall or stucco access",
+        "text": "Re-piping an exposed exterior copper riser differs in scope from opening insulated attic framing or stucco chases."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "What affects frozen pipe repair cost in Phoenix?",
+      "a": "Frozen pipe repair cost depends on pipe accessibility (exposed exterior risers versus attic or wall cavities), the number of burst splits along the run, whether a brass backflow preventer cracked, and preventive foam insulation upgrades. Your participating plumber explains the full scope before starting."
+    },
     {
       "q": "Why do pipes in Phoenix burst during winter if it rarely snows?",
       "a": "Plumbing in Phoenix is not protected the way it is in colder states. Copper pipes, main shutoff valves, and irrigation backflows are commonly routed along exterior stucco walls or through uninsulated roof attics. A single night with temperatures below 28 degrees Fahrenheit freezes standing water quickly."
@@ -197,6 +209,11 @@
         "sentence": "To repair isolated leaks or cracked copper joints, visit our",
         "anchorText": "Pipe Repair in Phoenix, AZ",
         "slug": "pipe-repair"
+      },
+      {
+        "sentence": "Did an overnight freeze crack your outdoor irrigation backflow preventer? See",
+        "anchorText": "Backflow Testing in Phoenix, AZ",
+        "slug": "backflow-testing"
       }
     ]
   },
@@ -204,7 +221,7 @@
   "images": {
     "hero": {
       "src": "/img/services/frozen-pipe-service.jpg",
-      "alt": "Exterior copper plumbing riser wrapped with thermal insulation and UV tape for Arizona freeze protection",
+      "alt": "Insulated exterior water piping protected against winter freeze damage",
       "width": 1376,
       "height": 768
     }

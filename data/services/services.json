@@ -19,8 +19,8 @@
     "h1": "All Phoenix Plumbing Services"
   },
   "intro": {
-    "answerFirst": "From urgent burst pipes and backed-up main drains to water heaters, slab leaks, and fixture upgrades, our phoenix plumbing services cover residential and commercial properties across the Valley. Select a category below to explore specific symptoms and repair options, or call us directly to speak with a licensed Arizona plumber about what is happening in your home.",
-    "support": "Every call connects you directly—no lead forms, no call-center runaround. Explore our full range of residential and commercial plumbing repair and installation services across the Phoenix Valley."
+    "answerFirst": "From urgent burst pipes and backed-up main drains to water heaters, slab leaks, and fixture upgrades, phoenix plumbing services connect homeowners with participating licensed plumbers across the Valley. Select a category below to explore specific symptoms and repair options, or call directly to speak with a licensed Arizona plumber about what is happening in your home.",
+    "support": "Every call connects you directly—no lead forms, no call-center runaround. Explore our full range of residential plumbing repair, maintenance, and installation services across the Phoenix Valley."
   },
   "howToChoose": [
     {
@@ -58,7 +58,7 @@
     "heading": "Plumbing Built for Phoenix Homes & Desert Conditions",
     "paragraphs": [
       "Valley plumbing systems face a distinct mix of challenges: very hard municipal water that scales up heaters and valves, concrete slab foundations that hide supply leaks, and desert tree roots plus monsoon shifts that stress underground sewer laterals.",
-      "Our licensed plumbers work across Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, and Goodyear every day, bringing local experience to every call."
+      "Participating licensed plumbers work across Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, and Goodyear every day, bringing local experience to every call."
     ],
     "facts": [
       {
@@ -69,49 +69,64 @@
   },
   "faqs": [
     {
-      "q": "Which Phoenix Valley cities do your plumbers serve?",
-      "a": "We serve Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, and surrounding Valley neighborhoods. Call to confirm technician coverage for your specific cross streets and let us know what plumbing issue you are facing in your home today."
+      "q": "Which Phoenix Valley cities do participating plumbers serve?",
+      "a": "Participating plumbers serve Phoenix, Scottsdale, Tempe, Mesa, Chandler, Gilbert, Glendale, Peoria, Surprise, Goodyear, Avondale, Queen Creek, and Buckeye. Call to confirm technician coverage for your specific cross streets and share what plumbing issue you are facing in your home today."
     },
     {
-      "q": "Are you a licensed Arizona plumbing contractor?",
-      "a": "Yes. Our work is operated under an active Arizona Registrar of Contractors (ROC) license, which is displayed in our utility bar and linked directly to roc.az.gov for verification so you can check our standing anytime before scheduling residential plumbing service."
+      "q": "Are participating plumbers licensed Arizona contractors?",
+      "a": "Yes. Phoenix Valley Plumber connects homeowners with independent licensed Arizona plumbing contractors who follow state and municipal building codes. You can ask your dispatched contractor for their license number and verify active standing at roc.az.gov before authorizing any residential plumbing work."
     },
     {
       "q": "Do I need to fill out a form to schedule service?",
-      "a": "No. We are a call-first plumbing service because live phone conversations let us give immediate shutoff advice, ask the right diagnostic questions, and tell you what to expect right away without waiting on slow web forms or delayed email replies."
+      "a": "No. Phoenix Valley Plumber is a call-first service because live phone conversations let you get immediate shutoff guidance, cover the right diagnostic questions, and connect directly with a participating plumber without waiting on slow web forms or delayed email replies."
     },
     {
-      "q": "Can you help with both emergency repairs and planned upgrades?",
-      "a": "Yes. Whether you have an urgent burst pipe, a leaking water heater, a slow main drain, or a planned water softener or gas line installation, we handle both urgent and scheduled residential plumbing work across the entire Phoenix Valley metro."
+      "q": "Do participating plumbers handle both emergency repairs and planned upgrades?",
+      "a": "Yes. Whether you have an urgent burst pipe, a leaking water heater, a slow main drain, or a planned water softener or gas line installation, participating plumbers handle both urgent and scheduled residential plumbing work across the Phoenix Valley metro."
     },
     {
-      "q": "How do you price plumbing jobs without guessing online?",
-      "a": "Every home layout, pipe material, and access point is different. We explain the specific factors that drive cost on each service page and review clear repair or replacement options with you by phone and on site before any work begins."
+      "q": "How are plumbing jobs priced without guessing online?",
+      "a": "Every home layout, pipe material, and access point is different. Each service page explains the specific factors that drive cost, and your participating plumber reviews clear repair or replacement options with you by phone and on site before any work begins."
     },
     {
       "q": "What should I do while waiting for a plumber during an active leak?",
-      "a": "Shut off your home's main water valve or the individual fixture angle stop, turn off power or gas near standing water if it is safe to reach, and call us so we can walk you through immediate damage-control steps right away."
+      "a": "Shut off your home's main water valve or the individual fixture angle stop, turn off power or gas near standing water if it is safe to reach, and call to get immediate damage-control guidance while connecting with a participating plumber."
     }
   ],
   "related": {
     "children": [
       "emergency-plumber",
+      "residential-plumbing",
       "water-heater",
       "drain-and-sewer",
       "sewer-line",
       "leak-detection-repair",
+      "faucets-fixtures",
       "toilet",
       "water-treatment",
       "gas-line",
-      "garbage-disposal"
+      "garbage-disposal",
+      "sump-pump"
     ],
-    "siblings": []
+    "siblings": [],
+    "inBodyLinks": [
+      {
+        "sentence": "Dealing with an active leak, burst pipe, or sewer backup right now? See",
+        "anchorText": "Emergency Plumber in Phoenix, AZ",
+        "slug": "emergency-plumber"
+      },
+      {
+        "sentence": "Looking for general home fixture, pipe, or valve repairs? Explore",
+        "anchorText": "Residential Plumbing in Phoenix, AZ",
+        "slug": "residential-plumbing"
+      }
+    ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
       "src": "/img/services/whole-house-plumbing-cutaway.jpg",
-      "alt": "Architectural 3D cutaway showing full home plumbing systems including tankless water heater, water distribution lines, bathroom fixtures, and kitchen connections",
+      "alt": "Cutaway diagram showing residential water supply, water heater, and drain-waste-vent systems",
       "width": 1376,
       "height": 768
     }

@@ -32,7 +32,7 @@ export function CityHero({ city, site, initialStatus }: CityHeroProps) {
           <div className={styles.left}>
             <div className={styles.eyebrowChip}>
               <ShieldIcon size={14} />
-              <span>Licensed Arizona Plumber · ROC #{site.licensee.rocNumber}</span>
+              <span>Licensed Arizona Plumbing Contractor</span>
             </div>
 
             <h1 className={styles.h1}>{city.seo.h1}</h1>
@@ -59,7 +59,7 @@ export function CityHero({ city, site, initialStatus }: CityHeroProps) {
             <div className={styles.trustBadgesRow}>
               <div className={styles.trustBadgeItem}>
                 <CheckIcon size={14} />
-                <span>Direct Master Plumber Dispatch</span>
+                <span>Direct Local Plumbing Dispatch</span>
               </div>
               <div className={styles.trustBadgeItem}>
                 <CheckIcon size={14} />
@@ -67,7 +67,7 @@ export function CityHero({ city, site, initialStatus }: CityHeroProps) {
               </div>
               <div className={styles.trustBadgeItem}>
                 <CheckIcon size={14} />
-                <span>Transparent Scope &amp; ROC Verified</span>
+                <span>Transparent Scope Before Work Begins</span>
               </div>
             </div>
 

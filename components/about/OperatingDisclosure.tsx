@@ -8,7 +8,6 @@ interface OperatingDisclosureProps {
 export function OperatingDisclosure({ site }: OperatingDisclosureProps) {
   const isPartner = site.operatingModel === "partner";
   const legalName = site.licensee.legalName;
-  const roc = site.licensee.rocNumber;
   const operator = site.marketingOperatorName || "Valley Plumbing Dispatch Network";
 
   return (
@@ -25,7 +24,7 @@ export function OperatingDisclosure({ site }: OperatingDisclosureProps) {
             <div className={styles.bodyText}>
               <p>
                 This website helps Phoenix-area homeowners reach a licensed plumber. Plumbing work is performed by{" "}
-                <strong>{legalName}</strong>, Arizona Registrar of Contractors License <strong>ROC #{roc}</strong>.{" "}
+                <strong>{legalName}</strong>, a licensed Arizona plumbing contractor.{" "}
                 <strong>{operator}</strong> operates this website.
               </p>
               <p className={styles.noteText}>
@@ -35,7 +34,7 @@ export function OperatingDisclosure({ site }: OperatingDisclosureProps) {
           ) : (
             <div className={styles.bodyText}>
               <p>
-                {site.brand} is operated by <strong>{legalName}</strong>, a plumbing contractor licensed by the Arizona Registrar of Contractors (<strong>ROC #{roc}</strong>).
+                {site.brand} is operated by <strong>{legalName}</strong>, a licensed Arizona plumbing contractor.
               </p>
             </div>
           )}

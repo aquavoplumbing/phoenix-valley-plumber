@@ -47,7 +47,11 @@ function formatCompactTime(hhmm: string): string {
   return `${h12}:${String(m).padStart(2, "0")}${period}`;
 }
 
-export function computeOpenStatus(hours: SiteConfig["hours"], now: Date = new Date()): OpenStatus {
+export function computeOpenStatus(
+  hours: SiteConfig["hours"],
+  now: Date = new Date(),
+  isEmergencyPage: boolean = false
+): OpenStatus {
   if (hours.is24x7) {
     return {
       isOpen: true,
@@ -97,6 +101,14 @@ export function computeOpenStatus(hours: SiteConfig["hours"], now: Date = new Da
         };
       }
       const openTime = formatTime12h(openStr);
+      if (isEmergencyPage) {
+        return {
+          isOpen: false,
+          label: `Opens at ${openTime} · Emergency calls answered`,
+          shortLabel: `Opens ${openTime} · Emergency calls`,
+          is24x7: false,
+        };
+      }
       return {
         isOpen: false,
         label: `Opens at ${openTime}`,
@@ -131,6 +143,17 @@ export function computeOpenStatus(hours: SiteConfig["hours"], now: Date = new Da
     const slot = hours.schedule[dayKey];
     if (slot) {
       const openTime = formatTime12h(slot[0]);
+      if (isEmergencyPage) {
+        return {
+          isOpen: false,
+          label:
+            offset === 1
+              ? `Opens tomorrow at ${openTime} · Emergency calls answered`
+              : `Opens ${DAY_LABELS[dayKey]} at ${openTime} · Emergency calls answered`,
+          shortLabel: `Opens ${openTime} · Emergency calls`,
+          is24x7: false,
+        };
+      }
       if (offset === 1) {
         return {
           isOpen: false,
@@ -186,7 +209,7 @@ export function formatHoursSummary(hours: SiteConfig["hours"]): string {
       const last = DAY_LABELS[g.days[g.days.length - 1]!];
       const daySpan = g.days.length > 1 ? `${first}–${last}` : first;
       const [openStr, closeStr] = g.slot!;
-      return `${daySpan} ${formatCompactTime(openStr)}–${formatCompactTime(closeStr)}`;
+      return `${daySpan} ${formatTime12h(openStr)}–${formatTime12h(closeStr)}`;
     });
 
   if (hours.schedule.sun === null) {

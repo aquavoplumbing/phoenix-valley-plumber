@@ -41,11 +41,11 @@ export function generateMetadata(): Metadata {
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: "Phoenix Valley Plumber | 24/7 Emergency Plumbing Repair in AZ",
+      default: "Phoenix Valley Plumber | Emergency Plumbing Repair in Phoenix, AZ",
       template: `%s | ${site.brand}`,
     },
     description:
-      "Need a plumber in Phoenix, AZ? Get 24/7 emergency plumbing, same-day plumbing repair, water heater service, drain cleaning & leak detection across the Valley. Call now!",
+      "Need a plumber in Phoenix, AZ? Call for emergency plumbing repair, water heater service, drain cleaning & leak detection across the Valley.",
     icons: {
       icon: [
         { url: "/favicon.png", sizes: "64x64", type: "image/png" },

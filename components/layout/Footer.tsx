@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import type { SiteConfig } from "@/lib/config";
 import { formatHoursSummary } from "@/lib/hours";
-import type { CityItem, NavData } from "@/lib/routes";
+import { type CityItem, type NavData } from "@/lib/routes";
+import { getPublishedServices } from "@/lib/service-data";
 import { ShieldIcon, MapPinIcon } from "@/components/icons/Icons";
 import { CallButton } from "@/components/ui/CallButton";
 import { PhoneLink } from "@/components/ui/PhoneLink";
@@ -33,18 +34,19 @@ export function Footer({
     return true;
   });
 
+  const serviceCount = getPublishedServices().filter((s) => s.type === "service").length;
   const featuredServices = [
     { label: "Emergency Plumber", href: "/emergency-plumber/" },
     { label: "Water Heater Repair & Install", href: "/water-heater/" },
     { label: "Drain Cleaning & Jetting", href: "/drain-cleaning/" },
     { label: "Sewer Line Repair & Trenchless", href: "/sewer-line/" },
-    { label: "Leak Detection & Slab Leaks", href: "/leak-detection-repair/" },
-    { label: "Water Softeners & Filtration", href: "/water-treatment/" },
+    { label: "Leak Detection & Pipe Repair", href: "/leak-detection-repair/" },
+    { label: "Water Treatment & Filtration", href: "/water-treatment/" },
     { label: "Residential Plumbing", href: "/residential-plumbing/" },
     ...(site.claims.commercial ? [{ label: "Commercial Plumbing", href: "/commercial-plumbing/" }] : []),
   ];
 
-  const displayedCities = cities.slice(0, 12);
+  const displayedCities = cities;
 
   return (
     <footer className={styles.footer}>
@@ -125,7 +127,7 @@ export function Footer({
 
               <div className={styles.rocRow}>
                 <ShieldIcon size={15} />
-                <span>ROC #{site.licensee.rocNumber} · Licensed Contractor</span>
+                <span>Licensed Arizona Plumbing Contractor</span>
               </div>
             </div>
           </div>
@@ -143,7 +145,7 @@ export function Footer({
               ))}
               <li className={styles.highlightItem}>
                 <Link href="/services/" className={styles.footerLinkStrong}>
-                  View All Services (40+) →
+                  View All Services ({serviceCount}) →
                 </Link>
               </li>
             </ul>
@@ -219,7 +221,7 @@ export function Footer({
             </div>
             <span className={styles.mapBadge}>
               <ShieldIcon size={14} />
-              <span>ROC #{site.licensee.rocNumber}</span>
+              <span>Licensed Arizona Plumbing Contractor</span>
             </span>
           </div>
           <div className={styles.mapFrameWrapper}>

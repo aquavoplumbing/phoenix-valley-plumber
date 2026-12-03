@@ -31,20 +31,6 @@ const ALL_VALLEY_LOCATIONS: ValleyPin[] = [
   { name: "Avondale", slug: "avondale-az", lat: 33.4356, lng: -112.3496, region: "West Valley", isPrimary: true },
   { name: "Buckeye", slug: "buckeye-az", lat: 33.3703, lng: -112.5838, region: "Far West Valley", isPrimary: true },
   { name: "Queen Creek", slug: "queen-creek-az", lat: 33.2486, lng: -111.6343, region: "Southeast Valley", isPrimary: true },
-
-  // Key Valley communities pinned in service radius
-  { name: "Paradise Valley", lat: 33.5312, lng: -111.9426, region: "Northeast Valley", isPrimary: false },
-  { name: "Sun City", lat: 33.5975, lng: -112.2718, region: "Northwest Valley", isPrimary: false },
-  { name: "Sun City West", lat: 33.6620, lng: -112.3413, region: "Northwest Valley", isPrimary: false },
-  { name: "El Mirage", lat: 33.6131, lng: -112.3246, region: "West Valley", isPrimary: false },
-  { name: "Litchfield Park", lat: 33.4934, lng: -112.3579, region: "West Valley", isPrimary: false },
-  { name: "Tolleson", lat: 33.4500, lng: -112.2618, region: "West Valley", isPrimary: false },
-  { name: "Fountain Hills", lat: 33.6042, lng: -111.7257, region: "Northeast Valley", isPrimary: false },
-  { name: "Apache Junction", lat: 33.4150, lng: -111.5496, region: "East Valley", isPrimary: false },
-  { name: "San Tan Valley", lat: 33.1725, lng: -111.5583, region: "Southeast Valley", isPrimary: false },
-  { name: "Maricopa", lat: 33.0581, lng: -112.0476, region: "South Valley", isPrimary: false },
-  { name: "Cave Creek", lat: 33.8331, lng: -111.9507, region: "North Valley", isPrimary: false },
-  { name: "Anthem", lat: 33.8653, lng: -112.1485, region: "North Valley", isPrimary: false },
 ];
 
 const DEFAULT_CENTER: [number, number] = [33.49, -112.06];

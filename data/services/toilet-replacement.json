@@ -3,28 +3,28 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
+  "updatedAt": "2026-12-02",
   "seo": {
     "title": "Toilet Replacement Phoenix, AZ | Removal & Haul-Away",
-    "metaDescription": "Need toilet replacement phoenix homeowners rely on? Licensed plumbers for cracked or running toilets, flange inspection, and old-unit haul-away. Call now.",
+    "metaDescription": "Need toilet replacement Phoenix homeowners trust? Connect with licensed plumbers for cracked or running toilets, flange inspection, and old-unit haul-away.",
     "h1": "Toilet Replacement in Phoenix, AZ",
     "primaryKeyword": "toilet replacement phoenix",
     "secondaryKeywords": [
+      "toilet replacement services phoenix",
       "toilet replacement phoenix az",
-      "toilet replacement near me",
-      "toilet handle replacement",
-      "toilet flapper replacement",
+      "toilet flange replacement",
       "toilet valve replacement phoenix",
-      "replace old toilet phoenix"
+      "toilet replacement cost"
     ]
   },
   "intro": {
-    "answerFirst": "Ready for clean, hassle-free toilet replacement in Phoenix? Whether your existing porcelain tank has a hairline crack, an older high-gallon bowl clogs constantly, or you are upgrading to a chair-height elongated toilet, swapping the fixture saves water and stops chronic repairs. Our licensed Arizona plumbers shut off and disconnect the old unit, inspect the floor flange, install your new toilet, and haul away the old porcelain.",
-    "support": "Call directly to confirm your rough-in size and arrange old-toilet removal and leak-tested installation. Whether you need a full fixture upgrade or toilet valve, flapper, or toilet handle replacement, we test every seal before leaving."
+    "answerFirst": "Ready for clean, hassle-free toilet replacement Phoenix homeowners can count on? Whether your existing porcelain tank has a hairline crack, an older high-gallon bowl clogs constantly, or you are upgrading to a chair-height elongated WaterSense model, swapping the fixture saves water and stops chronic repairs. Valley Plumbing Dispatch Network connects you with independent licensed plumbers who drain and remove the old unit, inspect the floor flange, install your new toilet, and haul away the old porcelain.",
+    "support": "Call directly to share your rough-in measurement and arrange old-toilet haul-away and leak-tested toilet replacement services—from full fixture upgrades to flange, wax ring, and shutoff valve replacement."
   },
   "images": {
     "hero": {
-      "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Licensed plumber replacing a residential toilet supply valve on tile in Phoenix, AZ",
+      "src": "/img/blog/why-does-my-toilet-keep-running-hero-16x9.webp",
+      "alt": "Open toilet tank showing internal fill valve, float, and flapper assembly",
       "width": 1376,
       "height": 768
     }
@@ -33,88 +33,102 @@
     {
       "icon": "toilet",
       "title": "Hairline Crack in Tank or Bowl",
-      "text": "Any visible porcelain crack can split suddenly under water weight and flood your bathroom."
+      "text": "Any visible porcelain crack can split unexpectedly under water weight and flood surrounding bathroom flooring."
     },
     {
       "icon": "droplet",
       "title": "Repeated Clogs on Older Bowls",
-      "text": "Mineral-scaled rim jets and narrow older trapways force frequent plunging every week."
+      "text": "Mineral-scaled rim jets and narrow older trapways force frequent plunging even when the drain line is clear."
     },
     {
       "icon": "gauge",
       "title": "High-Gallon Water Waste",
-      "text": "Pre-1994 toilets use far more water per flush than modern WaterSense-rated models."
+      "text": "Pre-1994 toilets use far more water per flush than modern 1.28-GPF or dual-flush WaterSense models."
     },
     {
       "icon": "wrench",
       "title": "Repeated Tank Rebuild Failures",
-      "text": "You have replaced flappers and fill valves multiple times on a worn-out builder toilet."
+      "text": "You have replaced flappers, handles, and fill valves multiple times on a worn-out builder-grade toilet."
     },
     {
       "icon": "leak",
       "title": "Rusted Bolts & Base Staining",
-      "text": "Long-term base seepage rusted the closet bolts and damaged the old flange ring."
+      "text": "Long-term wax seal seepage rusted the closet bolts and damaged the floor flange ring beneath the base."
     },
     {
       "icon": "house",
-      "title": "Comfort-Height Upgrade",
-      "text": "Replacing a low round bowl with a taller chair-height elongated model for easier seating."
+      "title": "Comfort-Height Elongated Upgrade",
+      "text": "Replacing a low round bowl with a taller chair-height elongated model for easier seating and modern styling."
+    },
+    {
+      "icon": "pipe",
+      "title": "Wobbling Bowl & Loose Flange",
+      "text": "A rocking toilet stresses the wax ring every time it is used and signals a cracked flange or uneven tile."
+    },
+    {
+      "icon": "shield-check",
+      "title": "Corroded Multi-Turn Wall Valve",
+      "text": "Old plastic-stem wall shutoffs weep or seize up and should be upgraded to quarter-turn brass stops."
     }
   ],
   "methods": [
     {
-      "title": "Clean Removal & Haul-Away",
-      "whenItFits": "Replacing any cracked or outdated toilet",
-      "text": "We drain the tank and bowl cleanly, protect bathroom floors, unbolt the old fixture, and haul the heavy porcelain away so you are not stuck disposing of it."
+      "title": "Clean Removal & Porcelain Haul-Away",
+      "whenItFits": "Replacing any cracked, leaking, or outdated residential toilet",
+      "text": "Independent plumbers drain the tank and bowl cleanly, protect bathroom tile, unbolt the old fixture, and haul away the heavy porcelain so you do not have to dispose of it."
     },
     {
-      "title": "Closet Flange & Subfloor Check",
-      "whenItFits": "Preventing hidden leaks under the new bowl",
-      "text": "Once the old toilet is lifted, we scrape off old wax, inspect the flange ring for cracks or low height, and install a repair ring or extender if needed."
+      "title": "Closet Flange & Subfloor Inspection",
+      "whenItFits": "Preventing hidden sub-tile leaks under the new bowl",
+      "text": "Once the old toilet is lifted, plumbers scrape off old wax, inspect the closet flange for cracks or low height, and install a stainless repair ring or extender if needed."
     },
     {
       "title": "New Fixture Mounting & Supply Line",
-      "whenItFits": "High-efficiency or comfort-height upgrades",
-      "text": "We set the new toilet level on fresh wax and brass bolts, replace worn wall angle stops if needed, and connect a fresh braided stainless steel supply line."
+      "whenItFits": "High-efficiency, skirted, or comfort-height upgrades",
+      "text": "Plumbers set the new toilet level on fresh wax and solid brass bolts, upgrade worn wall angle stops to quarter-turn valves, and connect a fresh braided stainless steel supply line."
     },
     {
       "title": "Multi-Flush Seal Verification",
-      "whenItFits": "Dry, rock-solid bathroom operation",
-      "text": "We test several consecutive flushes, check tank-to-bowl gaskets and base edges for complete dryness, and verify smooth fill-valve shutoff."
+      "whenItFits": "Dry, rock-solid bathroom operation on every swap",
+      "text": "Multiple consecutive flushes verify strong bowl clearing, completely dry tank-to-bowl gaskets and base edges, and smooth fill-valve shutoff."
     }
   ],
   "diy": {
     "canTry": [
-      "Check the porcelain tank and bowl with a flashlight for any hairline cracks before deciding to repair vs. replace.",
-      "Measure from the back drywall to the center of the floor bolts (typically 12 inches) and check door clearance.",
-      "Clear rugs, wastebaskets, and toiletries from around the toilet before your plumber arrives."
+      "Inspect the porcelain tank and bowl with a flashlight for hairline cracks before deciding to repair or replace.",
+      "Measure from the finished drywall behind the toilet to the center of the floor bolts (typically 12 inches).",
+      "Clear bath mats, wastebaskets, and toiletries from around the toilet before the plumber arrives."
     ],
     "callWhen": [
-      "You see any crack in the porcelain tank, rim, or base.",
-      "The toilet rocks on tile or smells like sewer gas around the floor.",
-      "You do not want to lift a heavy ceramic toilet or dispose of the old one.",
-      "The wall shutoff valve leaks or refuses to turn off completely."
+      "You spot any hairline crack in the porcelain tank, rim, or lower bowl.",
+      "The toilet rocks on tile or lets sewer odors escape around the floor base.",
+      "You want professional removal and haul-away of a heavy old porcelain fixture.",
+      "The wall shutoff valve drips, sticks open, or needs replacement during the swap."
     ]
   },
   "process": [
     {
       "title": "Call with replacement goals",
-      "text": "Tell us if you have a new toilet picked out or want recommendations for a reliable high-efficiency model."
+      "text": "Share whether you already bought a new toilet or want an independent licensed plumber to bring a WaterSense model."
     },
     {
-      "title": "Remove old & inspect flange",
-      "text": "A licensed plumber drains and removes the old toilet, cleans the drain opening, and checks flange condition."
+      "title": "Drain, remove & haul old toilet",
+      "text": "The old toilet is drained, unbolted cleanly without dripping onto floors, and staged for haul-away."
     },
     {
-      "title": "Install, test & haul away",
-      "text": "We mount and flush-test the new toilet cleanly and haul away the old unit and packaging."
+      "title": "Inspect flange & upgrade wall stop",
+      "text": "The plumber cleans the drain opening, checks closet flange height and integrity, and swaps worn shutoffs."
+    },
+    {
+      "title": "Mount, seal & flush-test",
+      "text": "The new toilet is leveled, bolted, connected with a braided line, and verified dry across multiple flushes."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Older Phoenix Toilets Lose Flush Power Over Time",
     "paragraphs": [
       "Phoenix's hard water leaves crusty calcium deposits inside the tiny rim holes beneath the toilet bowl edge and inside the main siphon jet. Over years of use, mineral scale chokes off the crisp swirling rinse that clears waste on the first flush—making older toilets feel sluggish even when the drain pipe below is clear.",
-      "Swapping an aging scaled-up toilet for a modern glazed-trapway model restores strong single-flush clearing while cutting household water use on every flush across dry Valley seasons and protecting bathroom tile from hidden sub-floor base leaks indoors."
+      "Swapping an aging scaled-up toilet for a modern glazed-trapway model restores strong single-flush clearing while cutting household water use on every flush across dry Valley seasons and protecting bathroom tile from hidden sub-floor base leaks inside your home."
     ],
     "facts": [
       {
@@ -124,10 +138,10 @@
     ]
   },
   "costFactors": {
-    "intro": "Toilet replacement pricing depends on the new model tier, flange repair needs uncovered after removal, and whether you want old-unit haul-away.",
+    "intro": "Toilet replacement cost depends on the new model tier, flange repair needs uncovered after removal, shutoff valve updates, and old-unit haul-away.",
     "factors": [
       {
-        "title": "New toilet style and features",
+        "title": "New toilet style & features",
         "text": "Standard two-piece high-efficiency models cost less than skirted one-piece or integrated bidet toilets."
       },
       {
@@ -135,8 +149,12 @@
         "text": "Broken cast-iron or recessed plastic flanges found under the old bowl require repair hardware before setting."
       },
       {
-        "title": "Shutoff valve and supply line swap",
+        "title": "Shutoff valve & supply line swap",
         "text": "Replacing a seized multi-turn wall stop with a quarter-turn ball valve adds minor hardware scope."
+      },
+      {
+        "title": "Fixture supplied vs. plumber-provided",
+        "text": "Installing a homeowner-purchased toilet differs from having the plumber supply, deliver, and install a new unit."
       },
       {
         "title": "Multiple toilets in one visit",
@@ -150,16 +168,24 @@
       "a": "Replace a toilet immediately if there is any crack in the porcelain tank or bowl. Replacement also makes more sense than another rebuild when an older toilet clogs frequently from mineral-clogged rim jets or wastes excess water on every flush."
     },
     {
-      "q": "Do you haul away the old toilet when replacing it?",
-      "a": "Yes. Draining, removing, and hauling away your old porcelain toilet is part of our clean replacement service so you do not have to wrestle a heavy, awkward fixture into a vehicle or figure out municipal bulk-trash rules on your own."
+      "q": "Do plumbers haul away the old toilet when replacing it?",
+      "a": "Yes. Draining, removing, and hauling away your old porcelain toilet is part of standard replacement service so you do not have to lift a heavy, awkward fixture into a vehicle or figure out municipal bulk-trash disposal rules on your own."
+    },
+    {
+      "q": "How do I measure a toilet for replacement?",
+      "a": "Measure from the finished drywall behind the tank—not the baseboard—straight out to the center of the floor bolts holding the bowl. Most Phoenix bathrooms have a 12-inch rough-in, though some older baths measure 10 inches. Also check door swing clearance for elongated bowls."
     },
     {
       "q": "Can I upgrade from a round toilet to an elongated comfort-height model?",
-      "a": "In most Phoenix bathrooms yes. An elongated bowl adds roughly two inches to the front projection, so we simply confirm your bathroom door swings past cleanly and that knee space in front of a vanity or shower stays comfortable overall."
+      "a": "In most Phoenix bathrooms, yes. An elongated bowl adds roughly two inches to the front projection, so your plumber confirms the bathroom door swings past cleanly and that knee clearance in front of a vanity or shower remains comfortable for daily use."
     },
     {
-      "q": "What if the floor flange is broken when you pull the old toilet?",
-      "a": "That is very common in older Phoenix homes. Once the old bowl is lifted, we can install a stainless-steel flange repair ring, anchor it solidly into the concrete slab or subfloor, and set the new toilet on a level, watertight seal."
+      "q": "What if the floor flange is broken when the plumber pulls the old toilet?",
+      "a": "That is very common in older Phoenix homes. Once the old bowl is lifted, an independent licensed plumber can install a stainless-steel flange repair ring, anchor it solidly into the concrete slab or subfloor, and set the new toilet on a watertight seal."
+    },
+    {
+      "q": "What affects toilet replacement cost in Phoenix?",
+      "a": "Total cost depends on whether you supply the new toilet or have the plumber bring one, whether it is a standard two-piece or heavy skirted model, whether the closet flange or wall shutoff valve needs replacement, and old-unit haul-away. Your plumber explains the scope first."
     },
     {
       "q": "How do new high-efficiency toilets flush well using less water?",
@@ -167,7 +193,7 @@
     },
     {
       "q": "Does replacing an existing toilet require a permit in Phoenix?",
-      "a": "Rules differ by city and by the work being done. According to the City of Phoenix residential permits page, replacing existing plumbing fixtures in the same spot is treated differently from moving drains or adding new fixtures; your plumber will confirm what applies."
+      "a": "Rules differ by city and by the scope of work. According to the City of Phoenix residential permits page, replacing existing plumbing fixtures in the same spot is treated differently from moving drains or adding new fixtures; your plumber will confirm what applies."
     }
   ],
   "related": {
@@ -176,8 +202,14 @@
       "toilet-repair",
       "toilet-installation",
       "faucet-repair",
-      "drain-cleaning"
+      "drain-cleaning",
+      "water-softener-installation",
+      "pipe-repair"
     ],
+    "guides": [
+      "why-does-my-toilet-keep-running"
+    ],
+    "costGuide": "toilet-installation-cost",
     "inBodyLinks": [
       {
         "sentence": "Just need a fill valve, flapper, or wax ring fix? See",
@@ -185,9 +217,19 @@
         "slug": "toilet-repair"
       },
       {
-        "sentence": "Installing a brand-new fixture in a remodel? Check",
+        "sentence": "Installing a brand-new fixture in a bathroom remodel? Check",
         "anchorText": "Toilet Installation in Phoenix, AZ",
         "slug": "toilet-installation"
+      },
+      {
+        "sentence": "Repeated clogs from deeper in your bathroom branch line? See",
+        "anchorText": "Drain Cleaning in Phoenix, AZ",
+        "slug": "drain-cleaning"
+      },
+      {
+        "sentence": "Protect new fill valves and rim jets from calcium scale with",
+        "anchorText": "Water Softener Installation in Phoenix",
+        "slug": "water-softener-installation"
       }
     ]
   },

@@ -8,16 +8,23 @@
   "seo": {
     "primaryKeyword": "plumber peoria az",
     "secondaryKeywords": [
-      "peoria az plumber",
+      "plumber peoria",
+      "water softener repair peoria",
+      "water heater repair peoria az",
+      "drain cleaning peoria",
+      "sewer line repair peoria az",
+      "toilet repair peoria az",
+      "water heater replacement peoria",
+      "water softener installation peoria az",
       "emergency plumber peoria az",
       "licensed plumber peoria"
     ],
-    "title": "Plumber Peoria AZ | Licensed Valley Plumbing | Call Now",
-    "metaDescription": "Need a licensed plumber in Peoria, AZ? Reliable water heater repair, drain cleaning, and emergency leak repairs in Vistancia & Old Town. Call today.",
+    "title": "Plumber Peoria AZ | Multi-Service Plumbing & Repairs",
+    "metaDescription": "Need a licensed plumber in Peoria, AZ? Connect for water softener repair, water heater repair, drain cleaning, sewer line repair, and toilet repair.",
     "h1": "Plumber in Peoria, AZ"
   },
   "intro": {
-    "answerFirst": "When you need a licensed plumber in Peoria, AZ, rapid professional assistance prevents small leaks from turning into severe structural damage. Phoenix Valley Plumber provides comprehensive residential plumbing services for Northwest Valley homeowners facing water heater calcification, main sewer line stoppages, and desert soil pipe shifts. Serving Peoria and nearby Valley communities."
+    "answerFirst": "When you need a licensed plumber in Peoria, AZ, prompt service prevents small leaks from turning into major structural damage. Phoenix Valley Plumber connects Northwest Valley homeowners with participating licensed plumbers for water softener repair and installation, water heater repair, drain cleaning, sewer line repair, toilet repair, and slab leak fixes from Old Town Peoria to Vistancia."
   },
   "coverage": {
     "zips": [
@@ -96,36 +103,40 @@
   },
   "localServices": [
     {
-      "serviceSlug": "emergency-plumber",
-      "cityAngle": "Northwest Valley homes frequently experience unexpected main line shut-off failures and sudden ceiling leaks during overnight pressure spikes. When clean water threatens flooring in Vistancia or Westbrook Village, our technicians isolate the breach and secure your plumbing system."
+      "serviceSlug": "water-softener-repair-service",
+      "cityAngle": "Hard surface and well water across Peoria wears down softener control valves, injectors, and resin beds. Participating plumbers handle water softener repair in Peoria, AZ for leaking bypasses and units stuck in regeneration."
     },
     {
       "serviceSlug": "water-heater-repair",
-      "cityAngle": "Water heaters in Peoria accumulate heavy calcium carbonate sediment across lower burner elements, causing rumbling sounds and diminished hot water recovery. We flush calcified tanks, test temperature-pressure relief valves, and restore heating efficiency."
-    },
-    {
-      "serviceSlug": "tankless-water-heater-installation",
-      "cityAngle": "Upgrading to continuous tankless hot water in North Peoria requires calibrated gas lines and integrated isolation valves for descaling flushes. We configure high-efficiency systems optimized for Sonoran Desert seasonal inlet temperatures."
+      "cityAngle": "Water heaters in Peoria accumulate calcium carbonate sediment across lower burner elements, causing rumbling sounds and slow recovery. Plumbers flush calcified tanks, test relief valves, and restore heating."
     },
     {
       "serviceSlug": "drain-cleaning",
-      "cityAngle": "Mature trees in older Peoria subdivisions send invasive feeder roots directly into clay and cast-iron sewer junctions. We run heavy-duty mechanical augers and hydro-jetting equipment to shear tree roots and clear grease-choked kitchen laterals."
-    },
-    {
-      "serviceSlug": "slab-leak-repair",
-      "cityAngle": "Expansive clay soils across Peoria shift under extreme heat cycles, abrading pressurized copper water lines buried underneath concrete foundations. We deploy acoustic detection equipment to locate under-slab leaks precisely and perform non-invasive reroutes."
-    },
-    {
-      "serviceSlug": "water-softener-installation",
-      "cityAngle": "Tap water across Peoria utility zones carries dissolved mineral rock that coats shower doors and degrades faucet cartridges. We install metered ion-exchange softeners configured to your specific municipal zone to eliminate mineral scaling."
+      "cityAngle": "Mature trees in older Peoria subdivisions send feeder roots into clay and cast-iron sewer junctions. Participating plumbers provide drain cleaning in Peoria using motorized augers and hydro jetting."
     },
     {
       "serviceSlug": "sewer-line-repair",
-      "cityAngle": "Shifting ground and deteriorating pipe joints along older Peoria properties can cause recurring sewage backups into bathtubs and floor drains. We perform fiber optic video camera diagnostics and execute seamless trenchless epoxy relining."
+      "cityAngle": "Shifting ground and deteriorating pipe joints along older Peoria properties can cause recurring backups. Technicians perform camera diagnostics and sewer line repair in Peoria, AZ via trenchless relining or excavation."
+    },
+    {
+      "serviceSlug": "toilet-repair",
+      "cityAngle": "Hard-water scale wears out fill valves and flappers while tile remodels can leave closet flanges low. Participating plumbers provide toilet repair in Peoria, AZ from tank rebuilds to wax-ring resets."
+    },
+    {
+      "serviceSlug": "emergency-plumber",
+      "cityAngle": "Northwest Valley homes can experience main shut-off failures and sudden ceiling leaks during pressure spikes. Participating emergency plumbers isolate the breach and secure your plumbing system."
+    },
+    {
+      "serviceSlug": "water-softener-installation",
+      "cityAngle": "Tap water across Peoria utility zones carries dissolved minerals that coat shower doors and degrade cartridges. Plumbers install metered ion-exchange softeners configured to your municipal water zone."
+    },
+    {
+      "serviceSlug": "slab-leak-repair",
+      "cityAngle": "Expansive clay soils across Peoria shift and abrade pressurized copper lines beneath concrete foundations. Technicians deploy acoustic detection to locate under-slab leaks and perform clean overhead PEX reroutes."
     },
     {
       "serviceSlug": "repiping",
-      "cityAngle": "When 1980s homes in Westbrook Village experience repetitive pinhole leaks in corroded copper or deteriorating polybutylene pipes, whole-home repiping with commercial-grade PEX provides consistent water pressure and permanent leak protection."
+      "cityAngle": "When 1980s homes in Westbrook Village experience repetitive pinhole leaks in corroded copper or polybutylene pipes, whole-home PEX repiping restores steady water pressure."
     }
   ],
   "permits": {
@@ -156,28 +167,28 @@
   },
   "faqs": [
     {
-      "q": "Do you provide plumbing services in Vistancia and North Peoria?",
-      "a": "Yes, our technicians service all Peoria residential areas, from southern communities near Old Town along Grand Avenue up to northern master developments including Vistancia, Trilogy, and Sonoran Mountain Ranch along the Lake Pleasant Parkway."
+      "q": "Which Peoria neighborhoods and plumbing services are covered?",
+      "a": "Participating licensed plumbers serve Old Town Peoria, Fletcher Heights, Westbrook Village, Terramar, Vistancia, Trilogy, and Sonoran Mountain Ranch for water softener repair and installation, water heater repair, drain cleaning, sewer line repair, toilet repair, and slab leak fixes."
     },
     {
       "q": "How does tap water mineral content affect Peoria water heaters?",
-      "a": "Municipal tap water in Peoria contains substantial dissolved minerals, as detailed in our water hardness summary above. Without regular tank flushes, calcium precipitates along heating elements, leading to noisy boiling sounds and premature tank ruptures."
+      "a": "Municipal tap water in Peoria contains dissolved minerals as detailed in the water hardness summary above. Without regular tank flushes, calcium precipitates along heating elements, leading to boiling noises and premature tank wear."
     },
     {
       "q": "What plumbing complications are common in Westbrook Village homes?",
-      "a": "Many homes constructed during the 1980s suburban expansion feature aging copper pipes susceptible to pinhole corrosion and early polybutylene lines with fragile fittings. Upgrading these vulnerable lines to modern PEX prevents unexpected catastrophic indoor water damage."
+      "a": "Many homes constructed during the 1980s suburban expansion feature aging copper pipes susceptible to pinhole corrosion and early polybutylene lines with fragile fittings. Upgrading vulnerable lines to modern PEX-A helps prevent sudden indoor water damage."
     },
     {
       "q": "Do I need a city permit for plumbing replacements in Peoria?",
-      "a": "Rules differ by city and by the specific work being performed. Major gas line installations, whole-home repipes, and structural alterations typically require municipal building permits from Peoria Development and Engineering. Your technician will advise you during the initial inspection."
+      "a": "Rules differ by city and by the work being performed. Major gas line installations, whole-home repipes, and structural alterations typically involve building permits from Peoria Development and Engineering. Your participating plumber will advise you during the initial inspection."
     },
     {
       "q": "What steps should I take if I detect a gas leak in Peoria?",
       "a": "If you smell a sulfurous rotten-egg odor, evacuate all residents and pets outside immediately without touching electrical switches or using indoor phones. Once safely outdoors, call 911 or contact Southwest Gas on their emergency leak line at 1-877-860-6020."
     },
     {
-      "q": "How can I schedule a plumbing repair with a technician in Peoria?",
-      "a": "Call our main phone line directly to speak with our dispatch staff. We will evaluate your plumbing situation, provide honest guidance, and schedule an experienced technician according to our Northwest Valley dispatch routes."
+      "q": "How do I schedule a plumbing repair in Peoria?",
+      "a": "Call directly during posted dispatch hours to speak with our team, share your plumbing issue, and connect with a participating licensed Northwest Valley plumber."
     }
   ],
   "nearby": [

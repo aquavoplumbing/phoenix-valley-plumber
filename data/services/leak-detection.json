@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "medium",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "leak detection phoenix",
     "secondaryKeywords": [
-      "water leak detection phoenix",
-      "leak detection services",
       "phoenix leak detection",
-      "hidden water leak phoenix",
-      "acoustic leak detection phoenix",
-      "underground water leak detection"
+      "phoenix az leak detection",
+      "water leak detection phoenix",
+      "water leak detection",
+      "leak detection services",
+      "plumbing leak detection",
+      "underground leak detection",
+      "leak detection and repair"
     ],
-    "title": "Leak Detection Phoenix, AZ | Find Hidden Leaks",
-    "metaDescription": "High water bill or mystery wet spot? Call for non-invasive leak detection Phoenix homeowners rely on to pinpoint hidden wall, yard, and slab leaks.",
+    "title": "Leak Detection Phoenix, AZ | Water & Slab Leak Locating",
+    "metaDescription": "High water bill or mystery wet spot? Call for non-invasive leak detection Phoenix homeowners trust—acoustic, thermal, and underground water leak locating.",
     "h1": "Leak Detection in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "When your water bill jumps unexpectedly or you hear water running behind a wall with every tap closed, accurate leak detection Phoenix homeowners trust finds the exact source without tearing out drywall or tile blindly. Using acoustic listening gear, pressure testing, and thermal imaging, we isolate leaks under slabs, inside walls, and along main yard lines. Call us to discuss what you are noticing.",
-    "support": "You can also do a quick two-minute water meter check right now to confirm whether water is escaping on your property. Our non-invasive leak detection services pinpoint hidden plumbing and underground water leaks before drywall or slab damage spreads."
+    "answerFirst": "When your water bill jumps unexpectedly or you hear water running behind a wall with every tap closed, accurate leak detection Phoenix homeowners trust finds the exact source without tearing out drywall or tile blindly. Call our dispatch line to connect with an independent licensed plumber using acoustic listening gear, pressure testing, and thermal imaging to locate slab, wall, and yard leaks.",
+    "support": "You can also do a quick two-minute water meter check right now to confirm whether water is escaping on your property. Our leak detection services cover plumbing leak detection and underground water leaks."
   },
   "emergency": {
     "heading": "Suspect an active hidden leak? Check these first.",
@@ -40,7 +42,7 @@
       },
       {
         "title": "Call with your meter test result",
-        "text": "Let us know what you observed so we can bring the right acoustic and pressure-testing tools."
+        "text": "Share what you observed so we can match you with an independent plumber equipped with acoustic and pressure tools."
       }
     ]
   },
@@ -74,50 +76,65 @@
       "title": "Wet patches in desert landscaping",
       "text": "Muddy soil or greener weeds between the street meter and the house foundation often trace back to a main supply leak.",
       "icon": "pipe"
+    },
+    {
+      "title": "Musty odors or mold inside cabinets",
+      "text": "Persistent dampness under kitchen or vanity sinks often comes from slow pinhole drips at angle stops or supply lines.",
+      "icon": "filter"
+    },
+    {
+      "title": "Flooring buckling or foundation cracks",
+      "text": "Long-term sub-slab moisture can swell wood planks, loosen tile grout, or shift soil beneath interior slabs.",
+      "icon": "house"
     }
   ],
   "methods": [
     {
       "title": "Acoustic & Ultrasonic Listening",
       "whenItFits": "Pinpointing pressurized leaks beneath concrete slabs, driveways, and behind drywall",
-      "text": "Pressurized water escaping a pinhole creates distinct sound frequencies. Sensitive ground microphones and wall sensors help us narrow the leak location to a tight target area before any opening is made."
+      "text": "Pressurized water escaping a pinhole creates distinct sound frequencies. Sensitive ground microphones and wall sensors help your plumber narrow the leak location to a tight target area before any opening is made."
     },
     {
       "title": "Line Isolation & Pressure Testing",
       "whenItFits": "Separating hot vs. cold lines, irrigation, pool fill lines, and yard supply mains",
-      "text": "By isolating valves and monitoring pressure gauges, we confirm which specific branch or zone is losing pressure so you do not pay to chase the wrong pipe."
+      "text": "By isolating valves and monitoring pressure gauges, your plumber confirms which specific branch or zone is losing pressure so you do not pay to chase the wrong pipe."
     },
     {
       "title": "Thermal Imaging & Moisture Mapping",
       "whenItFits": "Hot-water slab leaks and hidden moisture inside walls or ceilings",
       "text": "Infrared cameras detect subtle temperature differences beneath flooring and behind finishes without cutting exploratory holes across multiple rooms."
+    },
+    {
+      "title": "Inert Tracer-Gas Underground Locating",
+      "whenItFits": "Quiet leaks beneath thick concrete slabs, pavers, or deep yard mains",
+      "text": "When water noise is too faint for acoustics alone, plumbers introduce a safe, non-toxic tracer gas into the isolated line and sweep the surface with a calibrated sensor to mark the exact escape point."
     }
   ],
   "diy": {
     "canTry": [
-      "Run the two-minute water meter check with all indoor taps, ice makers, and yard irrigation turned off.",
-      "Drop food coloring into toilet tanks to see if color leaks into the bowl from a worn flapper.",
-      "Check under kitchen and bathroom sinks, around the water heater pan, and at outdoor hose bibs."
+      "Run the two-minute water meter check with indoor taps and irrigation off.",
+      "Drop food coloring into toilet tanks to check for silent flapper leaks.",
+      "Inspect under sinks, around the water heater pan, and at hose bibs."
     ],
     "callWhen": [
-      "Your water meter keeps moving with all household fixtures and irrigation shut off.",
+      "Your water meter keeps moving with all fixtures and irrigation shut off.",
       "You feel warm spots on tile or hear water running beneath your slab.",
       "Drywall is bubbling, sagging, or smelling musty near plumbing walls.",
-      "You cannot tell whether the leak is in the yard main or inside the house."
+      "You cannot tell whether the leak is in the yard main or indoors."
     ]
   },
   "process": [
     {
       "title": "Call with your symptoms",
-      "text": "Tell us about your water bill, meter movement, or where you notice dampness or warmth."
+      "text": "Tell our dispatch team about your water bill, meter movement, or where you notice dampness or warmth."
     },
     {
       "title": "Isolate and pinpoint",
-      "text": "A licensed plumber isolates zones and uses acoustic, thermal, and pressure gear to locate the leak."
+      "text": "An independent licensed plumber isolates zones and uses acoustic, thermal, and pressure gear to locate the leak."
     },
     {
       "title": "Review repair choices",
-      "text": "Once located, we explain the exact spot and discuss direct repair, rerouting, or repiping options."
+      "text": "Once located, your plumber explains the exact spot and reviews direct repair, rerouting, or repiping options."
     }
   ],
   "phoenixAngle": {
@@ -134,11 +151,11 @@
     ]
   },
   "costFactors": {
-    "intro": "Leak detection pricing depends on whether the leak is in an accessible wall, a long yard main, or beneath a concrete slab, plus whether repair is performed at the same visit.",
+    "intro": "Plumber leak detection cost depends on leak location, zone complexity, and whether repair happens in the same visit.",
     "factors": [
       {
         "title": "Slab vs. yard vs. wall location",
-        "text": "Locating a leak under a concrete foundation or deep yard main requires different acoustic and tracing steps than an exposed supply line."
+        "text": "Locating a leak under a concrete foundation or deep yard main requires different tracing steps than an exposed supply line."
       },
       {
         "title": "Number of zones to isolate",
@@ -146,11 +163,15 @@
       },
       {
         "title": "Tracer gas or specialized equipment",
-        "text": "Very small or quiet leaks under thick concrete may require inert tracer-gas testing beyond standard acoustic listening."
+        "text": "Quiet leaks under thick concrete may require inert tracer-gas testing beyond standard acoustic listening."
       },
       {
         "title": "Repair scope after locating",
         "text": "Locating the leak is separate from opening the surface, repairing or rerouting the pipe, and restoring pressure."
+      },
+      {
+        "title": "Diagnostic-only vs. combined service",
+        "text": "Completing leak detection and repair during one dispatch differs in scope from a standalone locating report."
       }
     ]
   },
@@ -161,7 +182,7 @@
     },
     {
       "q": "Can you find a leak without breaking open my walls or floors?",
-      "a": "Yes. Non-invasive leak detection uses acoustic microphones, pressure gauges, and thermal cameras to pinpoint the leak's exact location before any drywall or concrete is opened, keeping repair access as small, clean, and targeted as possible for your home's interior finishes."
+      "a": "Yes. Non-invasive water leak detection uses acoustic microphones, pressure gauges, and thermal cameras to pinpoint the leak's exact location before any drywall or concrete is opened, keeping repair access as small, clean, and targeted as possible for your home's interior finishes."
     },
     {
       "q": "How do I tell if a leak is in my yard line or under my house?",
@@ -172,22 +193,33 @@
       "a": "Yes, a silently leaking toilet flapper or fill valve can waste hundreds of gallons a day. Before scheduling acoustic leak detection, test your toilets or turn off their wall angle stops briefly to see if the street meter stops spinning."
     },
     {
-      "q": "What happens once you locate a leak under my concrete slab?",
-      "a": "After pinpointing the leak and confirming whether it is on a hot or cold line, we walk you through your repair options—typically a targeted spot repair, an overhead pipe reroute through the attic/walls, or whole-home repiping if pipes are aging."
+      "q": "What happens once a plumber locates a leak under my concrete slab?",
+      "a": "After pinpointing the leak and confirming whether it is on a hot or cold line, your plumber walks you through repair options—typically a targeted spot repair, an overhead pipe reroute through the attic or walls, or whole-home repiping if pipes are aging."
     },
     {
-      "q": "Do you check pool lines or only household plumbing?",
-      "a": "We locate leaks on domestic household water supply lines, main yard lines from the meter to the home, and sub-slab plumbing. If isolating the house and pool auto-fill points to a pool-shell or dedicated pool-equipment leak, we will let you know clearly."
+      "q": "What affects underground water leak detection cost in Phoenix?",
+      "a": "Underground water leak detection cost depends on line length from the meter to the home, desert landscaping or concrete hardscaping, whether tracer gas is needed, and whether you pair locating with the pipe repair. Your plumber explains the diagnostic scope before starting."
+    },
+    {
+      "q": "Do your connected plumbers handle gas line leak detection too?",
+      "a": "Yes, independent licensed plumbers can perform pressure testing and leak locating on residential natural gas or propane piping. However, if you smell gas or hear hissing, evacuate everyone immediately and call your gas utility from outside before scheduling plumbing repairs."
+    },
+    {
+      "q": "Do plumbers check pool lines or only household plumbing?",
+      "a": "Independent plumbers locate leaks on domestic household water supply lines, main yard lines from the meter to the home, and sub-slab plumbing. If isolating the house and pool auto-fill points to a pool-shell leak, they will let you know clearly."
     }
   ],
   "related": {
     "hub": "leak-detection-repair",
     "siblings": [
       "slab-leak-repair",
-      "repiping",
       "water-line-repair",
-      "burst-pipe-repair"
+      "repiping",
+      "burst-pipe-repair",
+      "gas-line-repair",
+      "emergency-plumber"
     ],
+    "costGuide": "slab-leak-repair-cost",
     "inBodyLinks": [
       {
         "sentence": "If the leak is confirmed beneath your concrete foundation, see",
@@ -195,9 +227,19 @@
         "slug": "slab-leak-repair"
       },
       {
+        "sentence": "If the meter keeps spinning with your house valve shut, view",
+        "anchorText": "Water Line Repair in Phoenix",
+        "slug": "water-line-repair"
+      },
+      {
         "sentence": "Dealing with repeated pinhole leaks across older copper pipes? Explore",
         "anchorText": "Repiping in Phoenix, AZ",
         "slug": "repiping"
+      },
+      {
+        "sentence": "Suspect a natural gas odor or appliance pressure drop? Check",
+        "anchorText": "Gas Line Repair in Phoenix",
+        "slug": "gas-line-repair"
       }
     ]
   },
@@ -205,7 +247,7 @@
   "images": {
     "hero": {
       "src": "/img/services/leak-detection-service.jpg",
-      "alt": "Plumber using an acoustic ground microphone and thermal camera to locate a hidden leak in a Phoenix home",
+      "alt": "Plumbing specialist using a thermal imaging camera to locate a hidden water leak",
       "width": 1376,
       "height": 768
     }

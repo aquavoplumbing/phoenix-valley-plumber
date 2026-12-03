@@ -1,10 +1,9 @@
 .hero {
   position: relative;
   overflow: hidden;
-  min-height: min(88vh, 780px);
   display: flex;
   align-items: center;
-  padding-block: 40px 80px;
+  padding-block: 24px 32px;
   background: radial-gradient(circle at 75% 24%, rgba(30, 155, 215, 0.24) 0%, transparent 45%),
     radial-gradient(circle at 20% 80%, rgba(255, 122, 26, 0.14) 0%, transparent 42%),
     linear-gradient(145deg, #061b31 0%, var(--navy-900) 48%, var(--navy-700) 100%);
@@ -13,7 +12,7 @@
 
 @media (min-width: 900px) {
   .hero {
-    padding-block: 60px 96px;
+    padding-block: 16px 52px;
   }
 }
 
@@ -132,7 +131,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 18px;
+  gap: 8px;
 }
 
 .eyebrow {
@@ -159,22 +158,24 @@
 
 .title {
   color: var(--white);
-  max-width: 17ch;
+  font-size: clamp(1.8rem, 2.8vw, 2.5rem);
+  line-height: 1.08;
+  max-width: 24ch;
   text-shadow: 0 6px 28px rgba(0, 0, 0, 0.35);
 }
 
 .subhead {
-  font-size: 1.0625rem;
-  line-height: 1.65;
+  font-size: 0.95rem;
+  line-height: 1.42;
   color: rgba(255, 255, 255, 0.9);
-  max-width: 56ch;
+  max-width: 64ch;
 }
 
 .ctaBlock {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  gap: 6px;
   width: 100%;
 }
 
@@ -251,8 +252,8 @@
 .contactLink {
   display: inline-flex;
   align-items: center;
-  min-height: 44px;
-  font-size: 0.9375rem;
+  min-height: 32px;
+  font-size: 0.9rem;
   font-weight: 500;
   color: #9EE0FF;
   text-decoration: underline;

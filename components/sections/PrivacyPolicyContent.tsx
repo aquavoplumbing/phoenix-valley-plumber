@@ -58,14 +58,14 @@ export function PrivacyPolicyContent({ site }: PrivacyPolicyContentProps) {
                 <p>
                   <strong>Referral &amp; Partner Model Disclosure:</strong> {site.brand} operates as
                   a marketing and dispatch website. When you call or submit a service request, your
-                  contact information is routed directly to our verified, licensed Arizona plumbing
-                  contractor, <strong>{site.licensee.legalName}</strong> (ROC #{site.licensee.rocNumber}),
+                  contact information is routed directly to our licensed Arizona plumbing
+                  contractor, <strong>{site.licensee.legalName}</strong>,
                   to schedule and perform the requested plumbing repairs or estimates.
                 </p>
               ) : (
                 <p>
                   <strong>Direct Contractor Operations:</strong> Plumbing services advertised on this
-                  site are operated and provided directly by <strong>{site.licensee.legalName}</strong> (ROC #{site.licensee.rocNumber}).
+                  site are operated and provided directly by <strong>{site.licensee.legalName}</strong>.
                 </p>
               )}
             </section>
@@ -136,7 +136,7 @@ export function PrivacyPolicyContent({ site }: PrivacyPolicyContentProps) {
                 <li>
                   <strong>Licensed Plumbing Contractors:</strong> Your contact inquiry (name, phone,
                   address/ZIP, and description of plumbing issue) is shared directly with{" "}
-                  <strong>{site.licensee.legalName}</strong> (ROC #{site.licensee.rocNumber}) so their
+                  <strong>{site.licensee.legalName}</strong> so their
                   dispatchers and technicians can contact you and perform the requested service.
                 </li>
                 <li>
@@ -194,7 +194,7 @@ export function PrivacyPolicyContent({ site }: PrivacyPolicyContentProps) {
                 <br />
                 Operating: {site.brand} ({site.domain})
                 <br />
-                Licensed Contractor: {site.licensee.legalName} (ROC #{site.licensee.rocNumber})
+                Licensed Contractor: {site.licensee.legalName}
                 <br />
                 Phone:{" "}
                 <a href={`tel:${site.phone.e164}`} className={styles.inlineLink}>

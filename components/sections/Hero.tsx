@@ -12,6 +12,8 @@ import styles from "./Hero.module.css";
 
 function findHeroImage(): string | null {
   const candidates = [
+    "hero-fleet-van-clean.webp",
+    "hero-fleet-van-clean.jpg",
     "hero-fleet-van.webp",
     "hero-fleet-van.jpg",
     "hero-main.avif",
@@ -39,8 +41,8 @@ export function Hero({
   const hoursSummary = formatHoursSummary(site.hours);
 
   const headline = site.claims.sameDayService
-    ? "Phoenix Plumber for Same-Day Residential Plumbing Services"
-    : "Phoenix Plumber for Residential Plumbing Services";
+    ? "Phoenix Valley Plumber for Same-Day Residential Plumbing Services"
+    : "Phoenix Valley Plumber for Residential Plumbing Services";
 
   const chips: string[] = [];
   if (site.licensee.bonded && site.licensee.insured) {
@@ -93,11 +95,8 @@ export function Hero({
           <div className={`${styles.eyebrow} ${styles.stagger1}`}>
             <ShieldIcon size={16} />
             <span>
-              Licensed Arizona Plumbing Contractor · ROC #{site.licensee.rocNumber}
+              Licensed Arizona Plumbing Contractor
             </span>
-            {isPlaceholderValue(site.licensee.rocNumber) && isDev ? (
-              <span className="todo-badge">TODO: ROC</span>
-            ) : null}
           </div>
 
           <h1 id="hero-heading" className={`${styles.title} ${styles.stagger2}`}>
@@ -179,11 +178,6 @@ export function Hero({
                     <span>Technicians available in the Valley today</span>
                   </div>
                 ) : null}
-
-                <div className={styles.rocFloatPill}>
-                  <ShieldIcon size={15} />
-                  <span>ROC #{site.licensee.rocNumber}</span>
-                </div>
               </div>
             </TiltCard>
           </div>

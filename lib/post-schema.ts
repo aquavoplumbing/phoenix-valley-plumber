@@ -58,6 +58,7 @@ export const SOURCE_TYPES = [
   "standards",
   "research",
   "trade",
+  "reference",
 ] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 

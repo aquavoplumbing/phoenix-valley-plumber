@@ -17,8 +17,8 @@
     "h1": "Residential Plumbing in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "From midnight water heater leaks and running master toilets to whole-home water filtration and chronic sewer backups, your home's plumbing system is the vital heartbeat of your daily family comfort. Professional residential plumbing Phoenix homeowners count on provides fully licensed, courteous technicians who respect your property with shoe covers and clean drop cloths. We provide honest upfront recommendations and lasting code-compliant plumbing repairs.",
-    "support": "Never trust unlicensed handymen with complex residential plumbing repairs—our ROC-licensed master plumbers ensure total safety and code compliance."
+    "answerFirst": "From water heater leaks and running master toilets to whole-home water filtration and chronic sewer backups, your home's plumbing system is essential to daily comfort. Professional residential plumbing Phoenix homeowners count on connects you with participating licensed plumbers who respect your property with shoe covers and clean drop cloths, providing clear recommendations and code-compliant repairs.",
+    "support": "Avoid trusting unlicensed handymen with complex home plumbing—participating ROC-licensed plumbers ensure safety and code compliance."
   },
   "emergency": {
     "heading": "Active plumbing leak or sudden household loss of water? Call today.",
@@ -37,8 +37,8 @@
         "text": "Drain residual pressurized water out of interior plumbing lines by opening lowest outdoor garden spigots."
       },
       {
-        "title": "Call our friendly residential plumbing dispatch",
-        "text": "Tell us your home's symptoms and location so we dispatch a fully equipped service van directly to your door."
+        "title": "Call to connect with a residential plumber",
+        "text": "Share your home's symptoms and location so a participating plumber can respond with a stocked service van."
       }
     ]
   },
@@ -78,17 +78,17 @@
     {
       "title": "Comprehensive Diagnostic Troubleshooting",
       "whenItFits": "The essential first step for any residential plumbing call, evaluating water pressure, fixture integrity, and pipe conditions.",
-      "text": "We test household water pressure, inspect supply risers, inspect water heaters, and provide transparent upfront repair options."
+      "text": "Your plumber tests household water pressure, inspects supply risers, checks water heaters, and explains clear repair options."
     },
     {
       "title": "Clean, Surgical Repair & Replacement",
       "whenItFits": "For fixing dripping faucets, replacing broken toilets, rebuilding garbage disposals, or installing new water softeners.",
-      "text": "Our licensed technicians arrive with fully stocked trucks, use protective drop cloths, and install professional-grade brass fittings and fixtures."
+      "text": "Participating licensed plumbers arrive with stocked trucks, use protective drop cloths, and install durable brass fittings and fixtures."
     },
     {
       "title": "Whole-Home Modernization & Repiping",
       "whenItFits": "Recommended when homes suffer from recurring pinhole leaks, failing polybutylene, or galvanized pipe low pressure.",
-      "text": "We replace failing plumbing with flexible, scale-resistant PEX-A or Type-L copper, installing modern quarter-turn shutoff valves throughout."
+      "text": "Technicians replace failing plumbing with flexible, scale-resistant PEX-A or Type-L copper, installing modern quarter-turn shutoff valves throughout."
     }
   ],
   "diy": {
@@ -115,14 +115,14 @@
     },
     {
       "title": "Clean repair & complete testing",
-      "text": "We complete the work cleanly, test all fixtures under full pressure, and leave your home spotless."
+      "text": "Your plumber completes the work cleanly, tests all fixtures under full pressure, and leaves your home spotless."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Desert Water Chemistry & Summer Heat Define Phoenix Home Plumbing",
     "paragraphs": [
       "Owning a home in the Phoenix Valley comes with unique plumbing maintenance realities. Phoenix municipal tap water is among the hardest in the nation, carrying high concentrations of calcium carbonate and dissolved magnesium. This intense mineral content bakes onto water heater elements, clogs faucet aerator screens, and seizes toilet fill valves years sooner than in soft-water regions.",
-      "Additionally, blistering summer temperatures regularly push attic and garage temperatures above 130 degrees Fahrenheit, subjecting water heater safety controls and plastic plumbing fittings to severe thermal stress. Our licensed residential plumbers live and work in the Valley; we design, repair, and install plumbing systems specifically tailored to withstand extreme Arizona desert conditions."
+      "Additionally, blistering summer temperatures regularly push attic and garage temperatures above 130 degrees Fahrenheit, subjecting water heater safety controls and plastic plumbing fittings to severe thermal stress. Participating licensed residential plumbers live and work in the Valley, repairing and installing plumbing systems built to withstand extreme Arizona desert conditions."
     ],
     "facts": [
       {
@@ -149,13 +149,21 @@
       {
         "title": "Premium materials and water softening",
         "text": "Installing scale-resistant PEX-A and whole-home water softeners protects your plumbing investment from harsh desert minerals."
+      },
+      {
+        "title": "Whole-home repipe vs. fixture repair",
+        "text": "Replacing corroded polybutylene or galvanized supply lines across an entire home differs in scope from single-fixture repairs."
       }
     ]
   },
   "faqs": [
     {
-      "q": "What residential plumbing services do you handle in Phoenix?",
-      "a": "We handle all essential residential plumbing needs across the Valley, including water heater repair and replacement, drain cleaning and hydro jetting, leak detection and slab leak repairs, toilet repair and installation, faucet and garbage disposal service, whole-home repiping, and water softener installations."
+      "q": "What residential plumbing services are available in Phoenix?",
+      "a": "Phoenix Valley Plumber connects homeowners with participating licensed plumbers for water heater repair and replacement, drain cleaning and hydro jetting, leak detection and slab leak repairs, toilet repair and installation, faucet and garbage disposal service, whole-home repiping, and water softener installations."
+    },
+    {
+      "q": "What affects residential plumbing repair cost in Phoenix?",
+      "a": "Residential plumbing cost depends on whether a fixture can be repaired or needs full replacement, pipe accessibility behind drywall or concrete slabs, material choices like PEX-A versus Type-L copper, and diagnostic camera or leak-detection scope. Your plumber explains the scope beforehand."
     },
     {
       "q": "How can I tell if my Phoenix home has a hidden plumbing leak?",
@@ -170,12 +178,12 @@
       "a": "While not legally mandatory, a water softener is highly recommended in Phoenix due to intense tap water hardness. Soft water prevents rock-hard calcium scale from coating water heater tanks, protects expensive bathroom fixture finishes, and extends the lifespan of dishwashers and washing machines."
     },
     {
-      "q": "Are your residential plumbing technicians ROC licensed in Arizona?",
-      "a": "Yes, absolutely. All residential plumbing work is performed by qualified technicians operating under Arizona Registrar of Contractors license ROC #348219. Our technicians carry bond coverage, undergo strict background verification, and receive ongoing code-compliance training across all fixture and repiping categories."
+      "q": "Are participating residential plumbers ROC licensed in Arizona?",
+      "a": "Yes. Phoenix Valley Plumber connects homeowners with independent licensed Arizona plumbing contractors who follow state and municipal plumbing codes across fixture repairs, water heaters, drains, slab leaks, and repiping projects. Ask your dispatched contractor for their license number and written scope before work begins."
     },
     {
-      "q": "Do you provide emergency residential plumbing services on weekends?",
-      "a": "Yes. Severe plumbing emergencies—such as high-pressure burst water pipes, overflowing toilets, or ruptured garage water heaters—rarely happen during convenient weekday business hours. We maintain dedicated on-call technicians ready to respond to urgent residential plumbing emergencies across the entire Phoenix Valley."
+      "q": "What hours is residential plumbing service available?",
+      "a": "Standard dispatch hours are Mon–Fri 7:00 AM–7:00 PM · Sat 8:00 AM–5:00 PM · Sun: Emergency Calls Only. Calling during posted hours connects you directly with a participating licensed plumber for urgent leaks, clogged drains, water heater problems, or scheduled residential home repairs."
     }
   ],
   "related": {
@@ -189,7 +197,7 @@
     ],
     "inBodyLinks": [
       {
-        "sentence": "Dealing with a sudden burst pipe or urgent flooding disaster? Call our",
+        "sentence": "Dealing with a sudden burst pipe or urgent flooding issue? Connect with an",
         "anchorText": "Emergency Plumber in Phoenix, AZ",
         "slug": "emergency-plumber"
       },
@@ -197,6 +205,11 @@
         "sentence": "To stop hard-water scale buildup across your home, explore",
         "anchorText": "Water Softener Installation in Phoenix",
         "slug": "water-softener-installation"
+      },
+      {
+        "sentence": "Buying a Valley home or want a 50-point pipe and sewer check? Schedule a",
+        "anchorText": "Plumbing Inspection in Phoenix, AZ",
+        "slug": "plumbing-inspection"
       }
     ]
   },
@@ -204,7 +217,7 @@
   "images": {
     "hero": {
       "src": "/img/services/residential-plumbing.jpg",
-      "alt": "Residential whole-house plumbing installation and manifold maintenance in a Phoenix suburban home",
+      "alt": "Residential garage plumbing wall with water softener tanks, PEX supply manifold, and water heater",
       "width": 1376,
       "height": 768
     }

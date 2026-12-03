@@ -52,7 +52,11 @@ export default function HtmlSitemapPage() {
   const siteUrl = getSiteUrl(site);
   const initialStatus = computeOpenStatus(site.hours);
 
-  const publishedServices = getPublishedServices();
+  const allPublishedServices = getPublishedServices();
+  const publishedServices = allPublishedServices.filter((s) => s.type === "service");
+  const publishedHubs = allPublishedServices.filter(
+    (s) => s.type === "hub" && s.slug !== "services" && s.slug !== "cost-guides"
+  );
   const publishedCities = getPublishedCities();
   const publishedPosts = getPublishedPosts();
 
@@ -146,6 +150,26 @@ export default function HtmlSitemapPage() {
             </div>
           </section>
 
+          {/* Service Categories */}
+          <section className={styles.categoryCard} aria-labelledby="heading-categories">
+            <h2 id="heading-categories" className={styles.categoryTitle}>
+              Service Categories ({publishedHubs.length})
+            </h2>
+            <p className={styles.categoryDesc}>
+              Browse plumbing services grouped by system and repair category.
+            </p>
+            <div className={styles.linksGrid}>
+              <Link href="/services/" className={styles.sitemapLink}>
+                <strong>All Plumbing Services Directory</strong>
+              </Link>
+              {publishedHubs.map((hub) => (
+                <Link key={hub.slug} href={`/${hub.slug}/`} className={styles.sitemapLink}>
+                  {hub.seo.h1}
+                </Link>
+              ))}
+            </div>
+          </section>
+
           {/* Plumbing Services */}
           <section className={styles.categoryCard} aria-labelledby="heading-services">
             <h2 id="heading-services" className={styles.categoryTitle}>
@@ -155,9 +179,6 @@ export default function HtmlSitemapPage() {
               Residential and commercial diagnostic, repair, and replacement services across the Valley.
             </p>
             <div className={styles.linksGrid}>
-              <Link href="/services/" className={styles.sitemapLink}>
-                <strong>All Plumbing Services Directory</strong>
-              </Link>
               {publishedServices.map((service) => (
                 <Link
                   key={service.slug}
@@ -173,7 +194,7 @@ export default function HtmlSitemapPage() {
           {/* Service Areas */}
           <section className={styles.categoryCard} aria-labelledby="heading-areas">
             <h2 id="heading-areas" className={styles.categoryTitle}>
-              Valley Service Areas ({publishedCities.length})
+              Valley Service Areas ({publishedCities.length + 1})
             </h2>
             <p className={styles.categoryDesc}>
               Municipal plumbing service pages tailored to local housing eras, water hardness, and codes.
@@ -181,6 +202,9 @@ export default function HtmlSitemapPage() {
             <div className={styles.linksGrid}>
               <Link href="/locations/" className={styles.sitemapLink}>
                 <strong>All Valley Locations Directory</strong>
+              </Link>
+              <Link href="/" className={styles.sitemapLink}>
+                Phoenix, AZ Plumbing
               </Link>
               {publishedCities.map((city) => (
                 <Link

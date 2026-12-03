@@ -3,25 +3,48 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "water heater installation phoenix",
     "secondaryKeywords": [
       "water heater installation phoenix az",
-      "tankless water heater installation",
+      "phoenix water heater installation",
+      "water heater installation service",
       "gas water heater installation",
       "electric water heater installation",
       "heat pump water heater installation",
       "water heater installation cost",
       "hot water heater installation"
     ],
-    "title": "Water Heater Installation Phoenix, AZ | Call Now",
+    "title": "Water Heater Installation Phoenix, AZ | Gas & Electric",
     "metaDescription": "Need new water heater installation Phoenix builders and homeowners trust? Call for remodels, relocations, gas or electric upgrades, and code-ready hookups.",
     "h1": "Water Heater Installation in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Whether you are finishing a remodel, adding a casita, or relocating a unit out of a tight interior closet, water heater installation Phoenix homeowners schedule requires proper sizing, venting, and shutoff planning. Unlike a simple like-for-like swap, a new installation involves routing water lines, drain pans, pressure relief piping, and fuel connections cleanly. Call us to review your project layout.",
-    "support": "If you are replacing an existing failed tank in the same spot, our water heater replacement service covers like-for-like swaps. We handle gas, electric, tankless, and heat pump water heater installation with transparent water heater installation cost estimates."
+    "answerFirst": "Whether you are finishing a remodel, adding a casita, or relocating a unit out of a tight interior closet, water heater installation Phoenix homeowners schedule requires proper sizing, venting, and shutoff planning. Unlike a simple like-for-like swap, a new installation involves routing water lines, drain pans, pressure relief piping, and fuel connections cleanly. Call our dispatch line to connect with an independent licensed plumber.",
+    "support": "If you are replacing an existing failed tank in the same spot, water heater replacement covers like-for-like swaps. Connected plumbers handle gas, electric, tankless, and heat pump water heater installation."
+  },
+  "emergency": {
+    "heading": "Smell natural gas around an existing water heater? Evacuate first.",
+    "gasWarning": true,
+    "steps": [
+      {
+        "title": "Evacuate immediately",
+        "text": "If you smell natural gas near an existing gas line or water heater hookup, leave the area immediately and do not operate electrical switches, matches, or lighters."
+      },
+      {
+        "title": "Shut off gas only if safe to reach",
+        "text": "If safe without entering a gas-filled space, turn the gas isolation valve to OFF—the handle perpendicular to the pipe."
+      },
+      {
+        "title": "Call 911 and Southwest Gas from outside",
+        "text": "From a safe outdoor distance, call 911 or Southwest Gas immediately for active gas leaks."
+      },
+      {
+        "title": "Call our dispatch line once cleared",
+        "text": "After the area is safe, call us to schedule licensed gas and water heater installation."
+      }
+    ]
   },
   "symptoms": [
     {
@@ -53,18 +76,33 @@
       "title": "New commercial or utility sink setup",
       "text": "Garages, workshops, and small commercial spaces sometimes need a dedicated point-of-use or standard tank install.",
       "icon": "pipe"
+    },
+    {
+      "title": "Undersized capacity for growing family",
+      "text": "Adding bedrooms or simultaneous morning showers often justifies stepping up to a 50- or 75-gallon setup.",
+      "icon": "gauge"
+    },
+    {
+      "title": "New construction or garage conversion",
+      "text": "New residential builds and ADUs need complete hot-and-cold manifold tie-ins, relief piping, and pan drains.",
+      "icon": "shield-check"
     }
   ],
   "methods": [
     {
       "title": "New Gas & Electric Tank Installations",
       "whenItFits": "New construction, room additions, and garage relocations",
-      "text": "We run hot and cold supply lines, install full-port shutoff valves, set a drained safety pan, and connect gas or electrical feeds cleanly. Venting is routed with proper slope and clearance to exterior walls or roof jacks."
+      "text": "Your plumber runs hot and cold supply lines, installs full-port shutoff valves, sets a drained safety pan, and connects gas or electrical feeds cleanly. Venting is routed with proper slope and clearance to exterior walls or roof jacks."
     },
     {
       "title": "Hybrid Heat Pump & High-Efficiency Setups",
       "whenItFits": "Garage installations looking to lower electric water-heating demand",
-      "text": "Heat pump tanks pull warmth from surrounding garage air, which works naturally in Phoenix's warm climate. We verify airflow clearance, dedicated electrical circuits, and condensate drain routing."
+      "text": "Heat pump tanks pull warmth from surrounding garage air, which works naturally in Phoenix's warm climate. Your plumber verifies airflow clearance, dedicated electrical circuits, and condensate drain routing."
+    },
+    {
+      "title": "Point-of-Use & Casita Water Heaters",
+      "whenItFits": "Detached guest houses, patio kitchens, or remote bathroom additions",
+      "text": "Compact electric or dedicated tank units eliminate long hot-water wait times in detached Valley casitas without trenching insulated hot lines across the yard."
     },
     {
       "title": "Recirculation Loop & Expansion Protection",
@@ -103,18 +141,30 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Measure the available width, height, and door clearance in your garage or utility closet.",
+      "Confirm whether natural gas piping or a 240-volt electrical circuit sits nearby.",
+      "Note your bathroom count and peak simultaneous hot-water needs."
+    ],
+    "callWhen": [
+      "You are relocating a water heater from an interior closet to the garage.",
+      "You want to switch from electric to gas or install a hybrid heat-pump unit.",
+      "New hot-and-cold distribution piping, venting, or pan drains must be built."
+    ]
+  },
   "process": [
     {
       "title": "Call to discuss your layout",
-      "text": "Tell us where the new water heater will sit, what fuel source is available, and how many bathrooms it serves."
+      "text": "Tell our dispatch team where the new water heater will sit, what fuel source is available, and how many bathrooms it serves."
     },
     {
       "title": "Site walk & code planning",
-      "text": "A licensed plumber checks clearances, drain pan termination, venting routes, and whether permits apply."
+      "text": "An independent licensed plumber checks clearances, drain pan termination, venting routes, and whether permits apply."
     },
     {
       "title": "Install, test & walk-through",
-      "text": "We mount and connect the unit, pressure-test joints, verify safe operation, and show you the shutoffs."
+      "text": "Your plumber mounts and connects the unit, pressure-tests joints, verifies safe operation, and shows you the shutoffs."
     }
   ],
   "phoenixAngle": {
@@ -131,7 +181,7 @@
     ]
   },
   "costFactors": {
-    "intro": "New installation pricing reflects the equipment selected plus the piping, venting, and electrical or gas work required to support it.",
+    "intro": "Water heater installation cost reflects the equipment selected plus piping, venting, and fuel hookups.",
     "factors": [
       {
         "title": "Piping distance and relocation work",
@@ -143,11 +193,15 @@
       },
       {
         "title": "Equipment type and capacity",
-        "text": "Standard tanks, hybrid heat-pump units, and commercial-grade models sit at different equipment price tiers."
+        "text": "Standard 40- or 50-gallon tanks, 75-gallon units, and hybrid heat-pump models sit at different equipment tiers."
       },
       {
         "title": "Drain pan and expansion accessories",
-        "text": "Adding a dedicated drain pan line, seismic strapping if requested, or thermal expansion tank affects final scope."
+        "text": "Adding a dedicated drain pan line or thermal expansion tank affects final scope."
+      },
+      {
+        "title": "Permit & inspection coordination",
+        "text": "Rules differ by city and project scope; new relocations or fuel conversions may involve municipal inspection steps."
       }
     ]
   },
@@ -158,15 +212,23 @@
     },
     {
       "q": "Can I move my water heater from an inside closet to the garage?",
-      "a": "Yes, relocating an indoor unit to the garage is a common Phoenix upgrade. We evaluate where your main hot and cold trunk lines run, verify gas or electrical routing to the garage wall, and route a proper pan drain to the exterior."
+      "a": "Yes, relocating an indoor unit to the garage is a common Phoenix upgrade. Your plumber evaluates where your main hot and cold trunk lines run, verifies gas or electrical routing to the garage wall, and routes a proper pan drain to the exterior."
     },
     {
-      "q": "Does a new water heater installation require a permit?",
+      "q": "What affects water heater installation cost in Phoenix?",
+      "a": "Cost of water heater installation depends on tank capacity (40-, 50-, or 75-gallon), gas versus electric or heat-pump hookups, new piping distance, venting routes, and drain pan or expansion tank accessories. Your plumber reviews the exact scope before starting work."
+    },
+    {
+      "q": "What tank size should I install for a 3- or 4-bathroom Phoenix home?",
+      "a": "A 50-gallon high-recovery gas or electric tank fits most three-bathroom Phoenix homes, while four-bathroom households or homes with large soaking tubs often step up to a 75-gallon tank or a properly sized tankless system to avoid running out during peak mornings."
+    },
+    {
+      "q": "Does a new water heater installation involve a permit?",
       "a": "Rules differ by city and by the work being done. Relocating a unit, running new gas lines, or adding plumbing for a casita often involves different permit rules than a simple swap. Your plumber will tell you whether a permit applies to your project."
     },
     {
       "q": "Are heat pump water heaters a good fit for Phoenix?",
-      "a": "Heat pump water heaters work well in warm Phoenix garages because they pull ambient heat from the air to warm the tank. They do require sufficient garage air volume, a condensate drain line, and a 240-volt circuit, which we check during planning."
+      "a": "Heat pump water heaters work well in warm Phoenix garages because they pull ambient heat from the air to warm the tank. They do require sufficient garage air volume, a condensate drain line, and a 240-volt circuit, which your plumber checks during planning."
     },
     {
       "q": "Should I install a water softener loop at the same time?",
@@ -174,7 +236,7 @@
     },
     {
       "q": "How do I choose between a tank and a tankless installation?",
-      "a": "Tanks offer simpler installation and lower equipment complexity, while tankless units save floor space and provide continuous hot water. Call us to compare your household's peak hot-water flow needs against your gas or electrical capacity before deciding on a unit."
+      "a": "Tanks offer simpler installation and lower equipment complexity, while tankless units save floor space and provide continuous hot water. Call our dispatch line to compare your household's peak hot-water flow needs against your gas or electrical capacity before deciding on a unit."
     }
   ],
   "related": {
@@ -182,8 +244,10 @@
     "siblings": [
       "water-heater-replacement",
       "tankless-water-heater-installation",
+      "heat-pump-water-heater",
       "water-heater-repair",
-      "gas-line-installation"
+      "gas-line-installation",
+      "water-softener-installation"
     ],
     "costGuide": "water-heater-replacement-cost",
     "inBodyLinks": [
@@ -196,6 +260,16 @@
         "sentence": "Considering an on-demand wall unit instead? Explore",
         "anchorText": "Tankless Water Heater Installation in Phoenix",
         "slug": "tankless-water-heater-installation"
+      },
+      {
+        "sentence": "Need new fuel piping for an electric-to-gas upgrade? View",
+        "anchorText": "Gas Line Installation in Phoenix",
+        "slug": "gas-line-installation"
+      },
+      {
+        "sentence": "Protect your new heater from Valley mineral scale with",
+        "anchorText": "Water Softener Installation in Phoenix",
+        "slug": "water-softener-installation"
       }
     ],
     "guides": [
@@ -205,8 +279,8 @@
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "Licensed plumber verifying water heater piping and pan connections in an Arizona garage",
+      "src": "/img/water-heater.jpg",
+      "alt": "Installed residential water heater with copper supply lines and shutoff valve",
       "width": 1376,
       "height": 768
     }

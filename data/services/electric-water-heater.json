@@ -7,21 +7,22 @@
   "seo": {
     "primaryKeyword": "electric water heater service phoenix",
     "secondaryKeywords": [
-      "electric water heater repair phoenix az",
+      "electric water heater repair",
+      "electric water heater installation",
       "electric tankless water heater",
       "electric hot water heater",
       "40 gallon electric water heater",
       "50 gallon electric water heater",
-      "electric water heater installation phoenix",
-      "electric water heater replacement phoenix"
+      "80 gallon electric water heater",
+      "electric heat pump water heater"
     ],
     "title": "Electric Water Heater Service Phoenix, AZ | Fast Repair",
     "metaDescription": "No hot water, tripped breaker, or leaking tank? Call for electric water heater service Phoenix homeowners trust for fast heating element and tank repair.",
     "h1": "Electric Water Heater Service in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "When an electric water heater trips your home electrical panel, delivers tepid lukewarm water, or stops heating entirely, prompt diagnostic service gets your family hot water back fast. Professional electric water heater service Phoenix homeowners trust tests upper and lower heating elements, dual thermostats, high-limit reset switches, and electrical wiring connections. We repair heating assemblies or install high-efficiency new electric water heaters cleanly.",
-    "support": "Never press the high-limit reset button repeatedly if it trips frequently—this signals an overheated tank or grounded heating element. We service, repair, and install 40-gallon, 50-gallon, and electric tankless water heater systems across Phoenix."
+    "answerFirst": "When an electric water heater trips your home electrical panel, delivers tepid lukewarm water, or stops heating entirely, prompt diagnostic service gets your family hot water back. Professional electric water heater service Phoenix homeowners trust tests upper and lower heating elements, dual thermostats, high-limit reset switches, and wiring connections. Participating licensed plumbers repair heating assemblies or install high-efficiency electric water heaters cleanly.",
+    "support": "Never press the high-limit reset button repeatedly if it trips frequently—this signals an overheated tank or grounded heating element. Participating plumbers service, repair, and install 40-gallon, 50-gallon, 80-gallon, and electric tankless water heater systems across Phoenix."
   },
   "emergency": {
     "heading": "Water leaking or electrical burning odor? Shut down power safely.",
@@ -40,8 +41,8 @@
         "text": "Do not step into puddles of standing water near the electric tank until power verification confirms the circuit is dead."
       },
       {
-        "title": "Call our licensed plumbing team",
-        "text": "Tell us if your breaker tripped or if you see active water leaks so we dispatch a fully equipped service vehicle."
+        "title": "Call to connect with a licensed plumber",
+        "text": "Share whether your breaker tripped or if you see active water leaks so a participating plumber can bring the right diagnostic gear."
       }
     ]
   },
@@ -81,17 +82,17 @@
     {
       "title": "Multimeter Electrical & Element Diagnostics",
       "whenItFits": "The standard diagnostic procedure to test element ohms resistance (12-16 ohms) and 240-volt power feed across both thermostats.",
-      "text": "We test voltage at the terminal block, check continuity on upper and lower elements, and verify that thermostats cycle power sequentially."
+      "text": "Your plumber tests voltage at the terminal block, checks continuity on upper and lower elements, and verifies that thermostats cycle power sequentially."
     },
     {
       "title": "Dry-Fire Resistant Element Replacement",
       "whenItFits": "Recommended when elements show low resistance, electrical shorts, or severe calcium encrustation in Phoenix hard water.",
-      "text": "We drain the tank chamber, remove burned elements with specialized socket tools, and install high-watt-density stainless or copper elements."
+      "text": "Technicians drain the tank chamber, remove burned elements with specialized socket tools, and install high-watt-density stainless or copper elements."
     },
     {
       "title": "Complete Electric Tank Replacement",
       "whenItFits": "Required when the inner glass-lined steel tank body corrodes through, or the unit has exceeded its 10 to 12 year lifespan.",
-      "text": "We remove the old water heater, install a new energy-efficient electric tank, upgrade supply lines, and install a code-required expansion tank."
+      "text": "Participating plumbers remove the old water heater, install a new energy-efficient electric tank, upgrade supply lines, and install a code-required expansion tank."
     }
   ],
   "diy": {
@@ -118,14 +119,14 @@
     },
     {
       "title": "Replace components & test heat",
-      "text": "We install new elements and thermostats, refill the tank to prevent dry-firing, and test full hot water delivery."
+      "text": "Your plumber installs new elements and thermostats, refills the tank to prevent dry-firing, and tests full hot water delivery."
     }
   ],
   "phoenixAngle": {
     "heading": "Why Phoenix Hard Water Destroys Electric Heating Elements",
     "paragraphs": [
       "Electric water heaters in the Phoenix Valley face extreme premature wear caused by heavy tap water mineral hardness. In an electric tank, both the upper and lower elements operate submerged directly in the water. As the high-wattage metal sheath heats up, dissolved calcium and magnesium minerals bake directly onto the element surface, forming a thick, rock-hard layer of mineral crust.",
-      "This calcium buildup insulates the element from the surrounding water, trapping heat inside the element wire until it overheats, cracks, and burns out. Compounding this, Valley summer heat keeps ambient garage temperatures above 115 degrees, placing extra strain on upper and lower thermostat relay switches. Our licensed plumbers install heavy-duty, low-watt-density elements that resist hard-water mineral burnout."
+      "This calcium buildup insulates the element from the surrounding water, trapping heat inside the element wire until it overheats, cracks, and burns out. Compounding this, Valley summer heat keeps ambient garage temperatures above 115 degrees, placing extra strain on upper and lower thermostat relay switches. Participating licensed plumbers install heavy-duty, low-watt-density elements that resist hard-water mineral burnout."
     ],
     "facts": [
       {
@@ -152,10 +153,22 @@
       {
         "title": "Thermal expansion tank addition",
         "text": "Modern municipal plumbing codes require installing a calibrated thermal expansion tank on closed residential water systems."
+      },
+      {
+        "title": "Tanked vs. electric tankless conversion",
+        "text": "Switching from a standard 50-gallon tank to an electric tankless water heater often requires upgrading electrical breaker capacity."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "How do I adjust the temperature on an electric water heater?",
+      "a": "Shut off the dedicated 240-volt breaker at your electrical panel first, then remove the upper and lower side access panels and insulation. Use a flathead screwdriver to set both thermostats to 120 degrees Fahrenheit, which balances scald safety with mineral scale prevention."
+    },
+    {
+      "q": "What affects electric water heater repair or replacement cost in Phoenix?",
+      "a": "Electric water heater cost depends on whether you need a heating element and thermostat repair or a full 40-, 50-, or 80-gallon tank replacement, closet versus garage access, and code updates like a thermal expansion tank. Your plumber outlines the scope before starting."
+    },
     {
       "q": "Why is my electric water heater only producing lukewarm water?",
       "a": "Electric water heaters use two separate heating elements. When the lower heating element burns out, only the upper element functions, heating just the top third of the water tank. This results in warm or lukewarm water that runs out within a couple of minutes of starting a shower."
@@ -194,6 +207,7 @@
       "gas-water-heater",
       "heat-pump-water-heater"
     ],
+    "costGuide": "water-heater-replacement-cost",
     "inBodyLinks": [
       {
         "sentence": "If your electric water heater tank is over a decade old or leaking, see our",
@@ -204,16 +218,13 @@
         "sentence": "Looking to cut your electric utility bill significantly? Consider a high-efficiency",
         "anchorText": "Heat Pump Water Heater in Phoenix",
         "slug": "heat-pump-water-heater"
+      },
+      {
+        "sentence": "Want to flush mineral sediment off your electric heating elements annually? See",
+        "anchorText": "Water Heater Maintenance in Phoenix, AZ",
+        "slug": "water-heater-maintenance"
       }
     ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "Residential electric water heater tank installation with copper connections in a Phoenix garage",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

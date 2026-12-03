@@ -21,8 +21,8 @@
     "h1": "Phoenix Water Heater Services"
   },
   "intro": {
-    "answerFirst": "Whether you have lost hot water suddenly, noticed puddles beneath a garage tank, or want to upgrade to a higher-efficiency unit, our phoenix water heater services cover every stage of tank and tankless ownership. Use the guide below to choose the exact repair, replacement, or new installation service you need—or call us directly and talk to a licensed Arizona plumber.",
-    "support": "Rules differ by city and by the work being done. Your plumber will tell you whether a permit applies. Our technicians service gas water heater, electric water heater, tankless, and hybrid heat pump water heater systems."
+    "answerFirst": "Whether you have lost hot water suddenly, noticed puddles beneath a garage tank, or want to upgrade to a higher-efficiency unit, phoenix water heater services connect homeowners with participating licensed plumbers for every stage of tank and tankless ownership. Use the guide below to choose the exact repair, replacement, or new installation service you need—or call to speak with a participating Arizona plumber.",
+    "support": "Rules differ by city and by the work being done. Your plumber will tell you whether a permit applies. Participating plumbers service gas water heater, electric water heater, tankless, and hybrid heat pump water heater systems."
   },
   "howToChoose": [
     {
@@ -54,7 +54,7 @@
     "heading": "How Valley Hard Water Shapes Water Heater Choices",
     "paragraphs": [
       "Phoenix's mineral-rich water deposits scale inside storage tanks and tankless heat exchangers faster than in soft-water cities. Selecting the right equipment—and keeping up with periodic flushing or water softening—helps protect heating efficiency and avoid surprise garage leaks.",
-      "Our licensed plumbers service gas, electric, tankless, and hybrid heat-pump models across the Valley, helping you compare repair versus replacement honestly without sales pressure."
+      "Participating licensed plumbers service gas, electric, tankless, and hybrid heat-pump models across the Valley, helping you compare repair versus replacement clearly without sales pressure."
     ],
     "facts": [
       {
@@ -69,8 +69,8 @@
       "a": "If the steel tank shell itself is leaking water, replacement is required because internal corrosion cannot be patched. If the tank is dry and you have no hot water, a pilot issue, or a weeping valve, repair is often practical."
     },
     {
-      "q": "Do you service both gas and electric water heaters?",
-      "a": "Yes. Our licensed plumbers repair, replace, and install natural gas, propane, standard electric, tankless, and hybrid heat-pump water heaters across Phoenix and surrounding Valley cities, carefully checking venting, drain pans, pressure relief lines, and shutoff valves on every service visit."
+      "q": "Do participating plumbers service both gas and electric water heaters?",
+      "a": "Yes. Participating licensed plumbers repair, replace, and install natural gas, propane, standard electric, tankless, and hybrid heat-pump water heaters across Phoenix and surrounding Valley cities, carefully checking venting, drain pans, pressure relief lines, and shutoff valves on every service visit."
     },
     {
       "q": "What is the difference between water heater installation and replacement?",
@@ -86,7 +86,7 @@
     },
     {
       "q": "How should I shut off a leaking water heater before calling?",
-      "a": "Close the cold-water supply valve above the tank, switch off the dedicated electrical breaker or turn the gas control dial to off if safe to reach, keep children and pets clear of hot puddles, and call us with your unit type and location."
+      "a": "Close the cold-water supply valve above the tank, switch off the dedicated electrical breaker or turn the gas control dial to off if safe to reach, keep children and pets clear of hot puddles, and call with your unit type and location."
     }
   ],
   "related": {
@@ -95,17 +95,36 @@
       "water-heater-repair",
       "water-heater-replacement",
       "water-heater-installation",
+      "gas-water-heater",
+      "electric-water-heater",
+      "heat-pump-water-heater",
       "tankless-water-heater-installation",
       "tankless-water-heater-repair",
       "water-heater-maintenance"
     ],
-    "siblings": []
+    "siblings": [],
+    "costGuide": "water-heater-replacement-cost",
+    "guides": [
+      "how-to-flush-a-water-heater"
+    ],
+    "inBodyLinks": [
+      {
+        "sentence": "Dealing with a cold tank, pilot light issue, or weeping valve? See",
+        "anchorText": "Water Heater Repair in Phoenix, AZ",
+        "slug": "water-heater-repair"
+      },
+      {
+        "sentence": "Need a like-for-like swap for a leaking storage tank? Explore",
+        "anchorText": "Water Heater Replacement in Phoenix, AZ",
+        "slug": "water-heater-replacement"
+      }
+    ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/water-heater-service.jpg",
-      "alt": "Licensed plumber inspecting a residential gas water heater and copper shutoff valves in a Phoenix garage",
+      "src": "/img/blog/how-to-flush-a-water-heater-hero-16x9.webp",
+      "alt": "Residential tank water heater with brass drain valve and garden hose connection",
       "width": 1376,
       "height": 768
     }

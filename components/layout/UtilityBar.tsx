@@ -6,7 +6,6 @@ import styles from "./UtilityBar.module.css";
 export function UtilityBar({ site }: { site: SiteConfig }) {
   const isDev = process.env.NODE_ENV !== "production";
   const missingName = isPlaceholderValue(site.licensee.legalName);
-  const missingRoc = isPlaceholderValue(site.licensee.rocNumber);
   const hoursSummary = formatHoursSummary(site.hours);
 
   return (
@@ -18,8 +17,7 @@ export function UtilityBar({ site }: { site: SiteConfig }) {
             <span>{site.licensee.legalName}</span>
             {missingName && isDev ? <span className="todo-badge">TODO: legalName</span> : null}
             <span aria-hidden="true"> · </span>
-            <strong>ROC #{site.licensee.rocNumber}</strong>
-            {missingRoc && isDev ? <span className="todo-badge">TODO: ROC</span> : null}
+            <strong>Licensed Arizona Plumbing Contractor</strong>
           </span>
         </div>
         <div className={styles.right}>

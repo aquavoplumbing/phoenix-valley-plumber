@@ -10,22 +10,24 @@ export function StatusBadge({
   initialStatus,
   variant = "light",
   compact = false,
+  isEmergency = false,
 }: {
   hours: SiteConfig["hours"];
   initialStatus: OpenStatus;
   variant?: "light" | "dark";
   compact?: boolean;
+  isEmergency?: boolean;
 }) {
   const [status, setStatus] = useState<OpenStatus>(initialStatus);
 
   useEffect(() => {
     const update = () => {
-      setStatus(computeOpenStatus(hours, new Date()));
+      setStatus(computeOpenStatus(hours, new Date(), isEmergency));
     };
     update();
     const timer = window.setInterval(update, 60_000);
     return () => window.clearInterval(timer);
-  }, [hours]);
+  }, [hours, isEmergency]);
 
   const text = compact ? status.shortLabel : status.label;
 

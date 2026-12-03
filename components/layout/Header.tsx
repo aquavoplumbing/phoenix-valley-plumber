@@ -174,11 +174,7 @@ export function Header({
               <span>Emergency</span>
             </Link>
 
-            <div
-              className={styles.megaWrapper}
-              onMouseEnter={() => handleMouseEnter("services")}
-              onMouseLeave={handleMouseLeave}
-            >
+            <div className={styles.megaWrapper}>
               <button
                 type="button"
                 className={`${styles.navButton} ${openMenu === "services" ? styles.navButtonActive : ""}`}
@@ -222,8 +218,6 @@ export function Header({
                               role="tab"
                               aria-selected={isSelected}
                               className={`${styles.hubTab} ${isSelected ? styles.hubTabActive : ""}`}
-                              onMouseEnter={() => setActiveHubId(hub.id)}
-                              onFocus={() => setActiveHubId(hub.id)}
                               onClick={() => setActiveHubId(hub.id)}
                             >
                               <span>{hub.label}</span>
@@ -287,11 +281,7 @@ export function Header({
               ) : null}
             </div>
 
-            <div
-              className={styles.megaWrapper}
-              onMouseEnter={() => handleMouseEnter("areas")}
-              onMouseLeave={handleMouseLeave}
-            >
+            <div className={styles.megaWrapper}>
               <button
                 type="button"
                 className={`${styles.navButton} ${openMenu === "areas" ? styles.navButtonActive : ""}`}
@@ -376,11 +366,7 @@ export function Header({
               ) : null}
             </div>
 
-            <div
-              className={styles.dropdownWrapper}
-              onMouseEnter={() => handleMouseEnter("costs")}
-              onMouseLeave={handleMouseLeave}
-            >
+            <div className={styles.dropdownWrapper}>
               <button
                 type="button"
                 className={`${styles.navButton} ${openMenu === "costs" ? styles.navButtonActive : ""}`}
@@ -437,11 +423,7 @@ export function Header({
               ) : null}
             </div>
 
-            <div
-              className={styles.dropdownWrapper}
-              onMouseEnter={() => handleMouseEnter("company")}
-              onMouseLeave={handleMouseLeave}
-            >
+            <div className={styles.dropdownWrapper}>
               <button
                 type="button"
                 className={`${styles.navButton} ${openMenu === "company" ? styles.navButtonActive : ""}`}

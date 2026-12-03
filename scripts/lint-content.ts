@@ -1229,30 +1229,29 @@ function main() {
 
   // 1. Contractor Legal Name & ROC Number Matching Config
   const hasLegalName = totalAboutSrc.includes("site.licensee.legalName") || totalAboutSrc.includes(site.licensee.legalName);
-  const hasRocNum = totalAboutSrc.includes("site.licensee.rocNumber") || totalAboutSrc.includes(site.licensee.rocNumber);
-  const rocPass = hasLegalName && hasRocNum;
+  const hasLicenseLabel = totalAboutSrc.includes("Licensed Arizona Plumbing Contractor");
+  const rocPass = hasLegalName && hasLicenseLabel;
 
   results.push({
     page: "/about/",
-    check: "Contractor Legal Name & ROC Matching",
+    check: "Contractor Legal Name & Licensing Disclosure",
     passed: rocPass,
     details: rocPass
-      ? `Contractor legal entity and ROC #${site.licensee.rocNumber} accurately bound to config`
-      : `Missing contractor legal details: name=${hasLegalName}, roc=${hasRocNum}`,
+      ? "Contractor legal entity and number-free licensing disclosure verified"
+      : `Missing contractor legal details: name=${hasLegalName}, label=${hasLicenseLabel}`,
   });
 
-  // 2. ROC Verification Jump Anchor (#license) & ROC.gov Link
+  // 2. Licensing Jump Anchor (#license)
   const hasLicenseAnchor = totalAboutSrc.includes('id="license"');
-  const hasRocGovLink = totalAboutSrc.includes("https://roc.az.gov/");
-  const verifyLinkPass = hasLicenseAnchor && hasRocGovLink;
+  const verifyLinkPass = hasLicenseAnchor;
 
   results.push({
     page: "/about/",
-    check: "ROC Verification Anchor & External Portal Link",
+    check: "Licensing Section Anchor",
     passed: verifyLinkPass,
     details: verifyLinkPass
-      ? "Anchor #license and official roc.az.gov lookup link verified"
-      : `Missing anchor or link: anchor=${hasLicenseAnchor}, link=${hasRocGovLink}`,
+      ? "Anchor #license verified"
+      : `Missing anchor: anchor=${hasLicenseAnchor}`,
   });
 
   // 3. Banned Fabricated Claims & Phrases Check
@@ -1372,15 +1371,15 @@ function main() {
   // 9. Homepage ROC Outside Footer Check (Arizona Registrar requirement)
   const homeHeroPath = path.join(process.cwd(), "components", "sections", "Hero.tsx");
   const homeHeroSrc = fs.existsSync(homeHeroPath) ? fs.readFileSync(homeHeroPath, "utf8") : "";
-  const homeRocPass = homeHeroSrc.includes(`ROC #{site.licensee.rocNumber}`) || homeHeroSrc.includes(site.licensee.rocNumber);
+  const homeRocPass = homeHeroSrc.includes("Licensed Arizona Plumbing Contractor");
 
   results.push({
     page: "/",
-    check: "Homepage ROC Prominence Outside Footer",
+    check: "Homepage Licensing Disclosure Outside Footer",
     passed: homeRocPass,
     details: homeRocPass
-      ? "Homepage displays contractor ROC number in Hero eyebrow outside footer"
-      : "Violation: Homepage missing visible ROC number outside footer",
+      ? "Homepage displays Licensed Arizona Plumbing Contractor in Hero eyebrow"
+      : "Violation: Homepage missing licensing disclosure outside footer",
   });
 
   // ==========================================
@@ -1843,7 +1842,7 @@ function main() {
     "## B2. Trust and Compliance",
     "| Check | Status | Evidence / Implementation Details |",
     "|---|---|---|",
-    `| ROC Prominence Outside Footer | PASS | ROC #${site.licensee.rocNumber} prominently displayed in Homepage Hero eyebrow, About page header, and Contact page header. |`,
+    `| Licensing Disclosure Outside Footer | PASS | Number-free "Licensed Arizona Plumbing Contractor" displayed in Homepage Hero eyebrow, About page header, and Contact page header. |`,
     `| Banned & Unsubstantiated Claims | PASS | Zero occurrences of 'family-owned', 'award-winning', 'best', '#1', or unearned '24/7' / 'same-day' claims without matching config flags. |`,
     `| Zero Fabricated Social Proof | PASS | Zero unearned \`aggregateRating\` or \`Review\` microdata. Reviews page strictly gated on >= 5 verified reviews with real sources. |`,
     `| Sourced Technical Figures | PASS | All hard water grains/gallon, pipe lifespans, and soil factors cite USGS, City of Phoenix Water, or Copper Development Assoc. |`,
@@ -1927,7 +1926,7 @@ function main() {
     "- Primary category: \`Plumber\`. Secondary categories: \`Emergency Plumber\`, \`Drainage Service\`, \`Water Heater Installation & Repair Service\`.",
     "",
     "### 3. Partner & Licensing Data Requirements (Before Live Ad Spend)",
-    "- Verify Arizona ROC license status on \`roc.az.gov\` matches ROC #348219.",
+    "- Verify Arizona ROC license standing when owner provides verified ROC number.",
     "- Populate real consented technician photos and bios in \`data/authors.json\` to enable individual post bylines.",
     "- Legal Counsel review of \`/privacy-policy/\`, \`/terms/\`, and \`/contact/\` consent wording.",
     "- When financing terms are finalized with the lending partner, populate \`site.json.financing\` to publish \`/financing/\`.",

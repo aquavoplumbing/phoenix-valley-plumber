@@ -6,7 +6,6 @@ interface ContactFaqProps {
 }
 
 export function ContactFaq({ site }: ContactFaqProps) {
-  const roc = site.licensee.rocNumber;
   const phone = site.phone.display;
 
   const faqs = [
@@ -22,8 +21,8 @@ export function ContactFaq({ site }: ContactFaqProps) {
     },
     {
       id: "verify-license",
-      q: `How do I verify your Arizona ROC contractor license?`,
-      a: `You can verify our active contractor standing at any time on the Arizona Registrar of Contractors portal (roc.az.gov). Search by ROC #${roc} or by our legal business entity name, "${site.licensee.legalName}". Never hire any plumbing contractor in Arizona who cannot provide an active, verifiable ROC number.`,
+      q: `How do I verify an Arizona ROC contractor license?`,
+      a: `You can verify any contractor's active standing on the Arizona Registrar of Contractors portal (roc.az.gov) using the dispatched contractor's name or license number before authorizing work.`,
     },
     {
       id: "what-to-have-ready",

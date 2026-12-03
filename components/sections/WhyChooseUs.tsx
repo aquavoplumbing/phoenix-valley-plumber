@@ -22,8 +22,8 @@ export function WhyChooseUs({ site }: { site: SiteConfig }) {
     {
       key: "roc",
       icon: <ShieldIcon size={24} />,
-      title: `Licensed Arizona Contractor (ROC #${site.licensee.rocNumber})`,
-      description: `Plumbing work is performed under active Arizona Registrar of Contractors licensing (ROC #${site.licensee.rocNumber}), verifiable at roc.az.gov.`,
+      title: "Licensed Arizona Plumbing Contractor",
+      description: "Plumbing work is performed by licensed Arizona plumbing contractors operating in Maricopa County.",
     },
     {
       key: "local",
@@ -47,7 +47,7 @@ export function WhyChooseUs({ site }: { site: SiteConfig }) {
       key: "scheduling",
       icon: <ClockIcon size={24} />,
       title: "Straightforward Service Scheduling",
-      description: "Call during posted service hours (Mon–Fri 7:00 AM–7:00 PM, Sat 8:00 AM–5:00 PM) to review current dispatch openings and arrival windows.",
+      description: "Call during posted service hours (Mon–Fri 7:00 AM–7:00 PM · Sat 8:00 AM–5:00 PM · Sun: Emergency Calls Only) to review current dispatch openings and arrival windows.",
     },
     {
       key: "disclosure",
@@ -132,12 +132,6 @@ export function WhyChooseUs({ site }: { site: SiteConfig }) {
                   </div>
                   <h3 className={styles.tileTitle}>
                     {tile.title}
-                    {tile.key === "roc" && isPlaceholderValue(site.licensee.rocNumber) && isDev ? (
-                      <>
-                        {" "}
-                        <span className="todo-badge">TODO</span>
-                      </>
-                    ) : null}
                   </h3>
                   <p className={styles.tileDesc}>{tile.description}</p>
                 </article>

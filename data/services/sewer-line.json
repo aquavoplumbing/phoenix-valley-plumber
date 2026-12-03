@@ -16,7 +16,7 @@
     "h1": "Phoenix Sewer Line Services"
   },
   "intro": {
-    "answerFirst": "When your main sewer line backs up, smells outdoors, or needs snaking every few months, our phoenix sewer line services help you find the exact cause before committing to excavation. From live fiber-optic camera scopes to open-trench spot repairs and no-dig trenchless lining, we walk you through every option honestly. Call us to speak with a licensed plumber.",
+    "answerFirst": "When your main sewer line backs up, smells outdoors, or needs snaking every few months, phoenix sewer line services connect homeowners with participating licensed plumbers to find the exact cause before committing to excavation. From live fiber-optic camera scopes to open-trench spot repairs and no-dig trenchless lining, your plumber walks you through every option clearly. Call to connect with a licensed plumber.",
     "support": "Stop running all indoor water immediately if wastewater is backing up into tubs or floor drains."
   },
   "emergency": {
@@ -32,8 +32,8 @@
         "text": "Keep children and pets away from backed-up floor drains or wet ground near yard cleanouts."
       },
       {
-        "title": "Call our licensed team",
-        "text": "Tell us which fixtures are affected and whether you have an exterior cleanout."
+        "title": "Call to connect with a licensed plumber",
+        "text": "Share which fixtures are affected and whether you have an exterior cleanout."
       }
     ]
   },
@@ -67,7 +67,7 @@
     "heading": "Protecting Phoenix Yards & Hardscaping During Sewer Work",
     "paragraphs": [
       "Phoenix homes often feature decorative pavers, concrete driveways, and mature desert trees directly above buried sewer laterals. Roots from mesquite and palo verde trees, combined with caliche soil movement, are top drivers of cracked joints and offset seams.",
-      "Using camera locating first lets us pinpoint trouble spots accurately and see whether trenchless relining can save your hardscaping and established landscaping."
+      "Using camera locating first lets participating plumbers pinpoint trouble spots accurately and see whether trenchless relining can save your hardscaping and established landscaping."
     ],
     "facts": [
       {
@@ -95,30 +95,39 @@
     },
     {
       "q": "Can I stay home while my sewer line is repaired?",
-      "a": "Usually yes, though indoor water and drain use must be paused while the main sewer lateral is disconnected and tested. Call us and we will tell you clearly what to expect based on your home's specific residential plumbing layout and yard access."
+      "a": "Usually yes, though indoor water and drain use must be paused while the main sewer lateral is disconnected and tested. Call to connect with a participating plumber who will explain clearly what to expect based on your home's residential plumbing layout and yard access."
     },
     {
       "q": "What causes recurring sewer odors in my yard?",
-      "a": "Cracked underground pipes, loose exterior cleanout caps, or dry patio P-traps can release sewer gas outdoors. A live camera scope and visual cleanout inspection identify exactly where odors are escaping so we can seal the source properly, cleanly, and safely."
+      "a": "Cracked underground pipes, loose exterior cleanout caps, or dry patio P-traps can release sewer gas outdoors. A live camera scope and visual cleanout inspection identify exactly where odors are escaping so your plumber can seal the source properly, cleanly, and safely."
     }
   ],
   "related": {
     "hub": "services",
     "children": [
       "sewer-line-repair",
+      "sewer-line-replacement",
+      "sewer-line-cleaning",
+      "sewer-line-installation",
       "trenchless-sewer-repair",
+      "trenchless-pipe-repair",
       "sewer-camera-inspection",
       "hydro-jetting"
     ],
-    "siblings": []
+    "siblings": [],
+    "costGuide": "sewer-line-replacement-cost",
+    "inBodyLinks": [
+      {
+        "sentence": "Need targeted excavation or replacement for a broken lateral? See",
+        "anchorText": "Sewer Line Repair in Phoenix, AZ",
+        "slug": "sewer-line-repair"
+      },
+      {
+        "sentence": "Want to explore no-dig CIPP lining or pipe bursting? Visit",
+        "anchorText": "Trenchless Sewer Repair in Phoenix, AZ",
+        "slug": "trenchless-sewer-repair"
+      }
+    ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/sewer-line-repair.jpg",
-      "alt": "Plumber inspecting a residential sewer lateral with a sewer camera monitor in a Phoenix yard",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

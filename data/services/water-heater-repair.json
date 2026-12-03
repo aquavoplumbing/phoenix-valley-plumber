@@ -3,25 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "high",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "water heater repair phoenix",
     "secondaryKeywords": [
       "water heater repair phoenix az",
+      "phoenix water heater repair",
       "hot water heater repair",
       "tankless water heater repair",
       "gas water heater repair",
       "electric water heater repair",
-      "emergency water heater repair",
-      "water heater repair service"
+      "water heater repair service",
+      "emergency water heater repair"
     ],
-    "title": "Water Heater Repair Phoenix, AZ | Call Now",
-    "metaDescription": "No hot water or a leaking tank? Call for licensed water heater repair Phoenix homeowners trust for gas, electric, and tankless units.",
+    "title": "Water Heater Repair Phoenix, AZ | Gas, Electric & Tank",
+    "metaDescription": "No hot water or a leaking tank? Call for water heater repair Phoenix homeowners trust—gas, electric, and tankless diagnostics, valves, and elements.",
     "h1": "Water Heater Repair in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "If your water heater has stopped heating, is leaking around the base, or makes loud popping noises, call a licensed plumber for water heater repair Phoenix homeowners can rely on. Most breakdowns stem from failed heating elements, faulty thermostats, sediment scale buildup, worn relief valves, or pilot assembly faults. Call us, describe what you see, and we will walk through your options.",
-    "support": "A leaking tank body usually means replacement, while many electrical, gas valve, and sensor faults can be repaired. We provide hot water heater repair for gas, electric, and tankless water heater repair calls across Phoenix."
+    "answerFirst": "If your unit has stopped heating, is leaking around the base, or makes loud popping noises, call for water heater repair Phoenix homeowners can count on. Most breakdowns stem from failed heating elements, faulty thermostats, sediment scale buildup, worn relief valves, or pilot assembly faults. Call our dispatch line, describe what you see, and we will connect you with an independent licensed Arizona plumber.",
+    "support": "A leaking tank body usually means replacement, while many electrical, gas valve, and sensor faults can be repaired. Our water heater repair service covers gas, electric, and tankless calls across Phoenix."
   },
   "emergency": {
     "heading": "Water heater leaking? Do this first.",
@@ -40,7 +41,7 @@
         "text": "Escaping water can be scalding hot, and puddles near electrical panels or gas burners create hazards."
       },
       {
-        "title": "Call our plumbing team",
+        "title": "Call our dispatch line",
         "text": "Tell us whether your unit is gas, electric, or tankless, where water is appearing, and what you shut off."
       }
     ]
@@ -75,18 +76,33 @@
       "title": "Pilot light keeps going out",
       "text": "On gas models this can involve a dirty thermocouple, gas control valve, or venting draft issue.",
       "icon": "flame"
+    },
+    {
+      "title": "Tripped breaker or reset button",
+      "text": "Repeatedly tripping the high-limit ECO switch or panel breaker points to a shorted element or overheating thermostat.",
+      "icon": "bolt"
+    },
+    {
+      "title": "Error codes or temperature swings",
+      "text": "Fluctuating hot-and-cold water or digital fault codes on tankless models indicate scale, flow sensor, or ignition issues.",
+      "icon": "thermometer"
     }
   ],
   "methods": [
     {
       "title": "Gas & Electric Component Repair",
       "whenItFits": "Thermostats, heating elements, thermocouples, gas valves, and pilot assemblies",
-      "text": "We test voltage, gas pressure, and safety switches to isolate the failed part without guessing. Replacing worn elements, thermostats, or igniters restores dependable hot water when the tank itself remains sound."
+      "text": "Your plumber tests voltage, gas pressure, and safety switches to isolate the failed part without guessing. Replacing worn elements, thermostats, or igniters restores dependable hot water when the tank itself remains sound."
     },
     {
       "title": "Valve, Piping & Anode Rod Service",
       "whenItFits": "Weeping T&P relief valves, corroded shutoffs, or early rust odor",
-      "text": "Dripping temperature-and-pressure relief valves or corroded dielectric nipples can mimic a tank leak. We inspect thermal expansion, replace faulty valves, and check the anode rod to help protect the tank lining."
+      "text": "Dripping temperature-and-pressure relief valves or corroded dielectric nipples can mimic a tank leak. A licensed plumber inspects thermal expansion, replaces faulty valves, and checks the anode rod to help protect the tank lining."
+    },
+    {
+      "title": "Emergency Leak Isolation & Drain Valve Repair",
+      "whenItFits": "Active valve drips, split flex connectors, or overflowing drain pans",
+      "text": "For emergency water heater repair calls, your plumber isolates the cold supply, replaces plastic or corroded drain valves with brass fittings, and secures leaking copper or braided connectors to protect garage drywall."
     },
     {
       "title": "Tank Flushing & Tankless Descaling",
@@ -96,7 +112,7 @@
   ],
   "comparison": {
     "title": "Water Heater Repair vs. Replacement",
-    "caption": "Key factors our plumbers review with you before recommending repair or replacement.",
+    "caption": "Key factors independent plumbers review with you before recommending repair or replacement.",
     "columns": [
       "Repair",
       "Replace"
@@ -132,18 +148,30 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Check if the double-pole breaker in your electrical panel tripped.",
+      "Look through the gas sight glass to verify the pilot is lit.",
+      "Shut off the cold supply valve above the unit if water drips."
+    ],
+    "callWhen": [
+      "You smell natural gas or see scorched wiring near the burner.",
+      "Water seeps from the tank seam or pours from the T&P pipe.",
+      "A breaker or high-limit reset trips again immediately after resetting."
+    ]
+  },
   "process": [
     {
       "title": "Call and describe symptoms",
-      "text": "Tell us if you have a gas, electric, or tankless unit and whether you see water on the floor."
+      "text": "Tell our dispatch team if you have a gas, electric, or tankless unit and whether water is on the floor."
     },
     {
       "title": "Safety & diagnostic check",
-      "text": "A licensed plumber checks power, gas supply, valves, and tank integrity to pinpoint the cause."
+      "text": "An independent licensed plumber checks power, gas supply, valves, and tank integrity to pinpoint the cause."
     },
     {
       "title": "Review options before work",
-      "text": "We explain whether repair makes sense or if replacement is safer, and tell you what to expect when you call."
+      "text": "Your plumber explains whether hot water heater repair makes sense or if replacement is safer before starting."
     }
   ],
   "phoenixAngle": {
@@ -160,23 +188,27 @@
     ]
   },
   "costFactors": {
-    "intro": "Water heater repair pricing varies based on the fuel type, failed component, and accessibility of the unit.",
+    "intro": "Water heater repair cost varies based on fuel type, failed component, and unit accessibility.",
     "factors": [
       {
         "title": "Gas vs. electric vs. tankless design",
-        "text": "Gas control valves, electric elements, and tankless flow sensors require different diagnostic steps and replacement parts."
+        "text": "Gas valves, electric elements, and tankless flow sensors require different diagnostics and parts."
       },
       {
         "title": "Part availability and condition",
-        "text": "Standard thermostats and relief valves differ from proprietary tankless control boards or specialized burner assemblies."
+        "text": "Standard thermostats and relief valves differ from proprietary tankless boards or burner assemblies."
       },
       {
         "title": "Unit location and clearance",
-        "text": "Garage-level heaters are straightforward to service, whereas attic, closet, or tight alcove units require extra access time."
+        "text": "Garage heaters are straightforward to service, whereas attic or closet units need extra access time."
       },
       {
         "title": "Secondary valve or piping upgrades",
         "text": "Adding a thermal expansion tank or replacing a seized shutoff valve alongside the repair affects total scope."
+      },
+      {
+        "title": "Repair vs. replacement threshold",
+        "text": "When multiple parts have failed on an older scaled tank, your plumber compares repair scope against full replacement."
       }
     ]
   },
@@ -195,15 +227,23 @@
     },
     {
       "q": "What should I check before calling for no hot water?",
-      "a": "For electric heaters, check whether the dedicated double-pole breaker in your main panel has tripped. For gas models, look through the sight glass to see if the pilot is lit, and never relight it repeatedly if you smell gas. Call us for safe diagnostics."
+      "a": "For electric heaters, check whether the dedicated double-pole breaker in your main panel has tripped. For gas models, look through the sight glass to see if the pilot is lit, and never relight it repeatedly if you smell gas. Call us to connect with a plumber for safe diagnostics."
     },
     {
-      "q": "Do you repair both tank and tankless water heaters?",
-      "a": "Yes. We diagnose and repair standard natural gas and electric tank water heaters as well as wall-mounted tankless units, including error-code troubleshooting, flow sensor replacement, igniter repairs, relief valves, and descaling flushes across Phoenix Valley homes, garages, and casitas too."
+      "q": "Who should I call for water heater repair—a plumber or an electrician?",
+      "a": "Call a licensed plumber first. Plumbers service both gas and electric water heaters, including heating elements, thermostats, high-limit switches, gas control valves, and relief valves. If diagnostics uncover a main household breaker panel issue, they will let you know when an electrician is needed."
+    },
+    {
+      "q": "Do your connected plumbers repair both tank and tankless water heaters?",
+      "a": "Yes. Independent licensed plumbers diagnose and repair standard natural gas and electric tank water heaters as well as wall-mounted tankless units, including error-code troubleshooting, flow sensor replacement, igniter repairs, relief valves, and descaling flushes across Phoenix Valley homes, garages, and casitas."
+    },
+    {
+      "q": "What affects water heater repair cost in Phoenix?",
+      "a": "Repair cost depends on whether the unit is gas, electric, or tankless, which component failed, how accessible the heater is, and whether shutoff valves or expansion tanks need replacement. Your plumber reviews the exact diagnosis and pricing factors with you before starting work."
     },
     {
       "q": "How long will the water heater repair take?",
-      "a": "Every unit and fault is different, so we do not quote arrival or completion times blindly online. Call us with your unit type, brand, and symptoms, and we will tell you clearly what to expect when you call our team."
+      "a": "Every unit and fault is different, so we do not quote arrival or completion times blindly online. Call our dispatch line with your unit type, brand, and symptoms, and we will tell you clearly what to expect when you call."
     }
   ],
   "related": {
@@ -211,6 +251,7 @@
     "siblings": [
       "water-heater-replacement",
       "water-heater-installation",
+      "tankless-water-heater-repair",
       "tankless-water-heater-installation",
       "water-softener-installation",
       "emergency-plumber"
@@ -221,6 +262,16 @@
         "sentence": "If your tank body is leaking or beyond repair, explore",
         "anchorText": "Water Heater Replacement in Phoenix",
         "slug": "water-heater-replacement"
+      },
+      {
+        "sentence": "For error codes or flow sensor faults on wall-mounted units, see",
+        "anchorText": "Tankless Water Heater Repair in Phoenix",
+        "slug": "tankless-water-heater-repair"
+      },
+      {
+        "sentence": "For annual tank flushing and anode checks, view",
+        "anchorText": "Water Heater Maintenance in Phoenix",
+        "slug": "water-heater-maintenance"
       },
       {
         "sentence": "To protect your plumbing from mineral scale, consider",
@@ -236,7 +287,7 @@
   "images": {
     "hero": {
       "src": "/img/services/water-heater-service.jpg",
-      "alt": "Licensed plumber checking a residential water heater tank, copper lines, and drain pan in a Phoenix garage",
+      "alt": "Plumber inspecting a residential tank water heater and copper piping in a garage",
       "width": 1376,
       "height": 768
     }

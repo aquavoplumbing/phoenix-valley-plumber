@@ -24,7 +24,9 @@ export function LocalServiceGrid({
       <div className={styles.grid}>
         {localServices.map((item) => {
           const service = getServiceBySlug(item.serviceSlug);
-          const serviceName = service ? service.name : item.serviceSlug.replace(/-/g, " ");
+          const rawName = service ? service.name : item.serviceSlug.replace(/-/g, " ");
+          const serviceName =
+            item.serviceSlug === "emergency-plumber" ? `Emergency Plumber in ${cityName}` : rawName;
           const iconName = service?.icon ?? "wrench";
           const targetUrl = `/${item.serviceSlug}/`;
 

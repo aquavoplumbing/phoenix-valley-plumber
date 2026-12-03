@@ -74,7 +74,7 @@ export function StubPage({
           ) : null}
 
           <p className={styles.note}>
-            Licensed Arizona Contractor · {site.licensee.legalName} · ROC #{site.licensee.rocNumber}.
+            Licensed Arizona Plumbing Contractor · {site.licensee.legalName}.
             Full page content is scheduled for a future phase (currently marked <code>noindex</code>).
           </p>
         </div>

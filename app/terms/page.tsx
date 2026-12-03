@@ -108,7 +108,7 @@ export default function TermsPage() {
                     operate as a marketing and dispatch connection platform. We do not hold a direct contractor
                     license in our corporate marketing entity. Physical plumbing diagnosis, repairs, replacements,
                     and installations are performed independently by licensed Arizona plumbing contractor{" "}
-                    <strong>{site.licensee.legalName}</strong> (Arizona Registrar of Contractors ROC #{site.licensee.rocNumber}).
+                    <strong>{site.licensee.legalName}</strong>.
                   </p>
                   <p>
                     When you call our telephone numbers or submit a service inquiry, you are connected with{" "}
@@ -119,7 +119,7 @@ export default function TermsPage() {
               ) : (
                 <p>
                   Plumbing services advertised on this website are directly performed by{" "}
-                  <strong>{site.licensee.legalName}</strong> (ROC #{site.licensee.rocNumber}).
+                  <strong>{site.licensee.legalName}</strong>, a licensed Arizona plumbing contractor.
                 </p>
               )}
             </section>
@@ -196,7 +196,7 @@ export default function TermsPage() {
                 <br />
                 Operating: {site.brand} ({site.domain})
                 <br />
-                Licensed Contractor: {site.licensee.legalName} (ROC #{site.licensee.rocNumber})
+                Licensed Contractor: {site.licensee.legalName}
                 <br />
                 Phone:{" "}
                 <a href={`tel:${site.phone.e164}`} className={styles.inlineLink}>

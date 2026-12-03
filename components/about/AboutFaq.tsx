@@ -8,24 +8,23 @@ interface FaqItem {
 }
 
 export function getAboutFaqs(site: SiteConfig): FaqItem[] {
-  const roc = site.licensee.rocNumber;
   const legalName = site.licensee.legalName;
   const isPartner = site.operatingModel === "partner";
 
   const whoArrivesAnswer = isPartner
-    ? `A licensed, background-checked plumbing technician employed by our partner contractor, ${legalName} (ROC #${roc}), will arrive at your home in a marked service vehicle. The technician will be equipped with standard replacement parts, diagnostic equipment, and will confirm the scope of work before performing repairs.`
-    : `A licensed, background-checked plumbing technician employed directly by ${legalName} (ROC #${roc}) will arrive at your property in a fully equipped service vehicle, verify your plumbing symptoms, and explain repair options before work begins.`;
+    ? `A licensed, background-checked plumbing technician from an independent partner contractor (${legalName}) will arrive at your home equipped with standard replacement parts and diagnostic tools, and will confirm the scope of work before performing repairs.`
+    : `A licensed, background-checked plumbing technician employed directly by ${legalName} will arrive at your property in a service vehicle, verify your plumbing symptoms, and explain repair options before work begins.`;
 
   return [
     {
       id: "is-licensed",
       q: "Is this plumbing service licensed in Arizona?",
-      a: `Yes. All plumbing services arranged through this website are performed by a licensed Arizona contractor holding an active Registrar of Contractors license under ROC #${roc} (Class CR-37, Commercial and Residential Plumbing). In Arizona, any plumbing project where total labor and materials exceed $1,000 legally requires a licensed contractor.`,
+      a: `Yes. Plumbing services arranged through this website are performed by licensed Arizona plumbing contractors. In Arizona, any plumbing project where total labor and materials exceed $1,000 legally requires a licensed contractor.`,
     },
     {
       id: "how-to-verify",
-      q: "How do I independently verify your ROC license?",
-      a: `You can verify the license status at any time by visiting the official Arizona Registrar of Contractors portal at roc.az.gov. Search for license number ${roc} or by the legal entity name, ${legalName}. The state database confirms our active standing, bond status, and that no disciplinary suspensions exist.`,
+      q: "How do I independently verify a contractor's ROC license?",
+      a: `You can verify any Arizona contractor's license status at any time by visiting the official Arizona Registrar of Contractors portal at roc.az.gov and searching by the dispatched contractor's business name or license number before authorizing work.`,
     },
     {
       id: "who-comes-to-home",

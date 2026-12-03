@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "repiping phoenix az",
     "secondaryKeywords": [
+      "repiping services phoenix",
+      "house repiping phoenix",
       "whole house repiping",
       "repiping services",
-      "whole house repipe phoenix",
-      "copper to pex repipe phoenix",
-      "polybutylene replacement phoenix",
-      "repiping cost phoenix"
+      "home repiping",
+      "whole home repiping",
+      "copper repiping",
+      "pex repiping"
     ],
-    "title": "Repiping Phoenix AZ | Whole-House Pipe Replacement",
-    "metaDescription": "Frequent pinhole leaks, rusty water, or low pressure? Call for repiping Phoenix AZ homeowners trust to replace aging copper, galvanized, or polybutylene.",
+    "title": "Repiping Phoenix AZ | Whole-House PEX & Copper Piping",
+    "metaDescription": "Frequent pinhole leaks, rusty water, or low pressure? Call for repiping Phoenix AZ homeowners trust—whole-house PEX and copper pipe replacement.",
     "h1": "Whole-Home Repiping in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "If you are patching one pinhole leak after another, dealing with rusty water, or losing shower pressure whenever another tap opens, whole-home repiping Phoenix AZ homeowners schedule replaces aging supply pipes from the main shutoff to every fixture. Upgrading worn galvanized steel, polybutylene, or thinned copper to modern PEX or copper restores clean flow and stops repeat water damage. Call us to review your home.",
-    "support": "We explain the disruption, wall access points, and pipe material trade-offs clearly before any work begins. Our whole house repiping services replace aging galvanized, polybutylene, and pinhole-prone copper piping."
+    "answerFirst": "If you are patching one pinhole leak after another, dealing with rusty water, or losing shower pressure whenever another tap opens, whole-home repiping Phoenix AZ homeowners schedule replaces aging supply pipes from the main shutoff to every fixture. Call our dispatch line to connect with an independent licensed plumber for PEX repiping or copper repiping that restores clean flow.",
+    "support": "Your plumber explains the disruption, wall access points, and material trade-offs clearly before work begins. Whole house repiping services replace aging galvanized, polybutylene, and pinhole-prone copper piping."
   },
   "symptoms": [
     {
@@ -52,6 +54,16 @@
       "title": "Remodeling an older Valley home",
       "text": "Opening walls for a kitchen or bath renovation is an ideal time to retire decades-old supply lines.",
       "icon": "house"
+    },
+    {
+      "title": "Insurance or inspection pipe flags",
+      "text": "Homebuyers and insurers frequently flag polybutylene or rusted galvanized lines during policy renewals or closings.",
+      "icon": "shield"
+    },
+    {
+      "title": "Warm floor spots or repeat slab leaks",
+      "text": "Recurring under-slab copper failures often make overhead whole-home repiping safer than another concrete cut.",
+      "icon": "thermometer"
     }
   ],
   "methods": [
@@ -63,12 +75,17 @@
     {
       "title": "Type-L Copper Repiping",
       "whenItFits": "Homeowners preferring rigid copper or exposed exterior/garage runs",
-      "text": "Where copper is preferred or exposed to sunlight in exterior risers, heavy-wall Type-L copper provides rigid durability and UV resistance."
+      "text": "Where copper repiping is preferred or lines are exposed to sunlight in exterior risers, heavy-wall Type-L copper provides rigid durability and UV resistance."
     },
     {
       "title": "Selective Repipe & Slab Abandonment",
       "whenItFits": "Replacing failing under-slab distribution while keeping sound newer additions",
-      "text": "We disconnect and abandon corroded under-slab lines safely, route new overhead supply branches to every fixture, and install new quarter-turn angle stops and supply lines."
+      "text": "Your plumber disconnects and abandons corroded under-slab lines safely, routes new overhead supply branches to every fixture, and installs new quarter-turn angle stops and supply lines."
+    },
+    {
+      "title": "Drain, Waste & Vent (DWV) Replacement",
+      "whenItFits": "Older homes with failing cast-iron or corroded drain branches alongside supply wear",
+      "text": "When camera checks reveal cracked cast-iron drain piping beneath bathrooms or kitchens, plumbers can scope ABS or PVC drain repiping alongside new water supply lines."
     }
   ],
   "comparison": {
@@ -102,18 +119,30 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Check exposed pipes at your water heater and under sinks to note copper, galvanized, or gray plastic.",
+      "Count bathrooms, outdoor hose bibs, and laundry hookups before calling.",
+      "Clear closet shelves and under-sink cabinets near plumbing walls."
+    ],
+    "callWhen": [
+      "You have experienced two or more pinhole or under-slab leaks.",
+      "Tap water runs rusty or shower pressure drops when another faucet opens.",
+      "An inspector or insurer flags polybutylene or aging galvanized piping."
+    ]
+  },
   "process": [
     {
       "title": "Call to describe pipe symptoms",
-      "text": "Tell us your home's approximate build year, bathroom count, and whether you have had past leaks."
+      "text": "Tell our dispatch team your home's approximate build year, bathroom count, and whether you have had past leaks."
     },
     {
       "title": "On-site walk-through & plan",
-      "text": "A licensed plumber inspects existing pipe material, attic routing, and fixture shutoffs, then explains options."
+      "text": "An independent licensed plumber inspects existing pipe material, attic routing, and fixture shutoffs, then explains options."
     },
     {
       "title": "Staged repipe & pressure test",
-      "text": "We protect floors, run new lines, pressure-test the system, restore water, and patch drywall access openings."
+      "text": "Your plumber protects floors, runs new lines, pressure-tests the system, restores water, and patches drywall openings."
     }
   ],
   "phoenixAngle": {
@@ -130,23 +159,27 @@
     ]
   },
   "costFactors": {
-    "intro": "Whole-home repiping pricing depends on home size, fixture count, chosen pipe material, and whether drywall finishing is included.",
+    "intro": "Whole-home repiping pricing depends on home size, fixture count, pipe material, and drywall finishing.",
     "factors": [
       {
         "title": "Number of bathrooms and fixtures",
-        "text": "A single-bath home requires far fewer branch runs, shutoff stops, and wall openings than a two-story, four-bath floor plan."
+        "text": "A single-bath home requires far fewer branch runs, shutoff stops, and wall openings than a larger four-bath floor plan."
       },
       {
         "title": "PEX vs. copper material selection",
         "text": "PEX-A tubing and copper piping sit at different material cost levels and require different installation labor."
       },
       {
-        "title": "Single-story vs. two-story access",
-        "text": "Two-story homes require vertical chase routing between floors in addition to attic distribution."
+        "title": "Standard slab vs. multi-bath layout",
+        "text": "Larger or multi-zone homes require additional vertical wall routing in addition to attic distribution."
       },
       {
         "title": "Shutoff valves and drywall patching",
         "text": "Upgrading every angle stop, hose bib, and water heater connection—plus patching access holes—affects total scope."
+      },
+      {
+        "title": "Supply-only vs. drain-line scope",
+        "text": "Replacing only pressurized water lines differs significantly from adding cast-iron drain, waste, and vent replacements."
       }
     ]
   },
@@ -157,11 +190,19 @@
     },
     {
       "q": "What does the disruption look like during a whole-home repipe?",
-      "a": "Plumbers cover floors and furniture, make small targeted drywall cuts behind fixtures and in closets to pull new lines, and work systematically so water is only shut off during active tie-ins. We explain the daily plan and what to expect when you call."
+      "a": "Plumbers cover floors and furniture, make small targeted drywall cuts behind fixtures and in closets to pull new lines, and work systematically so water is only shut off during active tie-ins. Your plumber explains the daily plan before work starts."
     },
     {
       "q": "Is PEX or copper better for repiping in Phoenix?",
       "a": "Both perform well when installed properly. PEX resists mineral scale, handles water chemistry well, and needs fewer wall cuts, while Type-L copper is rigid and UV-resistant for exposed exterior risers. Your plumber will help you weigh both for your home."
+    },
+    {
+      "q": "What affects whole-house repiping cost in Phoenix?",
+      "a": "House repiping cost depends on bathroom and fixture count, home layout and bathroom count, PEX versus copper material, whether under-slab lines are abandoned overhead, new shutoff valves, and drywall patching scope. Your plumber provides a detailed walk-through and pricing breakdown before work starts."
+    },
+    {
+      "q": "Why do insurance companies flag galvanized or polybutylene pipes?",
+      "a": "Insurers view aging galvanized steel and gray polybutylene piping as higher water-damage risks because galvanized lines rust from the inside out and polybutylene fittings can split unexpectedly. Replacing them with modern PEX or Type-L copper often resolves insurance underwriting concerns."
     },
     {
       "q": "Will repiping fix low water pressure in my showers?",
@@ -173,7 +214,7 @@
     },
     {
       "q": "Can I stay in my house while repiping is underway?",
-      "a": "In most cases yes. Water service is temporarily shut off during active connection windows and restored between stages when possible so daily routines stay manageable throughout the project. Call us to discuss your household schedule and home floor-plan layout directly."
+      "a": "In most cases yes. Water service is temporarily shut off during active connection windows and restored between stages when possible so daily routines stay manageable throughout the project. Call our dispatch line to discuss your household schedule and floor plan."
     }
   ],
   "related": {
@@ -182,6 +223,8 @@
       "slab-leak-repair",
       "leak-detection",
       "water-line-repair",
+      "pipe-repair",
+      "burst-pipe-repair",
       "water-softener-installation"
     ],
     "inBodyLinks": [
@@ -191,17 +234,30 @@
         "slug": "slab-leak-repair"
       },
       {
+        "sentence": "Not sure where hidden moisture or pressure loss is coming from? Start with",
+        "anchorText": "Leak Detection in Phoenix",
+        "slug": "leak-detection"
+      },
+      {
+        "sentence": "Need an underground main supply line from the meter fixed? View",
+        "anchorText": "Water Line Repair in Phoenix",
+        "slug": "water-line-repair"
+      },
+      {
         "sentence": "Protect new supply piping from Valley minerals with",
         "anchorText": "Water Softener Installation in Phoenix",
         "slug": "water-softener-installation"
       }
+    ],
+    "guides": [
+      "what-is-hard-water-phoenix"
     ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
       "src": "/img/services/repiping-service.jpg",
-      "alt": "Whole-home PEX and copper plumbing manifold with brass quarter-turn shutoff valves installed neatly",
+      "alt": "Cleanly routed PEX water supply manifold and copper transitions during whole-home repiping",
       "width": 1376,
       "height": 768
     }

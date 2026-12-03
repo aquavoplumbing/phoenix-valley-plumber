@@ -17,13 +17,10 @@ export function TrustStrip({ site }: { site: SiteConfig }) {
     {
       key: "roc",
       icon: <ShieldIcon size={24} />,
-      value: `ROC #${site.licensee.rocNumber}`,
+      value: "Licensed AZ Contractor",
       label: (
         <span className={styles.rocLabel}>
-          <span>Arizona licensed contractor</span>
-          {isPlaceholderValue(site.licensee.rocNumber) && isDev ? (
-            <span className="todo-badge">TODO</span>
-          ) : null}
+          <span>Licensed Arizona Plumbing Contractor</span>
         </span>
       ),
     },

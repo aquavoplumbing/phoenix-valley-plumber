@@ -13,12 +13,12 @@
       "repiping cost guide phoenix az"
     ],
     "title": "Phoenix Plumbing Cost Guides | Transparent Pricing Factors",
-    "metaDescription": "Wondering what drives plumbing costs in Phoenix? Explore our honest phoenix plumbing cost guides for water heaters, sewers, softeners & repiping.",
+    "metaDescription": "Wondering what drives plumbing costs in Phoenix? Explore phoenix plumbing cost guides for water heaters, sewers, softeners, and whole-home repiping.",
     "h1": "Phoenix Plumbing Cost Guides"
   },
   "intro": {
-    "answerFirst": "Understanding what drives plumbing repair and installation costs across the Phoenix metropolitan area helps homeowners make informed, confident decisions without high-pressure sales tactics. Our comprehensive phoenix plumbing cost guides explain the real-world factors behind water heater replacements, trenchless sewer repairs, slab leak reroutes, and whole-home repiping projects across Maricopa County.",
-    "support": "We believe in honest, transparent pricing context. While every home's accessibility and pipe age differ, knowing the variables helps you budget wisely."
+    "answerFirst": "Understanding what drives residential plumbing repair and installation costs across the Phoenix metropolitan area helps homeowners make informed, confident decisions without high-pressure sales tactics. These phoenix plumbing cost guides explain the real-world factors behind water heater replacements, trenchless sewer repairs, slab leak reroutes, and whole-home repiping projects across Maricopa County.",
+    "support": "Every home's accessibility, pipe material, and fixture age differ, so knowing the key pricing variables upfront helps you compare quotes and budget wisely."
   },
   "howToChoose": [
     {
@@ -73,8 +73,8 @@
       "a": "Phoenix's extreme water hardness causes rapid calcium scale buildup, shortening water heater lifespans from 15 years down to 8 to 10 years without maintenance. Investing in an ion-exchange water softener protects appliances and fixtures, saving thousands in premature replacement expenses over time."
     },
     {
-      "q": "Do you charge extra for emergency plumbing service on weekends or holidays?",
-      "a": "After-hours, weekend, or holiday emergency service dispatches may carry standard emergency rates to cover on-call technician mobilization. However, our licensed technicians always explain diagnostic findings, cost drivers, and review all scope options with you clearly before any repair work commences."
+      "q": "How do participating plumbers present project pricing before starting?",
+      "a": "Participating licensed plumbers inspect the plumbing issue on site, explain the specific diagnostic findings and cost drivers, and review all repair or replacement options clearly before any work begins. Standard dispatch hours run Monday through Friday from 7:00 AM to 7:00 PM and Saturday from 8:00 AM to 5:00 PM."
     },
     {
       "q": "Why do estimates differ between whole-home repiping and spot leak repair?",
@@ -99,6 +99,13 @@
       "leak-detection-repair",
       "water-treatment"
     ],
+    "guides": [
+      "water-heater-replacement-cost",
+      "sewer-line-replacement-cost",
+      "slab-leak-repair-cost",
+      "toilet-installation-cost",
+      "water-softener-installation-cost"
+    ],
     "inBodyLinks": [
       {
         "sentence": "To understand cost variables for replacing your home's water heater, see",
@@ -112,13 +119,5 @@
       }
     ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/residential-plumbing.jpg",
-      "alt": "Transparent plumbing cost estimates and price guides for Phoenix homeowners",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

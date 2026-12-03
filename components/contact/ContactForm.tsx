@@ -268,7 +268,7 @@ export function ContactForm({
             inputMode="tel"
             required
             autoComplete="tel"
-            placeholder="(602) 555-0199"
+            placeholder="Your phone number"
             onFocus={handleFieldFocus}
             className={`${styles.input} ${errors.phone ? styles.inputError : ""}`}
             aria-describedby={errors.phone ? "contact-phone-error" : undefined}

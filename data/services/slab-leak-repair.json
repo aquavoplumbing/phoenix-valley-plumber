@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "high",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "phoenix slab leak repair",
     "secondaryKeywords": [
+      "slab leak repair phoenix",
       "slab leak detection",
       "slab leak detection phoenix az",
-      "slab leak repair phoenix",
-      "water leak under concrete slab phoenix",
-      "hot water slab leak phoenix",
-      "slab leak detection near me"
+      "phoenix slab leak detection",
+      "slab leak detection and repair",
+      "concrete slab leak detection",
+      "slab leak detection services",
+      "water leak under concrete slab phoenix"
     ],
-    "title": "Phoenix Slab Leak Repair | Spot, Reroute & Repipe",
-    "metaDescription": "Warm floors or water seeping through tile? Call for phoenix slab leak repair with pinpoint locating and honest spot-repair, reroute, or repipe options.",
+    "title": "Phoenix Slab Leak Repair | Detection, Reroute & Repipe",
+    "metaDescription": "Warm floors or water seeping through tile? Call for phoenix slab leak repair with concrete slab leak detection and spot-repair, reroute, or repipe options.",
     "h1": "Phoenix Slab Leak Repair"
   },
   "intro": {
-    "answerFirst": "If you feel an unexplained warm spot on your tile, hear water running beneath the floor, or see moisture wicking up baseboards, call for phoenix slab leak repair before sub-slab erosion undermines your flooring or foundation. Because every slab layout is different, we pinpoint the leaking line first and walk you through targeted spot repair, overhead rerouting, or repiping options. Call us right away.",
-    "support": "Shutting off the water heater cold supply or main house valve slows damage while you wait for diagnostics. Our non-invasive slab leak detection locates under-foundation hot and cold line leaks accurately before any repair begins."
+    "answerFirst": "If you feel an unexplained warm spot on your tile, hear water running beneath the floor, or see moisture wicking up baseboards, call for phoenix slab leak repair before sub-slab erosion undermines your flooring or foundation. Our dispatch line connects you with an independent licensed plumber who pinpoints the leaking line first and walks you through spot repair, overhead rerouting, or repiping options.",
+    "support": "Shutting off the water heater cold supply or main house valve slows damage while you wait for diagnostics. Non-invasive slab leak detection locates under-foundation hot and cold line leaks accurately before any repair begins."
   },
   "emergency": {
     "heading": "Water surfacing from your slab? Take these steps first.",
@@ -39,8 +41,8 @@
         "text": "Lift area rugs and move wood furniture off damp tile or laminate to prevent staining and warping."
       },
       {
-        "title": "Call our licensed plumbing team",
-        "text": "Tell us which room feels warm or damp and whether shutting off the hot side stopped the meter."
+        "title": "Call our dispatch line",
+        "text": "Tell us which room feels warm or damp and whether shutting off the hot side stopped the street meter."
       }
     ]
   },
@@ -74,18 +76,33 @@
       "title": "New foundation cracks or mildew odor",
       "text": "Long-running leaks saturate soil beneath the slab, encouraging musty odors and uneven settling.",
       "icon": "house"
+    },
+    {
+      "title": "Water meter spins with taps off",
+      "text": "If the low-flow dial keeps turning when all fixtures and irrigation are off, pressurized water is escaping.",
+      "icon": "pipe"
+    },
+    {
+      "title": "Water heater cycles continuously",
+      "text": "A hot-water slab leak drains heated water constantly, keeping the burner or elements running nonstop.",
+      "icon": "heater"
     }
   ],
   "methods": [
     {
+      "title": "Concrete Slab Leak Detection",
+      "whenItFits": "Confirming the exact hot or cold line and leak point before touching flooring",
+      "text": "Using acoustic ground microphones, thermal imaging, and line isolation testing, your plumber pinpoints the under-slab break non-invasively so repairs stay targeted."
+    },
+    {
       "title": "Direct Spot Slab Repair",
       "whenItFits": "Single isolated leak on otherwise sound piping in an accessible spot",
-      "text": "We open a focused section of concrete directly above the pinpointed leak, replace the damaged pipe segment, pressure-test the repair, and patch the concrete."
+      "text": "Your plumber opens a focused section of concrete directly above the pinpointed leak, replaces the damaged pipe segment, pressure-tests the repair, and patches the concrete."
     },
     {
       "title": "Overhead PEX Pipe Reroute",
       "whenItFits": "Abandoning a failing under-slab line by routing new piping cleanly overhead",
-      "text": "Instead of jackhammering finished tile or post-tension concrete, we cap the leaking sub-slab branch at both ends and run a new PEX line through the attic and walls."
+      "text": "Instead of jackhammering finished tile or post-tension concrete, your plumber caps the leaking sub-slab branch at both ends and runs a new PEX line through the attic and walls."
     },
     {
       "title": "Whole-Home Repiping",
@@ -128,18 +145,30 @@
       }
     ]
   },
+  "diy": {
+    "canTry": [
+      "Close the water heater cold supply valve to see if the street meter stops.",
+      "Touch tile floors barefoot to map any unusually warm spots.",
+      "Move rugs and wood furniture off damp grout or swelling baseboards."
+    ],
+    "callWhen": [
+      "The street meter keeps spinning with all indoor and outdoor taps off.",
+      "Water is seeping through tile grout or wicking up drywall.",
+      "You suspect a leak under a post-tensioned concrete slab."
+    ]
+  },
   "process": [
     {
       "title": "Call and isolate the line",
-      "text": "Tell us what you are seeing and we will help you shut off the right valve to limit water loss."
+      "text": "Tell our dispatch team what you see and get practical shutoff guidance to limit water loss."
     },
     {
       "title": "Pinpoint location & slab type",
-      "text": "A licensed plumber locates the leak, checks whether your slab is post-tension, and evaluates pipe condition."
+      "text": "An independent licensed plumber locates the leak, checks if your slab is post-tension, and evaluates pipe condition."
     },
     {
       "title": "Choose the right fix",
-      "text": "We compare spot repair, reroute, and repipe clearly, and tell you what to expect when you call."
+      "text": "Your plumber compares spot repair, reroute, and repipe clearly and reviews scope before work begins."
     }
   ],
   "phoenixAngle": {
@@ -156,7 +185,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Slab leak repair pricing depends on whether we open the concrete for a spot fix or reroute lines overhead, as well as flooring and drywall access.",
+    "intro": "Slab leak detection and repair pricing depends on whether the plumber opens concrete or reroutes lines overhead.",
     "factors": [
       {
         "title": "Repair method chosen",
@@ -173,10 +202,18 @@
       {
         "title": "Flooring and drywall restoration",
         "text": "Plumbing repairs cover pipe work and concrete patching; matching custom tile or drywall painting is scoped separately."
+      },
+      {
+        "title": "Locating & pressure-testing scope",
+        "text": "Multi-zone acoustic, thermal, or tracer-gas locating adds diagnostic steps before repair work starts."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "How do plumbers find a leak under a concrete slab without breaking the floor?",
+      "a": "Independent plumbers use non-invasive concrete slab leak detection tools—including acoustic ground microphones, thermal imaging cameras, and line pressure isolation—to pinpoint the exact hot or cold pipe break beneath your finished flooring before any concrete slab or interior drywall is opened."
+    },
     {
       "q": "Should I do a slab leak spot repair or reroute the pipe?",
       "a": "If the home is newer and the leak was caused by an isolated defect, a spot repair can be practical. However, if your copper pipes are aging or you have expensive tile or a post-tension slab, rerouting the line overhead avoids breaking concrete and removes that pipe from the soil."
@@ -191,7 +228,11 @@
     },
     {
       "q": "Will homeowner insurance cover a slab leak?",
-      "a": "Policies vary widely—some cover the cost of accessing and repairing water damage while excluding the pipe repair itself. We provide clear written documentation of where the leak was located and what plumbing work was performed for your homeowner insurance records."
+      "a": "Policies vary widely—some cover the cost of accessing and repairing water damage while excluding the pipe repair itself. Your plumber provides clear written documentation of where the leak was located and what plumbing work was performed for your insurance records."
+    },
+    {
+      "q": "What affects slab leak detection and repair cost in Phoenix?",
+      "a": "Final cost depends on whether you choose a concrete spot fix, an overhead PEX reroute, or a full repipe, plus slab type, attic clearance, and locating steps. Your plumber explains the diagnostic findings and pricing factors clearly before starting work."
     },
     {
       "q": "Why should I act quickly on a suspected slab leak?",
@@ -199,7 +240,7 @@
     },
     {
       "q": "If I already had one slab leak, will I get another?",
-      "a": "Often yes, if the original copper lines beneath the slab are the same age and exposed to the same soil and water conditions. If you have had more than one slab leak, ask us about whole-home overhead copper or PEX repiping."
+      "a": "Often yes, if the original copper lines beneath the slab are the same age and exposed to the same soil and water conditions. If you have had more than one slab leak, ask your plumber about whole-home overhead copper or PEX repiping."
     }
   ],
   "related": {
@@ -208,6 +249,8 @@
       "leak-detection",
       "repiping",
       "water-line-repair",
+      "burst-pipe-repair",
+      "pipe-repair",
       "emergency-plumber"
     ],
     "costGuide": "slab-leak-repair-cost",
@@ -221,6 +264,16 @@
         "sentence": "Had multiple slab leaks in older copper piping? Consider",
         "anchorText": "Whole-Home Repiping in Phoenix, AZ",
         "slug": "repiping"
+      },
+      {
+        "sentence": "If the meter spins with the house valve shut, see",
+        "anchorText": "Water Line Repair in Phoenix",
+        "slug": "water-line-repair"
+      },
+      {
+        "sentence": "Dealing with active indoor flooding right now? Call for",
+        "anchorText": "Emergency Plumber in Phoenix",
+        "slug": "emergency-plumber"
       }
     ],
     "guides": [
@@ -230,8 +283,8 @@
   "claimsUsed": [],
   "images": {
     "hero": {
-      "src": "/img/services/leak-detection-service.jpg",
-      "alt": "Technician pinpointing an under-slab water leak non-invasively on ceramic tile in Phoenix, AZ",
+      "src": "/img/blog/signs-of-a-slab-leak-hero-16x9.webp",
+      "alt": "Acoustic and moisture detection check for an under-slab residential water leak",
       "width": 1376,
       "height": 768
     }

@@ -8,19 +8,20 @@
     "primaryKeyword": "sewer line cleaning phoenix",
     "secondaryKeywords": [
       "sewer line cleaning service",
-      "sewer line drain cleaning",
-      "sewer cleaning phoenix az",
-      "main sewer line cleanout phoenix",
-      "sewer root removal phoenix",
-      "sewer pipe cleaning service phoenix"
+      "main sewer line cleaning",
+      "sewer line cleaning cost",
+      "sewer line cleaning services",
+      "plumber sewer line cleaning",
+      "sewer line drain cleaning phoenix",
+      "main line sewer cleaning"
     ],
     "title": "Sewer Line Cleaning Phoenix, AZ | Clear Roots & Sludge Fast",
     "metaDescription": "Gurgling drains or sewer odors in your yard? Call for sewer line cleaning Phoenix homeowners trust to clear stubborn tree roots and restore steady flow.",
     "h1": "Sewer Line Cleaning in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Over months and years, your home's main underground sewer pipe collects cooking grease, toilet paper, invasive desert tree roots, and hardened mineral scale. Professional sewer line cleaning Phoenix homeowners depend on clears the full diameter of underground lateral pipes before an emergency whole-house backup occurs. We utilize heavy motorized root cutters and hydro jetting through exterior cleanouts to restore unobstructed sewer flow.",
-    "support": "Routine preventive sewer cleaning removes invasive roots while they are still thin, preventing costly pipe fractures or basement and yard overflows. Our sewer line cleaning service handles main sewer line drain cleaning and root removal across Phoenix."
+    "answerFirst": "Over months and years, your home's main underground sewer pipe collects cooking grease, toilet paper, invasive desert tree roots, and hardened mineral scale. Professional sewer line cleaning Phoenix homeowners depend on clears the full diameter of underground lateral pipes before an emergency whole-house backup occurs. Participating licensed plumbers utilize heavy motorized root cutters and hydro jetting through exterior cleanouts to restore unobstructed sewer flow.",
+    "support": "Routine preventive sewer cleaning removes invasive roots while they are still thin, preventing costly pipe fractures or yard overflows. Sewer line cleaning service covers main sewer line cleaning, root removal, and camera verification across Phoenix."
   },
   "emergency": {
     "heading": "Sewage backing up into ground-floor fixtures? Stop water now.",
@@ -39,7 +40,7 @@
         "text": "Check if wastewater is weeping out around your yard cleanout cap, indicating the blockage is outside the home's foundation."
       },
       {
-        "title": "Call our Phoenix sewer team",
+        "title": "Call to connect with a Phoenix sewer plumber",
         "text": "Describe your home's age, whether you have mature trees near the sewer run, and which fixtures are showing symptoms."
       }
     ]
@@ -80,7 +81,7 @@
     {
       "title": "Mechanical Root Cutting & Snaking",
       "whenItFits": "The most common and effective first-line method for chewing through invasive ficus, mesquite, and palm root masses.",
-      "text": "We deploy heavy sectional cable machines with specialized expanding steel blades that slice tree roots flush against internal pipe walls."
+      "text": "Your plumber deploys heavy sectional cable machines with specialized expanding steel blades that slice tree roots flush against internal pipe walls."
     },
     {
       "title": "High-Pressure Hydro Jetting",
@@ -90,7 +91,7 @@
     {
       "title": "Post-Cleaning Video Camera Inspection",
       "whenItFits": "Included after cleaning to verify the pipe is completely open and assess whether structural repairs or relining are necessary.",
-      "text": "After clearing the obstruction, we insert an optical color camera to inspect the cleared pipe walls, check joints, and document pipe condition."
+      "text": "After clearing the obstruction, technicians insert an optical color camera to inspect the cleared pipe walls, check joints, and document pipe condition."
     }
   ],
   "diy": {
@@ -117,7 +118,7 @@
     },
     {
       "title": "Camera inspect & confirm clear flow",
-      "text": "We scope the line to verify all roots are cleared and provide clear video footage of your pipe walls."
+      "text": "Your plumber scopes the line to verify all roots are cleared and provides clear video footage of your pipe walls."
     }
   ],
   "phoenixAngle": {
@@ -151,10 +152,18 @@
       {
         "title": "Hydro jetting vs. mechanical snaking",
         "text": "Hydro jetting scours 100% of internal pipe scale and grease using specialized trailer-mounted pump machinery."
+      },
+      {
+        "title": "Post-cleaning camera inspection scope",
+        "text": "Adding a recorded sewer camera inspection after clearing roots documents joint offsets or cracks for future planning."
       }
     ]
   },
   "faqs": [
+    {
+      "q": "What affects sewer line cleaning cost in Phoenix?",
+      "a": "Sewer line cleaning cost depends on exterior cleanout access versus pulling a toilet or roof venting, total lateral length to the city main, tree root density, and whether hydro jetting or post-cleaning camera inspection is needed. Your plumber explains the scope before starting."
+    },
     {
       "q": "How often should a residential sewer line be professionally cleaned in Phoenix?",
       "a": "For newer homes with seamless PVC sewer lines, cleaning is typically only needed if an accidental foreign object blockage occurs. However, for older homes with clay tile or cast-iron lines and mature desert trees, having the lateral cleaned every one to two years prevents sudden sewage backups."
@@ -193,6 +202,7 @@
       "trenchless-sewer-repair",
       "hydro-jetting"
     ],
+    "costGuide": "sewer-line-replacement-cost",
     "inBodyLinks": [
       {
         "sentence": "If camera inspection reveals cracked or collapsed underground pipe sections, see",
@@ -203,16 +213,13 @@
         "sentence": "To verify pipe condition and locate deep root intrusions visually, schedule a",
         "anchorText": "Sewer Camera Inspection in Phoenix",
         "slug": "sewer-camera-inspection"
+      },
+      {
+        "sentence": "Want to stop recurring tree root regrowth without digging up your yard? Explore",
+        "anchorText": "Trenchless Sewer Repair in Phoenix, AZ",
+        "slug": "trenchless-sewer-repair"
       }
     ]
   },
-  "claimsUsed": [],
-  "images": {
-    "hero": {
-      "src": "/img/services/sewer-line-repair.jpg",
-      "alt": "Professional sewer line cleaning and descaling equipment operating at a residential cleanout",
-      "width": 1376,
-      "height": 768
-    }
-  }
+  "claimsUsed": []
 }

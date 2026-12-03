@@ -3,24 +3,26 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-02",
   "seo": {
     "primaryKeyword": "sewer camera inspection phoenix",
     "secondaryKeywords": [
-      "sewer inspection camera",
-      "camera inspection plumbing phoenix az",
-      "sewer scope phoenix",
-      "video pipe inspection phoenix",
-      "homebuyer sewer inspection phoenix",
-      "sewer camera inspection near me"
+      "sewer camera inspection phoenix az",
+      "sewer camera inspection",
+      "sewer line camera inspection",
+      "sewer line camera inspection cost",
+      "sewer camera inspection cost",
+      "sewer camera inspection services",
+      "sewer pipe camera inspection",
+      "sewer inspection camera with locator"
     ],
-    "title": "Sewer Camera Inspection Phoenix, AZ | See Inside",
-    "metaDescription": "Recurring clogs or buying an older Phoenix home? Call for sewer camera inspection Phoenix homeowners use to see inside pipes before paying to dig.",
+    "title": "Sewer Camera Inspection Phoenix, AZ | Video & Locator",
+    "metaDescription": "Recurring clogs or buying an older Phoenix home? Call for sewer camera inspection Phoenix homeowners use for live video, pipe locating, and cost clarity.",
     "h1": "Sewer Camera Inspection in Phoenix, AZ"
   },
   "intro": {
-    "answerFirst": "Before paying to dig up your yard or gamble on another quick snake job, a sewer camera inspection Phoenix homeowners schedule shows you the exact condition of your underground drain and sewer lines in real time. A waterproof fiber-optic camera travels from your cleanout to the city tap, revealing roots, cracks, scale, or bellies—and marking their depth above ground. Call us to book a camera scope.",
-    "support": "Ideal for recurring main-line clogs, pre-purchase home inspections, and verifying pipe condition before hydro jetting or relining."
+    "answerFirst": "Before paying to dig up your yard or gamble on another quick snake job, a sewer camera inspection Phoenix homeowners schedule shows you the exact condition of your underground drain and sewer lines in real time. Call our dispatch line to connect with an independent licensed plumber who sends a waterproof fiber-optic camera from your cleanout to the city tap, revealing roots, cracks, scale, or bellies.",
+    "support": "Sewer camera inspection services are ideal for recurring main-line clogs, pre-purchase home inspections, and verifying pipe condition before hydro jetting or relining."
   },
   "symptoms": [
     {
@@ -40,7 +42,7 @@
     },
     {
       "title": "Locating a buried cleanout or break",
-      "text": "A built-in sonde transmitter lets us mark the pipe path and depth accurately on your yard surface.",
+      "text": "A built-in sonde transmitter lets your plumber mark the pipe path and depth accurately on your yard surface.",
       "icon": "gauge"
     },
     {
@@ -52,37 +54,64 @@
       "title": "Lost ring or solid object in drain",
       "text": "A camera look can confirm whether a dropped item is resting in a trap or has washed down the main.",
       "icon": "drain"
+    },
+    {
+      "title": "Yard sewer odors or soggy patches",
+      "text": "Pinpoint separated joints or hairline cracks leaking wastewater beneath desert gravel or lawn.",
+      "icon": "droplet"
+    },
+    {
+      "title": "Verifying pipe safety before jetting",
+      "text": "Confirming pipe integrity before high-pressure hydro jetting prevents stressing brittle clay or pitted cast iron.",
+      "icon": "jet"
     }
   ],
   "methods": [
     {
       "title": "Live Fiber-Optic Video Scope",
       "whenItFits": "Diagnosing main sewer laterals, branch lines, and under-slab drains",
-      "text": "We push a flexible, self-leveling camera head through an exterior cleanout, toilet flange, or roof vent so you can watch the live monitor and see pipe material, joints, and obstructions firsthand."
+      "text": "Your plumber pushes a flexible, self-leveling camera head through an exterior cleanout, toilet flange, or roof vent so you can watch the live monitor and see pipe material, joints, and obstructions firsthand."
     },
     {
       "title": "Electronic Pipe Path & Depth Locating",
       "whenItFits": "Marking exact dig spots or mapping underground lines before landscaping or pool work",
-      "text": "Using a handheld surface receiver tuned to the camera's sonde beacon, we pinpoint where the pipe runs and how deep it sits—avoiding guesswork and unnecessary trenching."
+      "text": "Using a handheld surface receiver tuned to the camera's sonde beacon, your plumber pinpoints where the pipe runs and how deep it sits—avoiding guesswork and unnecessary trenching."
+    },
+    {
+      "title": "Pre-Purchase Homebuyer Sewer Scope",
+      "whenItFits": "Real estate inspection periods on older Valley homes or properties with mature trees",
+      "text": "A dedicated sewer line camera inspection checks the buried lateral from the house foundation to the municipal tap, giving buyers clear visual evidence before closing."
     },
     {
       "title": "Recorded Footage & Clear Next Steps",
       "whenItFits": "Homebuyer negotiations, insurance documentation, or comparing repair quotes",
-      "text": "You can review the findings directly with our plumber and use the recorded video to make informed decisions about cleaning, spot repair, or trenchless lining."
+      "text": "You can review the findings directly with your plumber and use the recorded video to make informed decisions about cleaning, spot repair, or trenchless lining."
     }
   ],
+  "diy": {
+    "canTry": [
+      "Look along exterior foundation walls or front landscaping for a capped 3- or 4-inch cleanout.",
+      "Note your home's build decade and any past rooter or backup history.",
+      "Run minimal water if a backup is active so the lens is not submerged."
+    ],
+    "callWhen": [
+      "Multiple drains back up or gurgle repeatedly even after snaking.",
+      "You are under contract on an older Phoenix home and need a pre-purchase scope.",
+      "You want exact depth and path markings before building a patio or pool."
+    ]
+  },
   "process": [
     {
       "title": "Call to schedule a scope",
-      "text": "Let us know if you are experiencing clogs or buying a home and whether an exterior cleanout is visible."
+      "text": "Tell our dispatch team if you are experiencing clogs or buying a home and whether an exterior cleanout is visible."
     },
     {
       "title": "Clear view & live inspection",
-      "text": "Your plumber feeds the camera through the lateral, notes any standing water, roots, or cracks, and locates trouble spots."
+      "text": "An independent licensed plumber feeds the camera through the lateral, notes standing water, roots, or cracks, and locates trouble spots."
     },
     {
       "title": "Review footage & options",
-      "text": "We walk you through what the camera showed—whether the line is healthy or needs jetting, spot repair, or relining."
+      "text": "Your plumber walks you through what the camera showed—whether the line is healthy or needs jetting, spot repair, or relining."
     }
   ],
   "phoenixAngle": {
@@ -99,7 +128,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Camera inspection pricing depends on cleanout access, whether the line needs clearing first so the camera can see, and locating needs.",
+    "intro": "Sewer camera inspection cost depends on cleanout access, pre-scope clearing, and surface locating needs.",
     "factors": [
       {
         "title": "Cleanout accessibility",
@@ -116,6 +145,10 @@
       {
         "title": "Line length and multiple branches",
         "text": "Scoping a single main lateral differs from inspecting multiple under-slab branch lines."
+      },
+      {
+        "title": "Standalone scope vs. paired service",
+        "text": "Booking a standalone inspection differs from pairing a camera check with hydro jetting or sewer repair."
       }
     ]
   },
@@ -125,12 +158,16 @@
       "a": "A camera scope reveals pipe material, tree root intrusion, cracked or collapsed sections, offset joints, heavy grease or hard-water scale, and low bellies where standing water collects. It also confirms whether the entire buried line is clean and structurally sound."
     },
     {
-      "q": "Should I get a sewer camera inspection before buying a Phoenix house?",
-      "a": "Yes, especially on homes more than twenty years old or properties with mature trees near the front yard. Standard home inspections only run fixtures briefly; a sewer scope checks the buried pipe between the house foundation and the street main."
+      "q": "Is a sewer camera inspection worth it before buying a Phoenix house?",
+      "a": "Yes, especially on homes more than twenty years old or properties with mature trees near the front yard. Standard home inspections only run fixtures briefly; a sewer scope checks the buried pipe between the house foundation and the street main before closing."
+    },
+    {
+      "q": "What affects sewer line camera inspection cost in Phoenix?",
+      "a": "Sewer camera inspection cost depends on whether an exterior cleanout is accessible or a toilet must be pulled, whether standing water requires pre-clearing, line length, and whether surface sonde locating is needed. Your plumber explains the exact scope before starting."
     },
     {
       "q": "Can a camera scope work if my drain is currently backed up?",
-      "a": "If the pipe is completely underwater or packed with sewage, the camera lens cannot see clearly through murky water. In that case, we clear the blockage first so the camera can travel cleanly and show the true condition of pipe walls."
+      "a": "If the pipe is completely underwater or packed with sewage, the camera lens cannot see clearly through murky water. In that case, your plumber clears the blockage first so the camera can travel cleanly and show the true condition of pipe walls."
     },
     {
       "q": "What can I do with the sewer camera footage?",
@@ -150,12 +187,15 @@
     "siblings": [
       "sewer-line-repair",
       "trenchless-sewer-repair",
+      "sewer-line-replacement",
+      "sewer-line-cleaning",
       "hydro-jetting",
       "drain-cleaning"
     ],
+    "costGuide": "sewer-line-replacement-cost",
     "inBodyLinks": [
       {
-        "sentence": "If the camera spots heavy grease or scale, we can clear it with",
+        "sentence": "If the camera spots heavy grease or scale, clear it with",
         "anchorText": "Hydro Jetting in Phoenix",
         "slug": "hydro-jetting"
       },
@@ -163,14 +203,27 @@
         "sentence": "If the footage shows cracked joints under a driveway, explore",
         "anchorText": "Trenchless Sewer Repair in Phoenix, AZ",
         "slug": "trenchless-sewer-repair"
+      },
+      {
+        "sentence": "Need an open-trench spot fix or slope correction? See",
+        "anchorText": "Sewer Line Repair in Phoenix",
+        "slug": "sewer-line-repair"
+      },
+      {
+        "sentence": "Looking for a whole-house supply and fixture checkup too? View",
+        "anchorText": "Plumbing Inspection in Phoenix",
+        "slug": "plumbing-inspection"
       }
+    ],
+    "guides": [
+      "trenchless-vs-traditional-sewer-repair"
     ]
   },
   "claimsUsed": [],
   "images": {
     "hero": {
       "src": "/img/services/sewer-line-repair.jpg",
-      "alt": "Plumber viewing live pipe footage on a sewer camera monitor next to a residential cleanout in Phoenix",
+      "alt": "Sewer camera inspection monitor displaying live video from inside an underground drain pipe",
       "width": 1376,
       "height": 768
     }

@@ -3,28 +3,31 @@
   "type": "service",
   "status": "published",
   "urgency": "low",
+  "updatedAt": "2026-12-02",
   "seo": {
-    "title": "Faucet Repair Phoenix, AZ | Drips & Valves",
-    "metaDescription": "Dripping faucets, leaking cartridges, and worn valves fixed cleanly with faucet repair phoenix homeowners trust. Call a licensed plumber today.",
+    "title": "Faucet Repair Phoenix, AZ | Kitchen, Bath & Outdoor",
+    "metaDescription": "Dripping faucets, leaking cartridges, and worn valves fixed cleanly with faucet repair Phoenix homeowners trust—kitchen, bath, shower, and outdoor taps.",
     "h1": "Faucet Repair in Phoenix, AZ",
     "primaryKeyword": "faucet repair phoenix",
     "secondaryKeywords": [
       "faucet repair phoenix az",
+      "phoenix faucet repair",
+      "faucet leak repair phoenix",
+      "faucet repair",
       "shower faucet repair",
       "outdoor faucet repair",
       "bathtub faucet repair",
-      "faucet repair services",
-      "faucet repair near me"
+      "kitchen sink faucet repair"
     ]
   },
   "intro": {
-    "answerFirst": "Need reliable faucet repair in Phoenix? A steady drip, stiff handle, or leak around the spout base usually means a worn ceramic cartridge, O-ring, or mineral-clogged aerator. Our licensed Arizona plumbers diagnose kitchen, bathroom, tub, and outdoor hose-bib leaks, replace corroded angle stops, and restore smooth, drip-free water control without damaging your countertops or tile.",
-    "support": "Call directly to describe which faucet is dripping or leaking—we carry common cartridges and quarter-turn shutoff valves. Our faucet repair services cover kitchen, bathroom, shower faucet repair, bathtub faucet repair, and outdoor faucet repair."
+    "answerFirst": "Need reliable faucet repair Phoenix homeowners can trust? A steady drip, stiff handle, or leak around the spout base usually means a worn ceramic cartridge, O-ring, or mineral-clogged aerator. Call our dispatch line to connect with an independent licensed Arizona plumber who diagnoses kitchen, bathroom, tub, and outdoor hose-bib leaks, replaces corroded angle stops, and restores drip-free control.",
+    "support": "Call directly to describe which faucet is dripping or leaking. Connected faucet repair services cover kitchen sink faucet repair, shower faucet repair, bathtub faucet repair, and outdoor faucet repair."
   },
   "images": {
     "hero": {
-      "src": "/img/services/kitchen-bath-plumbing.jpg",
-      "alt": "Licensed plumber servicing a residential bathroom supply valve and fixture in Phoenix, AZ",
+      "src": "/img/services/faucet-fixture-service.jpg",
+      "alt": "Matte black gooseneck kitchen faucet running into a stainless steel sink",
       "width": 1376,
       "height": 768
     }
@@ -59,28 +62,38 @@
       "icon": "faucet",
       "title": "Leaking Exterior Hose Bib",
       "text": "Outdoor spigots drip from the packing nut or vacuum breaker after watering desert plants."
+    },
+    {
+      "icon": "pipe",
+      "title": "Dripping Pull-Down Sprayer Hose",
+      "text": "Worn quick-connects or braided pull-out hoses drip inside the kitchen sink cabinet during use."
+    },
+    {
+      "icon": "siren",
+      "title": "Tub Spout Diverter Spraying",
+      "text": "Water keeps pouring from the bathtub spout while the shower is engaged, wasting hot water."
     }
   ],
   "methods": [
     {
       "title": "Cartridge, Stem & Seal Rebuild",
       "whenItFits": "Quality faucets with intact finish and body",
-      "text": "We shut off the local supply, pull mineral-seized cartridges or rubber seats, clean the valve body, and install manufacturer-matched seals to stop drips cleanly."
+      "text": "Your plumber shuts off the local supply, pulls mineral-seized cartridges or rubber seats, cleans the valve body, and installs manufacturer-matched seals to stop drips cleanly."
     },
     {
       "title": "Angle Stop & Supply Line Upgrade",
       "whenItFits": "Seized under-sink valves or braided hose wear",
-      "text": "Older multi-turn compression stops often fail when touched; we replace them with quarter-turn ball valves and fresh braided stainless supply lines."
+      "text": "Older multi-turn compression stops often fail when touched; a licensed plumber replaces them with quarter-turn ball valves and fresh braided stainless supply lines."
     },
     {
       "title": "Shower Valve & Trim Service",
       "whenItFits": "Tub/shower mixers with drips or temperature spikes",
-      "text": "We extract stuck pressure-balancing cartridges safely without twisting copper pipes inside your tiled wall and verify scald-guard calibration."
+      "text": "Your plumber extracts stuck pressure-balancing cartridges safely without twisting copper pipes inside your tiled wall and verifies scald-guard calibration."
     },
     {
       "title": "New Faucet Installation",
       "whenItFits": "Corroded bodies or outdated pull-out sprayers",
-      "text": "When the brass housing is pitted or parts are discontinued, we mount your replacement kitchen, bath, or utility faucet and pressure-test every joint."
+      "text": "When the brass housing is pitted or parts are discontinued, your plumber mounts a replacement kitchen, bath, or utility faucet and pressure-tests every joint."
     }
   ],
   "diy": {
@@ -99,15 +112,15 @@
   "process": [
     {
       "title": "Call with fixture details",
-      "text": "Tell us which sink, shower, or outdoor spigot is leaking and whether the under-sink valve shuts off."
+      "text": "Tell our dispatch team which sink, shower, or outdoor spigot is leaking and whether the under-sink valve shuts off."
     },
     {
       "title": "Inspect cartridge & shutoffs",
-      "text": "A licensed plumber identifies the valve type, checks water pressure, and reviews repair vs. replacement."
+      "text": "An independent licensed plumber identifies the valve type, checks water pressure, and reviews repair vs. replacement."
     },
     {
       "title": "Rebuild or swap & test",
-      "text": "We install fresh seals or your new fixture and check every under-sink joint for dry operation."
+      "text": "Your plumber installs fresh seals or your new fixture and checks every under-sink joint for dry operation."
     }
   ],
   "phoenixAngle": {
@@ -124,7 +137,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Faucet repair pricing depends on whether a cartridge rebuild solves the leak, whether under-sink valves need updating, and fixture access.",
+    "intro": "Faucet repair pricing depends on whether a cartridge rebuild solves the leak, valve condition, and fixture access.",
     "factors": [
       {
         "title": "Cartridge rebuild vs. full faucet swap",
@@ -141,6 +154,10 @@
       {
         "title": "Under-sink clearance and sink material",
         "text": "Deep apron sinks, disposals, and cramped pedestal basins affect wrench access during mounting."
+      },
+      {
+        "title": "Outdoor hose bib vs. indoor tap",
+        "text": "Rebuilding an outdoor vacuum breaker differs in scope from sweating a split copper wall stub in stucco."
       }
     ]
   },
@@ -154,12 +171,20 @@
       "a": "A hot-only drip points to a worn hot-side stem, rubber seat, or ceramic disc inside a two-handle faucet—or a scored hot port inside a single-handle cartridge. Replacing the worn cartridge or seat assembly stops both water waste and cabinet staining."
     },
     {
+      "q": "Can a plumber fix a leaking bathtub faucet or shower diverter?",
+      "a": "Yes. Dripping tub spouts and stuck diverters usually come from a worn shower mixing cartridge or a corroded diverter gate inside the spout. A licensed plumber can replace the cartridge or install a new diverter spout without damaging surrounding tile."
+    },
+    {
       "q": "Can a plumber fix a leaking outdoor hose bib without breaking stucco?",
-      "a": "In many cases yes. If the leak is at the stem packing nut, handle washer, or vacuum breaker cap, we can rebuild it from outside. If the copper stub itself is split, we discuss the cleanest exterior or garage access."
+      "a": "In many cases yes. If the leak is at the stem packing nut, handle washer, or vacuum breaker cap, your plumber can rebuild it from outside. If the copper stub itself is split, they explain the cleanest exterior or garage access."
     },
     {
       "q": "Why did my shower suddenly lose pressure right after water service work?",
       "a": "Disturbing main shutoff valves or replacing a water heater often dislodges loose mineral scale from older supply pipes, which then packs tightly behind the showerhead screen or inside the mixing cartridge. Cleaning the screen and flushing the valve restores flow."
+    },
+    {
+      "q": "What affects faucet repair cost in Phoenix?",
+      "a": "Faucet repair cost depends on whether a standard cartridge or washer rebuild stops the drip, whether seized under-sink shutoff valves must be upgraded, and how accessible the mounting nuts are beneath deep kitchen sinks or tiled shower walls. Your plumber explains the scope first."
     },
     {
       "q": "Should I replace old under-sink shutoff valves while repairing a faucet?",
@@ -167,18 +192,30 @@
     },
     {
       "q": "Do I need to buy a replacement faucet before calling?",
-      "a": "Not necessarily. If you want us to inspect whether a simple cartridge repair will fix it first, call us before buying a new fixture. If you already purchased a kitchen or bath faucet, we are glad to install it cleanly."
+      "a": "Not necessarily. If you want a plumber to inspect whether a simple cartridge repair will fix it first, call before buying a new fixture. If you already purchased a kitchen or bath faucet, an independent plumber can install it cleanly."
     }
   ],
   "related": {
-    "hub": "services",
+    "hub": "faucets-fixtures",
     "siblings": [
+      "faucet-installation",
+      "shower-valve-replacement",
       "toilet-repair",
       "garbage-disposal-repair",
       "water-softener-installation",
       "leak-detection"
     ],
     "inBodyLinks": [
+      {
+        "sentence": "Ready to upgrade a corroded or outdated sink tap? See",
+        "anchorText": "Faucet Installation in Phoenix",
+        "slug": "faucet-installation"
+      },
+      {
+        "sentence": "Dealing with shower temperature swings or a stuck mixer? Explore",
+        "anchorText": "Shower Valve Replacement in Phoenix",
+        "slug": "shower-valve-replacement"
+      },
       {
         "sentence": "Want to stop chalky mineral scale from wearing out cartridges? See",
         "anchorText": "Water Softener Installation in Phoenix",
@@ -189,6 +226,9 @@
         "anchorText": "Toilet Repair in Phoenix, AZ",
         "slug": "toilet-repair"
       }
+    ],
+    "guides": [
+      "what-is-hard-water-phoenix"
     ]
   },
   "claimsUsed": []

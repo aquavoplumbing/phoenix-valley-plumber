@@ -3,31 +3,56 @@
   "type": "service",
   "status": "published",
   "urgency": "medium",
+  "updatedAt": "2026-12-02",
   "seo": {
-    "title": "Tankless Water Heater Repair Phoenix | Error Codes",
-    "metaDescription": "Need tankless water heater repair phoenix homeowners trust? Licensed Arizona plumbers for error-code diagnostics, sensors, and descaling flushes. Call now.",
+    "title": "Tankless Water Heater Repair Phoenix | Codes & Descaling",
+    "metaDescription": "Need tankless water heater repair phoenix homeowners trust? Call for error-code diagnostics, flow sensors, gas valves, and hard-water descaling flushes.",
     "h1": "Tankless Water Heater Repair in Phoenix, AZ",
     "primaryKeyword": "tankless water heater repair phoenix",
     "secondaryKeywords": [
       "tankless water heater repair phoenix az",
+      "tankless water heater repair",
       "tankless hot water heater repair",
-      "tankless gas water heater repair",
       "commercial tankless water heater repair services",
       "repair tankless water heater",
-      "tankless water heater repair near me"
+      "tankless gas water heater repair",
+      "tankless water heater repair services",
+      "tankless water heater repair cost"
     ]
   },
   "intro": {
-    "answerFirst": "Need fast tankless water heater repair in Phoenix? When an on-demand unit flashes an ignition or flow error code, cycles lukewarm, or shuts down mid-shower, hard-water scale, dirty inlet screens, or a failing flow sensor is often to blame. Our licensed Arizona plumbers troubleshoot gas and electric tankless systems, flush heat exchangers through service valves, and restore steady hot water.",
-    "support": "Call with the brand name and any error code shown on your display so we can tell you what to expect. We handle residential and commercial tankless gas and electric water heater repair across Phoenix."
+    "answerFirst": "Need fast tankless water heater repair phoenix homeowners can rely on? When an on-demand unit flashes an ignition or flow error code, cycles lukewarm, or shuts down mid-shower, hard-water scale, dirty inlet screens, or a failing flow sensor is often to blame. Call our dispatch line to connect with an independent licensed plumber who troubleshoots gas and electric tankless systems and flushes heat exchangers.",
+    "support": "Call with the brand name and any error code shown on your display so we can tell you what to expect. Connected tankless water heater repair services cover residential and commercial tankless gas and electric units."
   },
   "images": {
     "hero": {
-      "src": "/img/services/tankless-water-heater.jpg",
-      "alt": "Wall-mounted tankless water heater with neat copper piping and brass isolation valves in a Phoenix garage",
+      "src": "/img/blog/tankless-water-heater-installation-cost-hero-16x9.webp",
+      "alt": "Tankless water heater unit with service valves and digital temperature controller",
       "width": 1376,
       "height": 768
     }
+  },
+  "emergency": {
+    "heading": "Smell natural gas near your tankless heater? Evacuate immediately.",
+    "gasWarning": true,
+    "steps": [
+      {
+        "title": "Leave the area immediately",
+        "text": "If you smell the rotten-egg odor of natural gas, evacuate the garage, utility room, and home at once. Do not touch light switches, appliances, or electrical breakers."
+      },
+      {
+        "title": "Do not reset or relight the unit",
+        "text": "Never unplug, reset, or toggle a breaker on a gas tankless heater if you smell gas or suspect a gas leak."
+      },
+      {
+        "title": "Call 911 and Southwest Gas from outside",
+        "text": "Once safely outside and away from the building, call 911 and Southwest Gas to shut off and clear the gas hazard."
+      },
+      {
+        "title": "Call a licensed plumber after clearance",
+        "text": "After utility responders confirm the area is safe, call our dispatch line to arrange tankless gas and water heater repair."
+      }
+    ]
   },
   "symptoms": [
     {
@@ -59,34 +84,44 @@
       "icon": "volume",
       "title": "Whistling or Fan Noise",
       "text": "Restricted airflow, dirty burner ports, or scale hotspots cause unusual operational noise."
+    },
+    {
+      "icon": "filter",
+      "title": "Scale Warning or Blocked Condensate",
+      "text": "Condensing tankless models lock out when acidic condensate neutralizers or drain traps plug up."
+    },
+    {
+      "icon": "siren",
+      "title": "Exhaust or Air-Intake Faults",
+      "text": "Desert dust, bird nests, or loose vent couplings trigger airflow pressure switches to shut down the burner."
     }
   ],
   "methods": [
     {
       "title": "Error-Code & Sensor Diagnostics",
       "whenItFits": "Units locking out or cycling cold",
-      "text": "We read fault history, test flow turbines, thermistors, igniters, and flame rods, and verify gas manifold pressure under load."
+      "text": "Your plumber reads fault history, tests flow turbines, thermistors, igniters, and flame rods, and verifies gas manifold pressure under load."
     },
     {
       "title": "Heat-Exchanger Descaling Flush",
       "whenItFits": "Scale buildup from Phoenix hard water",
-      "text": "Using isolation service valves and a circulation pump, we circulate food-grade descaling solution to strip chalky calcium from narrow copper passages."
+      "text": "Using isolation service valves and a circulation pump, a licensed plumber circulates food-grade descaling solution to strip chalky calcium from narrow copper passages."
     },
     {
       "title": "Inlet Filter, Gas & Venting Check",
       "whenItFits": "Low flow or ignition-starvation faults",
-      "text": "We clean debris screens, check condensate drains, and verify combustion air and gas supply volume so the burner fires reliably."
+      "text": "Your plumber cleans debris screens, checks condensate drains, and verifies combustion air and gas supply volume so the burner fires reliably."
     },
     {
       "title": "Isolation Valve Kit & Softener Pairing",
       "whenItFits": "Older installs lacking flush ports",
-      "text": "If your tankless heater was installed without service valves, we can add brass isolation ports and discuss water-softener protection."
+      "text": "If your tankless heater was installed without service valves, plumbers can add brass isolation ports and discuss water-softener protection."
     }
   ],
   "diy": {
     "canTry": [
       "Write down the exact flashing error code on the front display before resetting power.",
-      "Unplug the unit briefly or toggle its breaker only once to see if a temporary power flicker caused the lockout.",
+      "For a non-gas fault code only, unplug the unit briefly or toggle the circuit breaker once. Never reset repeatedly, and never reset if you smell gas.",
       "Check whether the gas shutoff valve beneath the unit is open and other gas appliances work."
     ],
     "callWhen": [
@@ -99,15 +134,15 @@
   "process": [
     {
       "title": "Call with brand & code",
-      "text": "Share the tankless brand, indoor or outdoor placement, and any flashing error code on the screen."
+      "text": "Share with our dispatch team the tankless brand, indoor or outdoor placement, and any flashing error code."
     },
     {
       "title": "Diagnose & test under load",
-      "text": "A licensed plumber inspects sensors, inlet screens, gas pressure, and heat-exchanger scale."
+      "text": "An independent licensed plumber inspects sensors, inlet screens, gas pressure, and heat-exchanger scale."
     },
     {
       "title": "Repair or descale & verify",
-      "text": "We clear scale or replace faulty parts and run multiple hot taps to confirm steady temperature."
+      "text": "Your plumber clears scale or replaces faulty parts and runs multiple hot taps to confirm steady temperature."
     }
   ],
   "phoenixAngle": {
@@ -124,7 +159,7 @@
     ]
   },
   "costFactors": {
-    "intro": "Tankless repair pricing depends on whether the unit needs a routine descaling flush and sensor cleaning or proprietary manufacturer parts.",
+    "intro": "Tankless water heater repair cost depends on whether the unit needs descaling, sensor cleaning, or factory parts.",
     "factors": [
       {
         "title": "Descaling service vs. component replacement",
@@ -141,6 +176,10 @@
       {
         "title": "Gas or venting corrections",
         "text": "If recurring lockouts stem from an undersized gas line or blocked vent, correcting the root cause adds scope."
+      },
+      {
+        "title": "Component repair vs. unit replacement",
+        "text": "Replacing a corroded heat exchanger on an older unit often approaches the scope of installing a new model."
       }
     ]
   },
@@ -162,26 +201,33 @@
       "a": "Ignition codes can stem from a dirty flame rod, clogged air intake screen, tripped gas valve, or an undersized gas line dropping pressure when your furnace or stove runs at the same time. A plumber tests gas pressure under full load."
     },
     {
+      "q": "What affects tankless water heater repair cost in Phoenix?",
+      "a": "Tankless water heater repair cost depends on whether a descaling flush and inlet-filter cleaning solves the fault or if a flow sensor, igniter, or fan assembly needs replacement, plus whether brass isolation valves are already installed. Your plumber explains the scope first."
+    },
+    {
       "q": "Do I need a water softener if I already have a tankless water heater?",
       "a": "While not strictly mandatory, pairing a tankless unit with a whole-home ion-exchange water softener dramatically reduces calcium scale inside the heat exchanger, keeps hot-water pressure strong, and cuts down on sensor faults across Phoenix Valley homes, garages, and casitas too."
     },
     {
       "q": "What if my tankless heater was installed without flush valves?",
-      "a": "Our licensed plumbers can install a brass tankless isolation valve kit directly beneath the unit so it can be cleanly flushed and descaled now and during future annual maintenance visits without disconnecting your main household water supply lines each time."
+      "a": "Independent licensed plumbers can install a brass tankless isolation valve kit directly beneath the unit so it can be cleanly flushed and descaled now and during future annual maintenance visits without disconnecting your main household water supply lines each time."
     },
     {
-      "q": "Do you repair gas, electric, and commercial tankless water heaters?",
-      "a": "Yes. We handle residential tankless gas water heater repair, electric tankless diagnostics, and commercial tankless water heater repair services across Phoenix—including flow sensors, igniters, gas valves, venting checks, and heat-exchanger descaling flushes on Navien, Rheem, Rinnai, Takagi, and Noritz units."
+      "q": "Do connected plumbers repair gas, electric, and commercial tankless water heaters?",
+      "a": "Yes. Independent licensed plumbers handle residential tankless gas water heater repair, electric tankless diagnostics, and commercial tankless water heater repair services across Phoenix—including flow sensors, igniters, gas valves, venting checks, and descaling flushes on Navien, Rheem, Rinnai, Takagi, and Noritz units."
     }
   ],
   "related": {
     "hub": "water-heater",
     "siblings": [
       "tankless-water-heater-installation",
+      "water-heater-maintenance",
       "water-heater-repair",
+      "water-heater-replacement",
       "water-softener-installation",
       "gas-line-repair"
     ],
+    "costGuide": "water-heater-replacement-cost",
     "inBodyLinks": [
       {
         "sentence": "Looking to upgrade to a new on-demand unit? See",
@@ -189,10 +235,23 @@
         "slug": "tankless-water-heater-installation"
       },
       {
+        "sentence": "Need routine annual descaling or tank flushing? Explore",
+        "anchorText": "Water Heater Maintenance in Phoenix",
+        "slug": "water-heater-maintenance"
+      },
+      {
+        "sentence": "Have a standard storage tank leaking or out of hot water? View",
+        "anchorText": "Water Heater Repair in Phoenix",
+        "slug": "water-heater-repair"
+      },
+      {
         "sentence": "Protect your heat exchanger from mineral scale with",
         "anchorText": "Water Softener Installation in Phoenix",
         "slug": "water-softener-installation"
       }
+    ],
+    "guides": [
+      "what-is-hard-water-phoenix"
     ]
   },
   "claimsUsed": []

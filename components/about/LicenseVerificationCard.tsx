@@ -8,12 +8,7 @@ interface LicenseVerificationCardProps {
 }
 
 export function LicenseVerificationCard({ site }: LicenseVerificationCardProps) {
-  const roc = site.licensee.rocNumber;
   const legalName = site.licensee.legalName;
-  const classification = site.licenseClassification || "ROC Class CR-37 (Commercial & Residential Plumbing)";
-  const status = site.licensee.status || "Active";
-  const checkedOn = site.claims.licenseCheckedOn;
-  const rocUrl = "https://roc.az.gov/";
 
   return (
     <section id="license" className={styles.section} aria-labelledby="license-heading">
@@ -41,35 +36,12 @@ export function LicenseVerificationCard({ site }: LicenseVerificationCardProps) 
                 </div>
 
                 <div className={styles.field}>
-                  <span className={styles.label}>Arizona ROC License #</span>
-                  <strong className={styles.valueHighlight}>ROC #{roc}</strong>
-                </div>
-
-                <div className={styles.field}>
-                  <span className={styles.label}>Classification</span>
-                  <span className={styles.value}>{classification}</span>
-                </div>
-
-                <div className={styles.field}>
-                  <span className={styles.label}>Standing &amp; Status</span>
-                  <span className={styles.statusBadge}>
-                    {status} {checkedOn ? `· Verified ${checkedOn}` : ""}
-                  </span>
+                  <span className={styles.label}>Licensing</span>
+                  <strong className={styles.valueHighlight}>Licensed Arizona Plumbing Contractor</strong>
                 </div>
               </div>
 
               <div className={styles.actionWrap}>
-                <a
-                  href={rocUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.verifyBtn}
-                  data-track-roc="about-license"
-                >
-                  <span>Verify on roc.az.gov</span>
-                  <ExternalLinkIcon size={16} />
-                </a>
-
                 <div className={styles.callLicenseWrap}>
                   <CallButton
                     display={site.phone.display}
@@ -100,9 +72,9 @@ export function LicenseVerificationCard({ site }: LicenseVerificationCardProps) 
                 <li className={styles.stepItem}>
                   <span className={styles.stepNumber}>2</span>
                   <div>
-                    <strong className={styles.stepHead}>Enter ROC Number or Business Name</strong>
+                    <strong className={styles.stepHead}>Enter Business Name or License Number</strong>
                     <p className={styles.stepBody}>
-                      Search ROC #{roc} or &quot;{legalName}&quot; to pull up the public record.
+                      Ask your dispatched contractor for their ROC license number and search &quot;{legalName}&quot; or the contractor name to pull up the public record.
                     </p>
                   </div>
                 </li>

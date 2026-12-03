@@ -23,7 +23,7 @@ export function ServiceMidCta({
             Need {serviceName} in Phoenix? Call Now.
           </h2>
           <p className={styles.sub}>
-            Speak directly with a licensed Arizona plumber (ROC #{site.licensee.rocNumber})—no
+            Speak directly with a licensed Arizona plumbing contractor—no
             lead forms, no call centers, and clear answers on what to expect when you call.
           </p>
         </div>

@@ -30,9 +30,9 @@ import { WhyChooseUs as WhyChooseUsSection } from "@/components/sections/WhyChoo
 
 export function generateMetadata(): Metadata {
   const { config: site } = getSiteConfigResult();
-  const title = "Phoenix Valley Plumber | 24/7 Emergency Plumbing Repair in AZ";
+  const title = "Phoenix Valley Plumber | Emergency Plumbing Repair in Phoenix, AZ";
   const description =
-    "Need a plumber in Phoenix, AZ? Get 24/7 emergency plumbing, same-day plumbing repair, water heater service, drain cleaning & leak detection across the Valley. Call now!";
+    "Need a plumber in Phoenix, AZ? Call for emergency plumbing repair, water heater service, drain cleaning & leak detection across the Valley.";
 
   return {
     title: {

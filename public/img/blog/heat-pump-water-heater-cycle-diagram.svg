@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Diagram of how a hybrid heat pump water heater transfers warm garage air into a water tank">
+  <rect width="800" height="500" fill="#f8fafc" rx="16"/>
+  <text x="400" y="38" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f2942">How a Hybrid Heat Pump Water Heater Works in a Phoenix Garage</text>
+  <rect x="260" y="75" width="280" height="105" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+  <text x="400" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0c4a6e">1. Top Compressor &amp; Fan Unit</text>
+  <text x="400" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">Draws warm 85–115°F garage air</text>
+  <text x="400" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">across evaporator coil</text>
+  <rect x="260" y="185" width="280" height="250" rx="12" fill="#ffffff" stroke="#0f2942" stroke-width="2.5"/>
+  <text x="400" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#0f2942">2. Insulated Storage Tank</text>
+  <path d="M320 245 C320 300, 480 300, 480 245" fill="none" stroke="#ea580c" stroke-width="4"/>
+  <path d="M320 295 C320 350, 480 350, 480 295" fill="none" stroke="#ea580c" stroke-width="4"/>
+  <text x="400" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#334155">Condenser coil transfers heat</text>
+  <text x="400" y="400" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#334155">into water; backup elements</text>
+  <text x="400" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#334155">activate only at peak demand</text>
+  <rect x="30" y="95" width="185" height="80" rx="10" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="122" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#9a3412">Warm Garage Air In</text>
+  <text x="122" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#7c2d12">Ambient desert heat</text>
+  <line x1="215" y1="135" x2="255" y2="135" stroke="#ea580c" stroke-width="3"/>
+  <rect x="585" y="95" width="185" height="80" rx="10" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="677" y="128" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#155e75">Cool, Dry Air Out</text>
+  <text x="677" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#164e63">Helps cool the garage</text>
+  <line x1="540" y1="135" x2="580" y2="135" stroke="#0891b2" stroke-width="3"/>
+  <rect x="585" y="340" width="185" height="75" rx="10" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+  <text x="677" y="372" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#334155">Condensate Drain</text>
+  <text x="677" y="394" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">Routes moisture outdoors</text>
+  <line x1="540" y1="378" x2="580" y2="378" stroke="#64748b" stroke-width="2.5"/>
+</svg>

@@ -100,7 +100,7 @@ export default function LocationsHubPage() {
     },
     {
       q: "Are your plumbers licensed to perform work across all Valley municipalities?",
-      a: "Yes, our contracting operations are fully licensed under Arizona Registrar of Contractors license ROC #348219. This statewide ROC credential authorizes our plumbers to pull municipal permits and execute residential and commercial plumbing repairs across every city and town throughout the Valley.",
+      a: "Yes, plumbing work is performed by licensed Arizona plumbing contractors authorized to pull municipal permits and execute residential and commercial plumbing repairs across every city and town throughout the Valley.",
     },
     {
       q: "Do you offer emergency plumbing dispatch in outer Valley communities?",
@@ -146,7 +146,7 @@ export default function LocationsHubPage() {
           <div style={{ maxWidth: "800px" }}>
             <div className={heroStyles.eyebrowChip}>
               <ShieldIcon size={14} />
-              <span>Licensed Arizona Plumber · ROC #{site.licensee.rocNumber}</span>
+              <span>Licensed Arizona Plumbing Contractor</span>
             </div>
 
             <h1 className={heroStyles.h1}>

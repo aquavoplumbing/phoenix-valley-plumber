@@ -35,11 +35,11 @@ export function EmergencyBlock({ site }: { site: SiteConfig }) {
                 Burst Pipe, Active Leak, or Sewer Backup? What to Do First.
               </h2>
 
-              <p style={{ margin: "0 0 1rem", color: "rgba(255, 255, 255, 0.88)", lineHeight: 1.6 }}>
+              <p style={{ margin: "0 0 0.5rem", color: "var(--ink-700)", lineHeight: 1.6 }}>
                 Urgent plumbing problems—including burst pipes, active water leaks, leaking water
                 heaters, sewage backups, overflowing toilets, and sudden loss of water—can damage
                 floors, drywall, and slab foundations quickly. Take these steps before a{" "}
-                <Link href="/emergency-plumber/" style={{ color: "#56C4F5", textDecoration: "underline" }}>
+                <Link href="/emergency-plumber/" style={{ color: "var(--water-700)", fontWeight: 600, textDecoration: "underline" }}>
                   Phoenix emergency plumber
                 </Link>{" "}
                 arrives:

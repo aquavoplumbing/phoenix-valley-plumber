@@ -1,6 +1,6 @@
 # Content Lint Report
 
-Generated: 2026-12-05T11:14:36.152Z
+Generated: 2026-12-05T11:40:10.100Z
 Total checks: 1113
 Service pages: 69 (69 published, 0 draft)
 City pages: 12 (12 published, 0 draft)

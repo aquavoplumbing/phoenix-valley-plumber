@@ -267,11 +267,7 @@
 @media print {
   .asideCol,
   .mobileToc,
-  .breadcrumbsWrapper,
-  :global(.btn-call),
-  :global(header),
-  :global(footer),
-  :global(#sticky-call-bar) {
+  .breadcrumbsWrapper {
     display: none !important;
   }
 

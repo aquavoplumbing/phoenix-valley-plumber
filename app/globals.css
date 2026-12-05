@@ -434,3 +434,12 @@ table.sr-only {
     transition-duration: 0.01ms !important;
   }
 }
+
+@media print {
+  .btn-call,
+  header,
+  footer,
+  #sticky-call-bar {
+    display: none !important;
+  }
+}

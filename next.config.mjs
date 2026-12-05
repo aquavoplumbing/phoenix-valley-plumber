@@ -1,11 +1,11 @@
-import type { NextConfig } from "next";
 import withBundleAnalyzer from "@next/bundle-analyzer";
 
 const bundleAnalyzer = withBundleAnalyzer({
   enabled: process.env.ANALYZE === "true",
 });
 
-function getCspDirectives(isDev: boolean): string {
+/** @param {boolean} isDev */
+function getCspDirectives(isDev) {
   const scriptSrc = [
     "'self'",
     "'unsafe-inline'",
@@ -41,7 +41,8 @@ function getCspDirectives(isDev: boolean): string {
   ].join("; ");
 }
 
-const nextConfig: NextConfig = {
+/** @type {import("next").NextConfig} */
+const nextConfig = {
   poweredByHeader: false,
   trailingSlash: true,
   images: {

@@ -37,7 +37,7 @@
   background-color: var(--water-100);
 }
 
-:global(a.toc-active) {
+.link:global(.toc-active) {
   color: var(--navy-900) !important;
   font-weight: 700;
   background-color: var(--water-100);

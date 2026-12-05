@@ -13,7 +13,9 @@
 
 @supports (animation-timeline: scroll()) {
   .progressBar {
-    animation: grow-progress auto linear;
+    animation-name: grow-progress;
+    animation-duration: auto;
+    animation-timing-function: linear;
     animation-timeline: scroll(root block);
   }
 }

@@ -108,5 +108,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/garbage-disposal.jpg",
+      "alt": "Open kitchen sink cabinet showing a stainless steel and black under-sink garbage disposal connected to a white PVC P-trap and dishwasher drain hose",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

@@ -129,5 +129,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/sewer-line.jpg",
+      "alt": "Gloved hand opening an exterior white PVC sewer cleanout cap beside a stainless-steel sewer camera reel in desert gravel",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

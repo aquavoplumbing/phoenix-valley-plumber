@@ -217,5 +217,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/commercial-drain-cleaning.jpg",
+      "alt": "Commercial restaurant kitchen stainless-steel floor drain and grease interceptor beside a heavy-duty wheeled drain cleaning machine",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

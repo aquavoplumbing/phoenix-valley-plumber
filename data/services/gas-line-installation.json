@@ -230,5 +230,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/gas-line-installation.jpg",
+      "alt": "Plumber in leather gloves using a pipe wrench on threaded black iron natural gas pipe with a yellow-handled brass shutoff valve and sediment trap tee",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

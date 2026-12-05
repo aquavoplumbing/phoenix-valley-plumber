@@ -221,5 +221,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/sewer-line-cleaning.jpg",
+      "alt": "Gloved hands guiding a high-pressure hydro-jetter hose and rotating nozzle into an exterior white PVC sewer cleanout riser",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

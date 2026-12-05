@@ -224,5 +224,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/faucet-installation.jpg",
+      "alt": "Plumber in black nitrile gloves installing a brushed-nickel pull-down kitchen faucet and tightening supply lines beneath the sink",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

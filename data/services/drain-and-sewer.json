@@ -118,5 +118,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/drain-and-sewer.jpg",
+      "alt": "Open kitchen sink cabinet showing white PVC P-trap drain piping beside a coiled steel drain snake drum on a floor mat",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

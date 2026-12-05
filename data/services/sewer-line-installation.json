@@ -216,5 +216,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/sewer-line-installation.jpg",
+      "alt": "White Schedule 40 PVC sewer lateral pipe and vertical cleanout riser bedded in gravel inside a residential yard trench",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

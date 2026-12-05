@@ -112,5 +112,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/faucets-fixtures.jpg",
+      "alt": "Modern Phoenix bathroom vanity with brushed-nickel widespread faucet, second vanity mirror, and frameless glass walk-in shower",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

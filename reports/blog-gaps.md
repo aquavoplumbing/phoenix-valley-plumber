@@ -1,6 +1,6 @@
 # Blog and Cost Guide Gaps Report
 
-Generated: 2026-12-03T16:37:57.712Z
+Generated: 2026-12-05T08:27:59.531Z
 This report documents current drafts, safety gates, missing reviewers, and expansion roadmap items for `phoenixvalleyplumber.com`.
 
 ## 1. High-Safety Gated Draft Posts

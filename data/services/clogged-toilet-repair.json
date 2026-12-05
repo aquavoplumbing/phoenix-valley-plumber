@@ -202,5 +202,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/clogged-toilet-repair.jpg",
+      "alt": "Plumber in black nitrile gloves operating a stainless-steel closet auger with a rubber bowl guard inside a white toilet",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

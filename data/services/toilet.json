@@ -119,5 +119,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/toilet.jpg",
+      "alt": "White two-piece porcelain toilet with chrome flush lever and braided stainless supply line connected to a wall shut-off valve",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

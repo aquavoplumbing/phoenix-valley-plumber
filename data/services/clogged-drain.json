@@ -242,5 +242,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/clogged-drain.jpg",
+      "alt": "Plumber in blue nitrile gloves feeding a steel drain auger cable into an open under-sink PVC wall drain stub-out",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

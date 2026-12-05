@@ -226,5 +226,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/electric-water-heater.jpg",
+      "alt": "White 50-gallon electric tank water heater in a drain pan on a garage pedestal with copper supply lines, shutoff valve, and armored electrical conduit",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

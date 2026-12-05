@@ -220,5 +220,13 @@
       }
     ]
   },
-  "claimsUsed": []
+  "claimsUsed": [],
+  "images": {
+    "hero": {
+      "src": "/img/services/basement-leak-repair.jpg",
+      "alt": "Plumber kneeling beside a sump basin holding a pinless moisture meter against a damp below-grade concrete stem wall",
+      "width": 1376,
+      "height": 768
+    }
+  }
 }

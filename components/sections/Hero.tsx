@@ -106,7 +106,9 @@ export function Hero({
           <p className={`${styles.subhead} ${styles.stagger3}`}>
             Call {site.phone.display} to connect with a licensed local plumber in Phoenix, AZ for
             residential plumbing repairs, water heater service, drain cleaning, slab leak
-            detection, and sewer line repair across Phoenix and the surrounding Valley.
+            detection, and sewer line repair across Phoenix, Scottsdale, Mesa, Chandler,
+            Glendale, and nearby Valley cities—diagnosing hard-water scale, tankless units,
+            and pipe leaks with clear scope before work begins.
             {site.claims.liveAnswer ? " Call and talk to a real person." : ""}
           </p>
 

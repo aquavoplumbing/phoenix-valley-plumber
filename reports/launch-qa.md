@@ -1,6 +1,6 @@
 # Whole-Site Launch QA Report — Phoenix Valley Plumber
 
-Generated: 2026-12-05T11:40:10.103Z
+Generated: 2026-12-05T11:49:14.975Z
 Site: https://phoenixvalleyplumber.com
 
 ## Executive Summary
